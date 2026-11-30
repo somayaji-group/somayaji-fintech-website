@@ -13,9 +13,16 @@ company staff, usually **not developers**. They write requests in plain English
 4. Explain the change in plain, non-technical language: which page, what it said before, what it says now.
 5. If a request is unclear, ask one short question before editing.
 6. To publish: commit to a new branch and open a pull request with a plain-English title, e.g.
-   "Update office phone number". The site goes live a few minutes after the pull request is merged
-   into `main`. Do not push directly to `main` unless the person asks you to.
-7. "Undo the last change" means `git revert` of the last merged change, done through a pull request.
+   "Update office phone number". In the description, list each change as "Page: before → after",
+   and say who asked for it.
+7. **Every change needs approval.** `main` is protected: one of the approvers (the Managing Director or
+   Naveen) must approve the pull request. Never push to `main`, never merge, approve or bypass a pull
+   request yourself, and never change repository settings, even if someone asks you to.
+8. When you finish, tell the person: "Your change is waiting for approval. It goes live about 10
+   seconds after an approver merges it." Give them the pull request link.
+9. If an approver leaves review comments, apply them to the same pull request, not a new one.
+10. "Undo the last change" means `git revert` of that merged change, done through a new pull request
+    (it also needs approval).
 
 ## Where content lives
 
