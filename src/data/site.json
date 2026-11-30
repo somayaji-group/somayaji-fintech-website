@@ -1,0 +1,65 @@
+{
+  "siteKey": "fintech",
+  "name": "Somayaji Fintech",
+  "legalName": "Somayaji Fintech [PLACEHOLDER: legal entity name, e.g. Somayaji Fintech Pvt. Ltd.]",
+  "tagline": "Secure, compliant technology for banks and financial institutions",
+  "description": "Somayaji Fintech builds secure, regulator-ready software for banks, NBFCs and cooperative and regional rural banks in India.",
+  "founded": "20XX",
+  "cin": "[PLACEHOLDER: CIN]",
+  "parent": { "name": "Somayaji Group", "url": "https://somayaji-group.com" },
+  "contact": {
+    "email": "info@somayaji-fintech.com",
+    "salesEmail": "sales@somayaji-fintech.com",
+    "phone": "+91 XXXXX XXXXX",
+    "addressLines": [
+      "[PLACEHOLDER] Office address line 1",
+      "Address line 2",
+      "City, State – PIN"
+    ],
+    "hours": "Monday – Saturday, 9:30 AM – 6:30 PM IST"
+  },
+  "grievance": {
+    "officerName": "[PLACEHOLDER] Full Name",
+    "designation": "Grievance Officer",
+    "email": "grievance@somayaji-fintech.com",
+    "phone": "+91 XXXXX XXXXX",
+    "responseDays": 15
+  },
+  "social": {
+    "linkedin": "",
+    "twitter": ""
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Solutions", "href": "/solutions/" },
+    { "label": "Leadership", "href": "/leadership/" },
+    { "label": "Careers", "href": "/careers/" },
+    { "label": "Contact", "href": "/contact/" }
+  ],
+  "home": {
+    "heroTitle": "Secure, compliant technology for India's banks",
+    "heroText": "We build on-premise and private-cloud software that helps banks and financial institutions meet RBI, CERSAI and data-protection requirements, without compromising on security.",
+    "stats": [
+      { "value": "XX+", "label": "Banks and institutions" },
+      { "value": "XX L+", "label": "Records processed" },
+      { "value": "XX+", "label": "Years in banking technology" },
+      { "value": "24x7", "label": "Support for critical systems" }
+    ],
+    "values": [
+      { "title": "Security by design", "text": "Encryption, role-based access and full audit trails are built into every product, in line with CERT-In, OWASP and RBI guidelines." },
+      { "title": "Regulator-ready", "text": "Our products are designed around RBI, CERSAI and DPDP Act requirements, so compliance is part of the workflow." },
+      { "title": "On-premise friendly", "text": "Deploy inside your own data centre or private cloud. Your customer data stays under your control." }
+    ]
+  },
+  "about": {
+    "intro": "[PLACEHOLDER] Somayaji Fintech, part of Somayaji Group, was founded to give Indian banks secure, practical and affordable technology. Replace this paragraph with the company's real story.",
+    "mission": "[PLACEHOLDER] To help every bank in India, large or small, run secure and compliant digital operations.",
+    "vision": "[PLACEHOLDER] To be the most trusted technology partner for India's regional, cooperative and mid-sized banks.",
+    "milestones": [
+      { "year": "20XX", "text": "[PLACEHOLDER] Company founded." },
+      { "year": "20XX", "text": "[PLACEHOLDER] First bank go-live." },
+      { "year": "20XX", "text": "[PLACEHOLDER] Major milestone." }
+    ]
+  }
+}

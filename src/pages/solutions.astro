@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import solutions from '../data/solutions.json';
+---
+<Base title="Solutions" description="Secure banking software from Somayaji Fintech.">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Solutions</h1>
+      <p>Software built for Indian banks, with security and compliance in every layer.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid grid-2">
+      {solutions.map((s) => (
+        <div class="card card-accent">
+          <span class="tag">{s.category}</span>
+          <h3>{s.name}</h3>
+          <p>{s.summary}</p>
+          <ul class="feature-list">
+            {s.features.map((f) => <li>{f}</li>)}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Request a demo</h2>
+          <p>See how our solutions fit your bank's processes.</p>
+        </div>
+        <a class="btn" href="/contact/">Request a demo</a>
+      </div>
+    </div>
+  </section>
+</Base>

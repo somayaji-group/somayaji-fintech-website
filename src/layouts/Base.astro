@@ -1,0 +1,42 @@
+---
+// The frame around every page: <head>, header, footer and privacy notice.
+// Page text lives in the page files and in src/data/*.json, not here.
+import site from '../data/site.json';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props { title?: string; description?: string; }
+const { title, description = site.description } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={site.name} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <div class="cookie" id="cookie-notice" role="region" aria-label="Privacy notice">
+      <p>This website uses only essential cookies needed for it to work. We do not use tracking or advertising cookies. See our <a href="/privacy/">Privacy Policy</a>.</p>
+      <button class="btn" type="button" id="cookie-ok">OK</button>
+    </div>
+    <script src="/js/site.js" is:inline defer></script>
+  </body>
+</html>

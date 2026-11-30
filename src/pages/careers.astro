@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import jobs from '../data/jobs.json';
+---
+<Base title="Careers" description="Job openings at Somayaji Fintech.">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Careers</h1>
+      <p>{jobs.intro}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Current openings</h2>
+      {jobs.openings.length === 0 && <p>There are no open positions right now. You are welcome to send your CV to <a href={`mailto:${jobs.applyEmail}`}>{jobs.applyEmail}</a>.</p>}
+      <div class="grid mt">
+        {jobs.openings.map((j) => (
+          <div class="card job">
+            <div>
+              <h3>{j.title}</h3>
+              <div class="job-meta">{j.location} &middot; {j.experience} &middot; {j.type}</div>
+              <p class="mt-sm">{j.summary}</p>
+            </div>
+            <a class="btn" href={`mailto:${jobs.applyEmail}?subject=${encodeURIComponent('Application: ' + j.title)}`}>Apply</a>
+          </div>
+        ))}
+      </div>
+      <p class="mt">To apply, email your CV to <a href={`mailto:${jobs.applyEmail}`}>{jobs.applyEmail}</a> with the job title in the subject.</p>
+    </div>
+  </section>
+</Base>

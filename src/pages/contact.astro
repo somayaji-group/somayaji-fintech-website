@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import ContactForm from '../components/ContactForm.astro';
+import site from '../data/site.json';
+const c = site.contact;
+---
+<Base title="Contact Us" description={`Contact ${site.name}.`}>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Contact Us</h1>
+      <p>Send us a message and our team will reply within two working days.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Reach us</h2>
+        <ul class="info-list">
+          <li><strong>Email</strong><a href={`mailto:${c.email}`}>{c.email}</a></li>
+          <li><strong>Phone</strong><a href={`tel:${c.phone.replace(/[^+\d]/g, '')}`}>{c.phone}</a></li>
+          <li><strong>Office</strong>{c.addressLines.map((l) => <>{l}<br /></>)}</li>
+          <li><strong>Working hours</strong>{c.hours}</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Send an enquiry</h2>
+        <ContactForm subjects={["Request a demo", "Product enquiry", "Partnership", "Support", "Careers", "Other"]} />
+      </div>
+    </div>
+  </section>
+</Base>

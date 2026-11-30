@@ -1,0 +1,57 @@
+---
+// Enquiry form. Sends to the Somayaji forms API on this server (/api/contact).
+// Do not change field names: the API checks them.
+import site from '../data/site.json';
+interface Props { subjects?: string[]; }
+const { subjects = ['General enquiry', 'Business partnership', 'Careers', 'Media', 'Other'] } = Astro.props;
+---
+<form class="form" id="contact-form" action="/api/contact" method="post" novalidate data-site={site.siteKey}>
+  <input type="hidden" name="site" value={site.siteKey} />
+  <input type="hidden" name="started_at" value="" />
+  <div class="hp" aria-hidden="true">
+    <label for="company_website">Leave this empty</label>
+    <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="f-name">Full name <span class="req">*</span></label>
+      <input id="f-name" name="name" type="text" maxlength="100" autocomplete="name" required />
+      <div class="err" data-for="name">Please enter your name.</div>
+    </div>
+    <div class="field">
+      <label for="f-email">Email <span class="req">*</span></label>
+      <input id="f-email" name="email" type="email" maxlength="150" autocomplete="email" required />
+      <div class="err" data-for="email">Please enter a valid email address.</div>
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for="f-phone">Phone</label>
+      <input id="f-phone" name="phone" type="tel" maxlength="20" autocomplete="tel" />
+      <div class="err" data-for="phone">Please enter a valid phone number (digits, +, spaces only).</div>
+    </div>
+    <div class="field">
+      <label for="f-subject">Subject</label>
+      <select id="f-subject" name="subject">
+        {subjects.map((s) => <option value={s}>{s}</option>)}
+      </select>
+      <div class="err" data-for="subject">Please choose a subject.</div>
+    </div>
+  </div>
+  <div class="field">
+    <label for="f-message">Message <span class="req">*</span></label>
+    <textarea id="f-message" name="message" maxlength="3000" required></textarea>
+    <div class="err" data-for="message">Please enter a message (up to 3000 characters).</div>
+  </div>
+  <div class="field">
+    <label class="consent">
+      <input type="checkbox" name="consent" value="1" required />
+      <span>I agree that {site.name} may use these details to respond to my enquiry, as described in the <a href="/privacy/">Privacy Policy</a>. <span class="req">*</span></span>
+    </label>
+    <div class="err" data-for="consent">Please give consent so we can reply to you.</div>
+  </div>
+  <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+  <div><button class="btn" type="submit">Send enquiry</button></div>
+</form>
+<script src="/js/contact.js" is:inline defer></script>

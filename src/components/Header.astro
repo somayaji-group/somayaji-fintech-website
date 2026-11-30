@@ -1,0 +1,22 @@
+---
+import site from '../data/site.json';
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+// To use a real logo: put the file at public/images/logo.svg (or .png) and set logo below.
+const logo = '';
+---
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label={`${site.name} home`}>
+      {logo ? <img src={logo} alt={site.name} /> : <span class="logo-mark" aria-hidden="true">S</span>}
+      <span>{site.name}</span>
+    </a>
+    <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open menu" />
+    <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">&#9776;</label>
+    <nav class="nav" aria-label="Main">
+      {site.nav.map((item) => (
+        <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
+      ))}
+    </nav>
+  </div>
+</header>

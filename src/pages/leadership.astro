@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import People from '../components/People.astro';
+import leadership from '../data/leadership.json';
+---
+<Base title="Leadership" description="The leadership team of Somayaji Fintech.">
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>Leadership</h1>
+      <p>The team behind our products.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <People people={leadership} />
+    </div>
+  </section>
+</Base>

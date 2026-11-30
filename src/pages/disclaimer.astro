@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+---
+<Base title="Disclaimer" description={`Disclaimer for the ${site.name} website.`}>
+  <section class="page-hero">
+    <div class="wrap"><h1>Disclaimer</h1></div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <div class="notice">Template text. Have this page reviewed by your legal team before the site goes live on the main domain.</div>
+      <h2>Not a bank or lender</h2>
+      <p>{site.name} is a technology company. We do not accept deposits, give loans or offer any financial product to the public. We provide software and services to regulated financial institutions.</p>
+      <h2>Beware of fraud</h2>
+      <p>{site.name} will never ask you for passwords, OTPs, PINs, card numbers or payments for loans or jobs. If someone claiming to be from {site.name} asks for these, do not share them. Report it to <a href={`mailto:${site.grievance.email}`}>{site.grievance.email}</a> and at <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or by calling 1930.</p>
+      <h2>Information only</h2>
+      <p>Content on this website is for general information. Product features and availability can change, and depend on each client's agreement.</p>
+      <h2>Trademarks</h2>
+      <p>Names of regulators, government bodies and other organisations are used only to describe compatibility or compliance. They do not imply endorsement.</p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,20 @@
+---
+// Shows leadership cards. If a person has no photo, their initials are shown.
+interface Person { name: string; role: string; bio: string; photo: string; }
+interface Props { people: Person[]; }
+const { people } = Astro.props;
+const initials = (n: string) =>
+  n.replace(/\[.*?\]/g, '').trim().split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join('') || '?';
+---
+<div class="grid grid-3">
+  {people.map((p) => (
+    <div class="card person">
+      {p.photo
+        ? <img class="avatar" src={p.photo} alt={p.name} width="120" height="120" loading="lazy" />
+        : <div class="avatar" aria-hidden="true">{initials(p.name)}</div>}
+      <h3>{p.name}</h3>
+      <div class="role">{p.role}</div>
+      <p>{p.bio}</p>
+    </div>
+  ))}
+</div>

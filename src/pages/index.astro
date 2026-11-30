@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+import solutions from '../data/solutions.json';
+const h = site.home;
+---
+<Base>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">{site.name}</div>
+      <h1>{h.heroTitle}</h1>
+      <p>{h.heroText}</p>
+      <div class="btn-row">
+        <a class="btn" href="/solutions/">Our solutions</a>
+        <a class="btn btn-outline" href="/contact/">Request a demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="stats">
+        {h.stats.map((s) => <div class="stat"><strong>{s.value}</strong><span>{s.label}</span></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Why banks choose us</div>
+        <h2>Built for trust</h2>
+      </div>
+      <div class="grid grid-3 mt">
+        {h.values.map((v) => <div class="card card-accent"><h3>{v.title}</h3><p>{v.text}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="eyebrow">What we offer</div>
+      <h2>Solutions</h2>
+      <p class="lead">Each product is designed for the way Indian banks work, from head office to branch.</p>
+      <div class="grid grid-3 mt">
+        {solutions.slice(0, 3).map((s) => (
+          <div class="card">
+            <span class="tag">{s.category}</span>
+            <h3>{s.name}</h3>
+            <p>{s.summary}</p>
+          </div>
+        ))}
+      </div>
+      <p class="mt"><a href="/solutions/">View all solutions &rarr;</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Talk to our team</h2>
+          <p>Tell us about your bank's requirements and we will arrange a demo.</p>
+        </div>
+        <a class="btn" href="/contact/">Contact us</a>
+      </div>
+    </div>
+  </section>
+</Base>

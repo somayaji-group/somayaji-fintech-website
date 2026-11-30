@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+const updated = '[PLACEHOLDER: date]';
+---
+<Base title="Privacy Policy" description={`How ${site.name} collects and protects personal data.`}>
+  <section class="page-hero">
+    <div class="wrap"><h1>Privacy Policy</h1><p>Last updated: {updated}</p></div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <div class="notice">Template text. Have this policy reviewed by your legal or compliance team before the site goes live on the main domain.</div>
+
+      <p>{site.legalName} ("we", "us") respects your privacy. This policy explains what personal data we collect through this website, why we collect it, and your rights under the Digital Personal Data Protection Act, 2023 (DPDP Act) and other applicable Indian law.</p>
+
+      <h2>1. Data we collect</h2>
+      <ul>
+        <li><strong>Enquiry form:</strong> your name, email address, phone number (optional), subject and message.</li>
+        <li><strong>Technical data:</strong> your IP address and browser details, kept briefly in server security logs to protect the website from misuse.</li>
+      </ul>
+      <p>We do not use advertising or tracking cookies, and we do not sell your data.</p>
+
+      <h2>2. Why we use it</h2>
+      <ul>
+        <li>To respond to your enquiry. Your consent, given on the form, is the legal basis.</li>
+        <li>To keep the website secure and prevent spam and abuse.</li>
+      </ul>
+
+      <h2>3. How we protect it</h2>
+      <p>Enquiry details are encrypted before they are stored and are accessible only to authorised staff. The website is served only over HTTPS.</p>
+
+      <h2>4. How long we keep it</h2>
+      <p>Enquiries are kept for up to [PLACEHOLDER: e.g. 12 months] and then deleted, unless a longer period is required by law.</p>
+
+      <h2>5. Sharing</h2>
+      <p>We share data only within Somayaji Group companies when needed to answer your enquiry, or when required by law. We do not transfer it to third parties for marketing.</p>
+
+      <h2>6. Your rights</h2>
+      <p>Under the DPDP Act you may ask to access, correct or erase your personal data, withdraw consent, or raise a grievance. Email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> and we will respond within the time required by law.</p>
+
+      <h2>7. Contact</h2>
+      <p>{site.legalName}<br />{site.contact.addressLines.map((l) => <>{l}<br /></>)}Email: <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p>
+    </div>
+  </section>
+</Base>

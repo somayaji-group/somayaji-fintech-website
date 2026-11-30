@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+const g = site.grievance;
+---
+<Base title="Grievance Redressal" description={`How to raise a grievance with ${site.name}.`}>
+  <section class="page-hero">
+    <div class="wrap"><h1>Grievance Redressal</h1><p>We take every complaint seriously and aim to resolve it quickly and fairly.</p></div>
+  </section>
+  <section class="section">
+    <div class="wrap prose">
+      <div class="notice">Template text. Have this page reviewed by your compliance team before the site goes live on the main domain.</div>
+
+      <h2>Grievance Officer</h2>
+      <p>In line with the Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000 and its rules, we have appointed a Grievance Officer:</p>
+      <div class="card">
+        <p><strong>{g.officerName}</strong><br />{g.designation}, {site.legalName}<br />
+        Email: <a href={`mailto:${g.email}`}>{g.email}</a><br />
+        Phone: <a href={`tel:${g.phone.replace(/[^+\d]/g, '')}`}>{g.phone}</a><br />
+        {site.contact.addressLines.map((l) => <>{l}<br /></>)}
+        Working hours: {site.contact.hours}</p>
+      </div>
+
+      <h2>How to raise a grievance</h2>
+      <ul>
+        <li>Email the Grievance Officer with your name, contact details and a clear description of the issue.</li>
+        <li>If your grievance is about a bank's service that uses our software, please contact that bank first. We will support the bank in resolving it.</li>
+        <li>Do not send passwords, OTPs, card or account numbers by email.</li>
+      </ul>
+
+      <h2>Timelines</h2>
+      <ul>
+        <li>We acknowledge your grievance within 48 hours.</li>
+        <li>We aim to resolve it within {g.responseDays} days. If it needs more time, we will tell you why and give an expected date.</li>
+      </ul>
+
+      <h2>If you are not satisfied</h2>
+      <p>If you are not satisfied with our response, you may escalate to [PLACEHOLDER: escalation contact, e.g. Managing Director, email]. Under the DPDP Act you may also approach the Data Protection Board of India.</p>
+    </div>
+  </section>
+</Base>

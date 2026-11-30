@@ -1,0 +1,32 @@
+[
+  {
+    "name": "CKYC Compliance Platform",
+    "category": "Compliance",
+    "summary": "[PLACEHOLDER: confirm] End-to-end Central KYC workflow: upload, search and download with CERSAI, with maker-checker controls and full audit trails.",
+    "features": ["CERSAI API integration", "Maker-checker approvals", "Encrypted storage of KYC data", "Multi-branch, multi-bank ready"]
+  },
+  {
+    "name": "Loan Origination System",
+    "category": "Lending",
+    "summary": "[PLACEHOLDER: confirm] Digital loan journeys from application to sanction, including government scheme loans.",
+    "features": ["Configurable loan products", "Document checklist and verification", "Branch and regional approvals", "Reports for management"]
+  },
+  {
+    "name": "e-Office",
+    "category": "Operations",
+    "summary": "[PLACEHOLDER: confirm] Paperless file movement, notes and approvals across head office, regions and branches.",
+    "features": ["Digital file tracking", "Online document editing", "Role-based access", "Complete movement history"]
+  },
+  {
+    "name": "CRM and Service Desk",
+    "category": "Customer service",
+    "summary": "[PLACEHOLDER: confirm] Track customer requests and complaints with SLA monitoring and escalation.",
+    "features": ["Ticketing with SLAs", "Escalation matrix", "Customer history", "Dashboards"]
+  },
+  {
+    "name": "Legal Case Management",
+    "category": "Legal",
+    "summary": "[PLACEHOLDER: confirm] Manage recovery and legal cases, hearings, advocates and costs in one place.",
+    "features": ["Case and hearing tracking", "Advocate management", "Cost tracking", "Reminders"]
+  }
+]

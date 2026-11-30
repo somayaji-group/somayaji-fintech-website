@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+const a = site.about;
+---
+<Base title="About Us" description={`About ${site.name}: our story, mission and vision.`}>
+  <section class="page-hero">
+    <div class="wrap">
+      <h1>About {site.name}</h1>
+      <p>{site.tagline}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Our story</h2>
+      <p>{a.intro}</p>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="wrap grid grid-2">
+      <div class="card card-accent"><h3>Our mission</h3><p>{a.mission}</p></div>
+      <div class="card card-accent"><h3>Our vision</h3><p>{a.vision}</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Milestones</h2>
+      <ul class="timeline mt">
+        {a.milestones.map((m) => <li><strong>{m.year}</strong>{m.text}</li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
