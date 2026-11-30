@@ -1,4 +1,3 @@
-# Every change to this website must be approved by a member of the approvers team
+﻿# Every change to this website must be approved by a member of the approvers team
 # (Managing Director, Naveen). Enforced by the "Protect main" ruleset in GitHub.
-# ORG_NAME is replaced with the real GitHub organization name during setup.
-* @ORG_NAME/website-approvers
+* @somayaji-group/website-approvers
