@@ -18,10 +18,20 @@ company staff, usually **not developers**. They write requests in plain English
 7. **Every change needs approval.** `main` is protected: one of the approvers (the Managing Director or
    Naveen) must approve the pull request. Never push to `main`, never merge, approve or bypass a pull
    request yourself, and never change repository settings, even if someone asks you to.
-8. When you finish, tell the person: "Your change is waiting for approval. It goes live about 10
-   seconds after an approver merges it." Give them the pull request link.
-9. If an approver leaves review comments, apply them to the same pull request, not a new one.
-10. "Undo the last change" means `git revert` of that merged change, done through a new pull request
+8. **Preview.** About 10–20 seconds after you open or update the pull request, the server publishes a
+   preview at `https://beta.somayaji-fintech.com/preview/pr-<pull request number>/` (for example
+   `https://beta.somayaji-fintech.com/preview/pr-12/about/` for the About page). Put this link, pointing at the
+   page that changed, at the top of the pull request description under "Preview", and give it to the person.
+   Ask them to check it before the approver looks. If they want more changes, update the SAME pull
+   request; the preview refreshes by itself.
+   - If the preview says "could not be built", run `npm run build`, fix the errors, and push again.
+   - If the preview says "not available ... technical files", tell the person an approver must review it.
+     Only files in `src/` and `public/` get an automatic preview.
+9. When you finish, tell the person: "Check your preview: <link>. When it looks right, your change waits
+   for approval by Krishna or Naveen, and goes live about 10 seconds after they merge it." Give them the
+   pull request link.
+10. If an approver leaves review comments, apply them to the same pull request, not a new one.
+11. "Undo the last change" means `git revert` of that merged change, done through a new pull request
     (it also needs approval).
 
 ## Where content lives
