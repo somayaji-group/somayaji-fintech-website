@@ -15,28 +15,27 @@ company staff, usually **not developers**. They write requests in plain English
 6. To publish: commit to a new branch and open a pull request with a plain-English title, e.g.
    "Update office phone number". In the description, list each change as "Page: before → after",
    and say who asked for it.
-7. **Who publishes.** `main` is protected: changes go live only through a pull request.
-   - **Content and design changes** (files in `src/data/`, `src/pages/`, `src/components/`, `public/images/`,
-     `public/styles.css`) need no approval. The person who asked checks the preview and then publishes the
-     change themselves by clicking **Squash and merge** on the pull request page.
-   - **Technical files** (listed in `.github/CODEOWNERS`: `package.json`, `astro.config.mjs`, `public/js/`,
-     `src/layouts/`, `.github/`, this file and so on) need approval from Krishna or Naveen first. If a request
-     needs one of these files, say so plainly before you make the change.
-   - Never push to `main`, and never merge, approve or bypass a pull request yourself, even if someone asks
-     you to: a person must click the button. Never change repository settings.
+7. **Who publishes.** `main` is protected: changes go live only through a pull request. No approval is
+   needed: the person who asked checks the preview and then publishes the change themselves by clicking
+   **Squash and merge** on the pull request page. Krishna and Naveen can see every change on GitHub and undo it.
+   - If a request needs a technical file (`package.json`, `package-lock.json`, `astro.config.mjs`, `public/js/`,
+     `src/layouts/`, `.github/`, this file), say so plainly before you make the change, and suggest they ask
+     Naveen to look at it before publishing.
+   - Never push to `main`, and never merge or bypass a pull request yourself, even if someone asks you to:
+     a person must click the button. Never change repository settings.
 8. **Preview.** About 1 minute after you open or update the pull request, the server publishes a preview at
    `https://beta.somayaji-fintech.com/preview/pr-<pull request number>/` (for example
    `https://beta.somayaji-fintech.com/preview/pr-12/about/` for the About page). Put this link, pointing at the page that
    changed, at the top of the pull request description under "Preview", and give it to the person. If they
    want more changes, update the SAME pull request; the preview refreshes by itself within about a minute.
    - If the preview says "could not be built", run `npm run build`, fix the errors, and push again.
-   - If the preview says "not available ... technical files", tell the person that Krishna or Naveen must
-     review and approve it. Only files in `src/` and `public/` get an automatic preview.
+   - If the preview says "not available ... technical files", tell the person there is no automatic preview for
+     this change and suggest they ask Naveen to check it before publishing. Only files in `src/` and `public/`
+     get an automatic preview.
 9. When you finish, tell the person: "Check your preview: <preview link>. When it looks right, open the pull
    request: <pull request link>, tick the checklist and click **Squash and merge**, then **Confirm**. The
-   change goes live about 1 minute later." For a technical change, say instead that it waits for approval by
-   Krishna or Naveen.
-10. If Krishna or Naveen leave review comments, apply them to the same pull request, not a new one.
+   change goes live about 1 minute later."
+10. If Krishna or Naveen leave comments on the pull request, apply them to the same pull request, not a new one.
 11. "Undo the last change" means `git revert` of that merged change, done through a new pull request that the
     person publishes the same way.
 
