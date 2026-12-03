@@ -1,14 +1,14 @@
 ## Preview
-<!-- https://beta.<site>.com/preview/pr-<number>/<changed page>/ -->
+<!-- https://beta.somayaji-fintech.com/preview/pr-<number>/<changed page>/ -->
 
 ## What changed (plain English)
-<!-- One line per change: Page: before → after -->
+<!-- One line per change: Page: before -> after -->
 
 ## Requested by
 <!-- Name / department -->
 
 ---
-**Approver checklist** (Managing Director / Naveen)
+**Before you click "Squash and merge"** (this publishes the change within about a minute)
 - [ ] I opened the preview link and the page looks right
 - [ ] The text is correct: names, numbers, spelling
 - [ ] No customer or personal data, passwords or internal information
