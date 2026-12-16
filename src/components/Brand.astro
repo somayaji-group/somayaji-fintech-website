@@ -1,0 +1,8 @@
+---
+// Product name in the OrangeSUITE style: "Orange" in white, the rest in the accent colour.
+// Usage: <Brand name="OrangeONE" />
+interface Props { name: string; }
+const { name } = Astro.props;
+const rest = name.startsWith('Orange') ? name.slice(6) : name;
+---
+<span class="brand">{name.startsWith('Orange') && 'Orange'}<b>{rest}</b></span>

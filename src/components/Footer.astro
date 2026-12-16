@@ -1,42 +1,34 @@
 ---
+// Site footer. Contact details, certifications and group companies come from src/data/site.json.
+// Keep the Privacy Policy, Disclaimer and Grievance Redressal links: they are required.
 import site from '../data/site.json';
 const year = new Date().getFullYear();
+const c = site.contact;
+const showCin = !site.cin.includes('PLACEHOLDER');
 ---
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="foot-top">
       <div>
-        <h4>{site.name}</h4>
-        <p>{site.description}</p>
-        <p>A <a href={site.parent.url} rel="noopener">{site.parent.name}</a> company.</p>
+        <span class="foot-logo"><img src="/images/logo.png" alt={site.name} width="176" height="38" /></span>
+        <p class="foot-brief">{site.footerBrief}</p>
+        <div class="foot-certs">{site.certifications.map((x) => <span>{x.name}</span>)}</div>
       </div>
-      <div>
-        <h4>Explore</h4>
-        <ul class="footer-links">
-          {site.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul class="footer-links">
-          <li><a href="/privacy/">Privacy Policy</a></li>
-          <li><a href="/terms/">Terms of Use</a></li>
-          <li><a href="/grievance/">Grievance Redressal</a></li>
-          <li><a href="/disclaimer/">Disclaimer</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul class="footer-links">
-          <li><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
-          <li><a href={`tel:${site.contact.phone.replace(/[^+\d]/g, '')}`}>{site.contact.phone}</a></li>
-          {site.contact.addressLines.map((l) => <li>{l}</li>)}
-        </ul>
-      </div>
+      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/who-we-serve/">Who we serve</a></li><li><a href="/leadership/">Leadership</a></li><li><a href="/careers/">Career</a></li></ul></div>
+      <div><h4>Solutions</h4><ul><li><a href="/platform/orangeone/">OrangeONE</a></li><li><a href="/platform/orangecredos/">OrangeCREDOS</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li><li><a href="/partner/white-label/">White-label</a></li></ul></div>
+      <div><h4>{site.parent.name}</h4><ul>
+        {site.groupCompanies.map((g) => <li>{g.url ? <a href={g.url} rel="noopener">{g.name} ↗</a> : <span class="muted">{g.name}</span>}</li>)}
+      </ul></div>
+      <div><h4>Contact</h4><ul><li><a href={`mailto:${c.email}`}>{c.email}</a></li><li><a href={`tel:${c.phoneLink}`}>{c.phone}</a></li><li><a href="/contact/">Request a demo</a></li></ul></div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; {year} {site.legalName}. All rights reserved.</span>
-      <span>CIN: {site.cin}</span>
+    <div class="foot-mid">
+      <div><h4>Visit us</h4><p>{c.addressLines.map((l, i) => <>{l}{i < c.addressLines.length - 1 && <>,<br /></>}</>)}</p></div>
+      <div><h4>Supported lending products</h4><p>Retail loans · MSME loans · Agri loans</p></div>
+      <div><h4>Integration framework</h4><p>Core banking, payments, Aadhaar, PAN, GST, credit bureaus, CKYC, ULI, JanSamarth and 100+ APIs</p></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© {year} {site.legalName.replace(/\.$/, "")}. All rights reserved.{showCin && <> CIN: {site.cin}</>}</span>
+      <nav class="foot-legal" aria-label="Legal"><a href="/terms/">Terms of use</a><a href="/privacy/">Privacy policy</a><a href="/cookies/">Cookie policy</a><a href="/disclaimer/">Disclaimer</a><a href="/grievance/">Grievance redressal</a><a href="/sitemap/">Sitemap</a></nav>
     </div>
   </div>
 </footer>

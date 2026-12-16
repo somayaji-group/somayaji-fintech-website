@@ -18,7 +18,7 @@ const c = site.contact;
         <h2>Reach us</h2>
         <ul class="info-list">
           <li><strong>Email</strong><a href={`mailto:${c.email}`}>{c.email}</a></li>
-          <li><strong>Phone</strong><a href={`tel:${c.phone.replace(/[^+\d]/g, '')}`}>{c.phone}</a></li>
+          <li><strong>Phone</strong><a href={`tel:${c.phoneLink}`}>{c.phone}</a></li>
           <li><strong>Office</strong>{c.addressLines.map((l) => <>{l}<br /></>)}</li>
           <li><strong>Working hours</strong>{c.hours}</li>
         </ul>
