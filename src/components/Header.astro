@@ -1,22 +1,43 @@
 ---
+// Main menu. The menu items and their drop-down links come from "nav" in src/data/site.json.
 import site from '../data/site.json';
 const path = Astro.url.pathname.replace(/\/?$/, '/');
-const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
-// To use a real logo: put the file at public/images/logo.svg (or .png) and set logo below.
-const logo = '';
+const matches = (href: string) => !!href && href.startsWith('/') && (href === '/' ? path === '/' : path.startsWith(href));
+const brandParts = (label: string) => [label.slice(0, 6), label.slice(6)];
+const logo = '/images/logo.png';
 ---
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label={`${site.name} home`}>
-      {logo ? <img src={logo} alt={site.name} /> : <span class="logo-mark" aria-hidden="true">S</span>}
-      <span>{site.name}</span>
-    </a>
+<header class="site-head" id="top">
+  <div class="wrap head-row">
+    <a class="logo" href="/" aria-label={`${site.name} home`}><img src={logo} alt={site.name} width="213" height="46" /></a>
     <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open menu" />
-    <label class="nav-toggle-label" for="nav-toggle" aria-hidden="true">&#9776;</label>
     <nav class="nav" aria-label="Main">
-      {site.nav.map((item) => (
-        <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>
-      ))}
+      <ul>
+        {site.nav.map((item: any) => item.links ? (
+          <li class={item.links.some((l: any) => matches(l.href)) ? 'current' : undefined}>
+            <button class="nav-btn" type="button" aria-haspopup="true">{item.label} <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+            <div class="mega"><div class="mega-in">
+              <div class="mega-intro">
+                <h3>{item.title}</h3><p>{item.text}</p>
+                {item.button && <a class="btn btn-white" href={item.button.href}>{item.button.label}</a>}
+              </div>
+              <div class="mega-links">
+                {item.links.map((l: any) => (
+                  <a href={l.href} rel={l.external ? 'noopener' : undefined} aria-current={matches(l.href) && path === l.href ? 'page' : undefined}>
+                    {l.brand
+                      ? <strong class="brand">{brandParts(l.label)[0]}<b>{brandParts(l.label)[1]}</b>{l.external && ' ↗'}</strong>
+                      : <strong>{l.label}{l.external && ' ↗'}</strong>}
+                    <span>{l.desc}</span>
+                  </a>
+                ))}
+              </div>
+            </div></div>
+          </li>
+        ) : (
+          <li><a class="nav-btn" href={item.href} aria-current={matches(item.href) ? 'page' : undefined}>{item.label}</a></li>
+        ))}
+      </ul>
     </nav>
+    <a class="btn btn-orange head-cta" href="/contact/">Request a demo</a>
+    <label class="burger" for="nav-toggle" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M4 8h20M4 14h20M4 20h20" stroke="#fff" stroke-width="2.4"/></svg></label>
   </div>
 </header>

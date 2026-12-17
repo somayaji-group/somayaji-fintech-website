@@ -1,0 +1,27 @@
+---
+// A readable list of every page. The machine-readable version is /sitemap.xml.
+import Base from '../layouts/Base.astro';
+import site from '../data/site.json';
+const groups = site.nav.filter((n: any) => n.links).map((n: any) => ({ label: n.label, links: n.links }));
+const general = [
+  { label: 'Home', href: '/' }, { label: 'Our solutions', href: '/solutions/' }, { label: 'Contact', href: '/contact/' },
+];
+const legal = [
+  { label: 'Terms of use', href: '/terms/' }, { label: 'Privacy policy', href: '/privacy/' }, { label: 'Cookie policy', href: '/cookies/' },
+  { label: 'Disclaimer', href: '/disclaimer/' }, { label: 'Grievance redressal', href: '/grievance/' },
+];
+---
+<Base title="Sitemap" description={`Every page on the ${site.name} website.`}>
+  <section class="page-hero">
+    <div class="wrap"><h1>Sitemap</h1><p>Every page on this website.</p></div>
+  </section>
+  <section class="section">
+    <div class="wrap grid grid-3">
+      <div><h3>General</h3><ul class="sitemap-list">{general.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>
+      {groups.map((g: any) => (
+        <div><h3>{g.label}</h3><ul class="sitemap-list">{g.links.map((l: any) => <li><a href={l.href} rel={l.external ? 'noopener' : undefined}>{l.label}{l.external && ' ↗'}</a></li>)}</ul></div>
+      ))}
+      <div><h3>Legal</h3><ul class="sitemap-list">{legal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>
+    </div>
+  </section>
+</Base>
