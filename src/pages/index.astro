@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
 const h = site.home;
+const companies = site.groupCompanies.filter((g) => g.url !== site.parent.url);
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization',
   name: site.legalName, url: 'https://www.somayaji-fintech.com/',
@@ -276,6 +277,44 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     <div class="cert-band"><p class="cert-title">Certified for quality, information security and process maturity</p><div class="certs" aria-label="Certifications">
       {site.certifications.map((x, i) => <div class="cert"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2l11 4v8c0 7-5 12-11 14C9 26 4 21 4 14V6z" fill={i === 0 ? "#fd871b" : "#fff"}/><path d="M10 15l4 4 7-8" fill="none" stroke={i === 0 ? "#fff" : "#000"} stroke-width="2.4"/></svg><div><strong>{x.name}</strong><span>{x.text}</span></div></div>)}
     </div></div>
+  </div>
+</section>
+
+<!-- SOMAYAJI GROUP: text and company links come from src/data/site.json ("home.group" and "groupCompanies") -->
+<section class="group" id="group" aria-labelledby="group-title">
+  <div class="wrap group-grid">
+    <div class="group-intro">
+      <p class="kicker">{h.group.kicker}</p>
+      <h2 class="h2" id="group-title">{h.group.title}</h2>
+      <p class="lede">{h.group.text}</p>
+      <a class="group-home" href={site.parent.url} target="_blank" rel="noopener">
+        <img src="/images/somayaji-group-logo.png" alt={site.parent.name} width="210" height="42" />
+        <span>Visit {site.parent.name} ↗</span>
+      </a>
+    </div>
+    <ul class="companies">
+      <li class="co here">
+        <span class="co-tag">You are here</span>
+        <h3>{site.name}</h3>
+        <p>{h.group.thisCompany}</p>
+      </li>
+      {companies.map((g) => g.url ? (
+        <li class="co">
+          <a href={g.url} target="_blank" rel="noopener">
+            <h3>{g.name}</h3>
+            <p>{g.description}</p>
+            <span class="co-link">Visit site ↗</span>
+          </a>
+        </li>
+      ) : (
+        <li class="co co-static">
+          <div class="co-body">
+            <h3>{g.name}</h3>
+            <p>{g.description}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
   </div>
 </section>
 

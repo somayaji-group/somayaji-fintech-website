@@ -50,15 +50,18 @@
     },
     {
       "name": "SOMAYAJI Creatives",
-      "url": ""
+      "url": "",
+      "description": "Institutional branding, strategic communication and cinematic storytelling."
     },
     {
       "name": "SOMAYAJI RegTECH",
-      "url": ""
+      "url": "",
+      "description": "Regulatory, strategic and digital transformation consulting for banking and financial services."
     },
     {
       "name": "SOMAYAJI TechSERV",
-      "url": "https://www.somayaji-techserv.com/"
+      "url": "https://www.somayaji-techserv.com/",
+      "description": "The services arm of the group, and home of OrangeFINNEX, the multi-lender credit marketplace."
     }
   ],
   "social": {
@@ -208,7 +211,13 @@
         "value": "ISO 27001",
         "label": "certified, with ISO 9001 and CMMI Level 3"
       }
-    ]
+    ],
+    "group": {
+      "kicker": "Part of the SOMAYAJI Group",
+      "title": "One group. Four specialist companies.",
+      "text": "SOMAYAJI FinTECH is backed by a banking and financial services group that brings technology, consulting, branding and services together for financial institutions.",
+      "thisCompany": "The technology innovation arm of the group, building OrangeSUITE for banks and financial institutions."
+    }
   },
   "about": {
     "intro": "[PLACEHOLDER] Somayaji Fintech, part of Somayaji Group, was founded to give Indian banks secure, practical and affordable technology. Replace this paragraph with the company's real story.",
