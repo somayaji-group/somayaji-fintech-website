@@ -10,6 +10,8 @@ interface Props { title?: string; fullTitle?: string; description?: string; noin
 const { title, description = site.description, noindex = false } = Astro.props;
 const fullTitle = Astro.props.fullTitle ?? (title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`);
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
+// Changes with every build, so browsers fetch the new stylesheet and script instead of an old saved copy.
+const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 ---
 <!doctype html>
 <html lang="en">
@@ -26,7 +28,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={site.name} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href={`/styles.css?v=${v}`} />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -39,6 +41,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       <p>This website uses only essential cookies needed for it to work. We do not use tracking or advertising cookies. See our <a href="/privacy/">Privacy Policy</a>.</p>
       <button class="btn" type="button" id="cookie-ok">OK</button>
     </div>
-    <script src="/js/site.js" is:inline defer></script>
+    <script src={`/js/site.js?v=${v}`} is:inline defer></script>
   </body>
 </html>
