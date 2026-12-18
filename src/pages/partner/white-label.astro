@@ -1,20 +1,143 @@
 ---
+// Page built from the approved inner-page design (partner-white-label.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "White-Label Lending & Banking Platform | SOMAYAJI FinTECH";
+const description = "Launch lending and operations technology under your own brand on OrangeSUITE's secure, AI-enabled, API-first platform.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Partner",
+      "item": "https://somayaji-fintech.com/partner/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "White-label",
+      "item": "https://somayaji-fintech.com/partner/white-label/"
+    }
+  ]
+};
 ---
-<Base title="White-label with us" description="Offer OrangeSUITE under your own brand.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Partner</p>
-      <h1>White-label with us</h1>
-      <p>Our platform, your brand.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="placeholder-note">[PLACEHOLDER] Details of the white-label programme will be added here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/partner/">Partner</a> / White-label</p>
+<p class="hero-eyebrow x-b7ebac">White-label with us</p>
+<h1>Our platform. <span class="line2">Your brand.</span></h1>
+<p class="sub">Offer proven lending and operations technology to your customers under your own name, without spending years building it from scratch.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="/contact/#white-label">Discuss a white-label partnership</a><a class="btn btn-ghost-light" href="/platform/">See the platform</a></div></div></div></div></section>
+<section class="s-white" id="what">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">What white-label means</p>
+<h2 class="h2">Your customers see your brand. We run the technology.</h2></div>
+<div>
+<p class="body">Building a lending or operations platform for financial institutions takes years: rule engines, integrations, security certifications and the experience to implement it all. White-labelling lets you skip that.</p>
+<p class="body">You offer OrangeSUITE technology to your customers under your own name, logo and colours. We provide the platform, configure it for your products and support it behind the scenes, so you can focus on your customers and your market.</p></div></div></div></section>
+<section class="s-grad" id="get">
+<div class="wrap">
+<p class="kicker">What you get</p>
+<h2 class="h2">Everything you need to launch, under your name.</h2>
+<div class="lc x-be8386">
+<div>
+<h3>Your brand, everywhere</h3>
+<p>Your name, logo and colours on every customer and partner journey.</p></div>
+<div>
+<h3>A proven foundation</h3>
+<p>The same secure, AI-enabled, API-first platform that powers OrangeSUITE.</p></div>
+<div>
+<h3>Configured for you</h3>
+<p>Products, rules, documents and workflows set up to your policies.</p></div>
+<div>
+<h3>Backed by our team</h3>
+<p>Implementation, training and ongoing support from people who know banking technology.</p></div></div></div></section>
+<section class="s-grey" id="offer">
+<div class="wrap">
+<p class="kicker">What you can offer</p>
+<h2 class="h2">Choose the solutions to put your name on.</h2>
+<div class="lc x-3a388e">
+<div class="bar">
+<h3><span class="brand">Orange<b>CREDOS</b></span></h3>
+<p>A complete digital lending journey: leads, onboarding, KYC, origination, servicing, collections and recovery.</p></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>ONE</b></span></h3>
+<p>A governed workplace for operations: workflow, approvals, HR, finance, helpdesk and analytics.</p></div>
+<div class="bar">
+<h3>Individual modules</h3>
+<p>Selected modules, such as digital onboarding or KYC, embedded in your own product.</p></div></div></div></section>
+<section class="s-white" id="who">
+<div class="wrap">
+<p class="kicker">Who it's for</p>
+<h2 class="h2">Built for partners who want to move fast.</h2>
+<div class="lc x-3a388e">
+<div>
+<h3>Fintechs</h3>
+<p>Launch lending or operations products without a multi-year build.</p></div>
+<div>
+<h3>Technology firms and system integrators</h3>
+<p>Add a proven banking platform to your offering.</p></div>
+<div>
+<h3>Lender networks</h3>
+<p>Offer a common platform to your member institutions.</p></div></div></div></section>
+<section class="s-grey" id="split">
+<div class="wrap">
+<p class="kicker">Who does what</p>
+<h2 class="h2">Clear responsibilities from day one.</h2>
+<div class="resp">
+<div>
+<h3>You</h3>
+<ul>
+<li>Your brand and customer relationships</li>
+<li>Sales and pricing to your customers</li>
+<li>First-line customer contact</li>
+<li>Your product roadmap and market</li></ul></div>
+<div>
+<h3>SOMAYAJI FinTECH</h3>
+<ul>
+<li>The platform, hosting and security</li>
+<li>Configuration and implementation</li>
+<li>Upgrades and new features</li>
+<li>Second-line technical support</li></ul></div></div></div></section>
+<section class="s-white" id="how">
+<div class="wrap">
+<p class="kicker">How it works</p>
+<h2 class="h2">From conversation to launch.</h2>
+<ol class="seq x-7ed04b">
+<li>
+<h3>Scope</h3>
+<p>We agree which modules, products and journeys you'll offer.</p></li>
+<li>
+<h3>Brand and configure</h3>
+<p>We apply your brand and set up the platform for your products and policies.</p></li>
+<li>
+<h3>Test</h3>
+<p>You and your first customers test the journeys before launch.</p></li>
+<li>
+<h3>Launch</h3>
+<p>You go live to your customers, with our team supporting you.</p></li></ol></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Launch under your <em>own name.</em></h2>
+<p>Tell us what you want to offer and to whom. We'll scope it with you.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/#white-label">Discuss a white-label partnership</a><a class="btn btn-white" href="/partner/become-a-partner/">Become a partner</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

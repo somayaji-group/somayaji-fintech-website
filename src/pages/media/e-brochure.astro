@@ -1,21 +1,151 @@
 ---
+// Page built from the approved inner-page design (media-e-brochure.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "OrangeSUITE e-Brochure | SOMAYAJI FinTECH";
+const description = "Download the OrangeSUITE e-Brochure: how one AI-enabled platform runs your institution, digitises lending and connects you to the credit market.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "OrangeSUITE for banks and financial institutions.",
+        "item": "https://somayaji-fintech.com/media/e-brochure/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is the e-Brochure free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Fill in the short form and the PDF downloads immediately. We also email you a copy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I share it with my team?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Please share it with anyone at your institution who is involved in the decision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I be contacted after downloading?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We may send relevant updates. You can unsubscribe at any time, and we never share your details outside the SOMAYAJI Group."
+        }
+      }
+    ]
+  }
+];
 ---
-<Base title="e-Brochure" description="Download the OrangeSUITE e-Brochure.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Media</p>
-      <h1>e-Brochure</h1>
-      <p>OrangeSUITE for banks and financial institutions, in four pages.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="placeholder-note">[PLACEHOLDER] The e-Brochure will be available to download here. Until then, request a copy through the contact page.</p>
-      <div class="btn-row"><a class="btn btn-orange" href="/contact/">Request the e-Brochure</a></div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<div class="formwrap">
+<div>
+<p class="crumbs">Media / e-Brochure</p>
+<p class="hero-eyebrow">e-Brochure</p>
+<h1>OrangeSUITE for banks and financial institutions.</h1>
+<p class="sub">How one platform runs your institution, digitises lending end to end and connects you to the credit market.</p>
+<h3 class="x-27ba4c">What's inside</h3>
+<ul class="whatin">
+<li>Why one platform beats dozens of disconnected systems</li>
+<li>OrangeONE, OrangeCREDOS and OrangeFINNEX, explained</li>
+<li>The seven-stage digital lending journey</li>
+<li>Integrations, security and certifications</li>
+<li>Why institutions choose SOMAYAJI</li></ul></div>
+<form action="/api/contact" class="fc" data-form="brochure" data-subject="Product enquiry" method="post" novalidate="">
+<h2>Get the e-Brochure</h2><input name="site" type="hidden" value="fintech"/><input name="started_at" type="hidden" value=""/>
+<div aria-hidden="true" class="hp">
+<label>Leave this empty<input autocomplete="off" name="company_website" tabindex="-1" type="text"/></label></div>
+<div class="row2">
+<label>Name<input autocomplete="name" name="name" required="" type="text"/></label>
+<label>Institution<input data-label="Institution" name="institution" required="" type="text"/></label></div>
+<div class="row2">
+<label>Work email<input autocomplete="email" name="email" required="" type="email"/></label>
+<label>Phone<input autocomplete="tel" name="phone" required="" type="tel"/></label></div>
+<label class="chk"><input name="consent" required="" type="checkbox" value="1"/><span>I agree that SOMAYAJI FinTECH may send me the brochure and relevant updates, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label><button class="btn btn-orange" type="submit">Download the e-Brochure</button>
+<p class="msg f-ok" hidden="" role="status">Your download has started. We've also emailed you a copy. Want to see OrangeSUITE live? <a class="x-1ee741" href="/contact/">Request a demo</a>.</p>
+<p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p>
+<p class="micro">We'll only use your details to send the brochure and relevant updates. You can unsubscribe at any time.</p></form></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">A look inside</p>
+<div aria-hidden="true" class="bro">
+<div class="cover"><small>SOMAYAJI FinTECH</small>Orange<br/>SUITE</div>
+<div><i class="o"></i><i></i><i></i><i class="w"></i><i></i><i class="w"></i></div>
+<div><i class="o"></i><i></i><i class="w"></i><i></i><i></i><i class="w"></i></div>
+<div><i class="o"></i><i class="w"></i><i></i><i></i><i class="w"></i><i></i></div></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Page by page</p>
+<h2 class="h2">What each page covers.</h2>
+<ol class="nsteps x-7ed04b">
+<li><span class="n">1</span>
+<h3>The belief</h3>
+<p>Every institution is its people, and why dozens of disconnected systems fail them.</p></li>
+<li><span class="n">2</span>
+<h3>The platform</h3>
+<p>Three solutions on one foundation, and the people each one serves.</p></li>
+<li><span class="n">3</span>
+<h3>The solutions</h3>
+<p>OrangeONE, OrangeCREDOS and OrangeFINNEX in detail, including the lending journey.</p></li>
+<li><span class="n">4</span>
+<h3>Why SOMAYAJI</h3>
+<p>Experience, speed to go-live, security and certifications.</p></li></ol></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Who it's for</p>
+<h2 class="h2">Useful for everyone on your evaluation team.</h2>
+<div class="cards">
+<div class="card"><span class="icon-dot"></span>
+<h3>CEO and board</h3>
+<p>The business case: one view of the institution, faster lending and lower risk.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>CTO and IT</h3>
+<p>The foundation, integrations, security and certifications.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Credit and operations</h3>
+<p>The loan journey and the modules your teams would use.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Compliance and risk</h3>
+<p>Audit trails, maker-checker and tracked obligations.</p></div></div></div></section>
+<section>
+<div class="wrap faq-grid">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>Is the e-Brochure free?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Fill in the short form and the PDF downloads immediately. We also email you a copy.</p></details>
+<details><summary>Can I share it with my team?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Please share it with anyone at your institution who is involved in the decision.</p></details>
+<details><summary>Will I be contacted after downloading?<span aria-hidden="true" class="pm">+</span></summary>
+<p>We may send relevant updates. You can unsubscribe at any time, and we never share your details outside the SOMAYAJI Group.</p></details></div></div></section>
+<section class="lcta dk">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Rather see it <em>live?</em></h2>
+<p>Book a demo tailored to your institution's own processes.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/platform/">Explore the platform</a></div></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

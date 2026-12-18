@@ -1,27 +1,62 @@
 ---
-// A readable list of every page. The machine-readable version is /sitemap.xml.
+// Page built from the approved inner-page design (sitemap.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../layouts/Base.astro';
-import site from '../data/site.json';
-const groups = site.nav.filter((n: any) => n.links).map((n: any) => ({ label: n.label, links: n.links }));
-const general = [
-  { label: 'Home', href: '/' }, { label: 'Our solutions', href: '/solutions/' }, { label: 'Contact', href: '/contact/' },
-];
-const legal = [
-  { label: 'Terms of use', href: '/terms/' }, { label: 'Privacy policy', href: '/privacy/' }, { label: 'Cookie policy', href: '/cookies/' },
-  { label: 'Disclaimer', href: '/disclaimer/' }, { label: 'Grievance redressal', href: '/grievance/' },
-];
+const title = "Sitemap | SOMAYAJI FinTECH";
+const description = "Every page on the SOMAYAJI FinTECH website.";
 ---
-<Base title="Sitemap" description={`Every page on the ${site.name} website.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Sitemap</h1><p>Every page on this website.</p></div>
-  </section>
-  <section class="section">
-    <div class="wrap grid grid-3">
-      <div><h3>General</h3><ul class="sitemap-list">{general.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>
-      {groups.map((g: any) => (
-        <div><h3>{g.label}</h3><ul class="sitemap-list">{g.links.map((l: any) => <li><a href={l.href} rel={l.external ? 'noopener' : undefined}>{l.label}{l.external && ' ↗'}</a></li>)}</ul></div>
-      ))}
-      <div><h3>Legal</h3><ul class="sitemap-list">{legal.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul></div>
-    </div>
-  </section>
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero x-d73530">
+<div class="wrap">
+<h1>Sitemap</h1>
+<p class="sub">Every page on the SOMAYAJI FinTECH website.</p></div></section>
+<section class="x-4332a6">
+<div class="wrap">
+<div class="smap">
+<div>
+<h3>Home</h3>
+<ul>
+<li><a href="/">Home</a></li></ul>
+<h3>About</h3>
+<ul>
+<li><a href="/about/">About us</a></li>
+<li><a href="/about/leadership/">Leadership</a></li>
+<li><a href="/about/who-we-serve/">Who we serve</a></li>
+<li><a href="/about/career/">Career</a></li></ul></div>
+<div>
+<h3>Platform</h3>
+<ul>
+<li><a href="/platform/">Platform overview</a></li>
+<li><a href="/platform/orangeone/">OrangeONE</a></li>
+<li><a href="/platform/orangecredos/">OrangeCREDOS</a></li>
+<li><a href="https://www.somayaji-techserv.com/">OrangeFINNEX ↗</a></li></ul>
+<h3>Partner</h3>
+<ul>
+<li><a href="/partner/">Partner ecosystem</a></li>
+<li><a href="/partner/become-a-partner/">Become a partner</a></li>
+<li><a href="/partner/white-label/">White-label with us</a></li></ul></div>
+<div>
+<h3>Media</h3>
+<ul>
+<li><a href="/media/case-studies/">Case studies</a></li>
+<li><a href="/media/blogs/">Blogs</a>
+<ul>
+<li><a href="/media/blogs/los-vs-lms/">LOS vs LMS</a></li>
+<li><a href="/media/blogs/what-is-ckyc/">What is CKYC?</a></li>
+<li><a href="/media/blogs/maker-checker/">Maker-checker in banking</a></li></ul></li>
+<li><a href="/media/use-cases/">Use cases</a></li>
+<li><a href="/media/e-brochure/">e-Brochure</a></li></ul></div>
+<div>
+<h3>Contact</h3>
+<ul>
+<li><a href="/contact/">Contact and request a demo</a></li></ul>
+<h3>Legal</h3>
+<ul>
+<li><a href="/terms/">Terms of use</a></li>
+<li><a href="/privacy/">Privacy policy</a></li>
+<li><a href="/cookies/">Cookie policy</a></li>
+<li><a href="/disclaimer/">Disclaimer</a></li></ul></div></div></div></section>
+</div>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

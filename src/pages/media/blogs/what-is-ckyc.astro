@@ -1,22 +1,169 @@
 ---
+// Page built from the approved inner-page design (blog-what-is-ckyc.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../../layouts/Base.astro';
-import PageCta from '../../../components/PageCta.astro';
+const title = "What is CKYC? Central KYC Explained for Banks & NBFCs | SOMAYAJI FinTECH";
+const description = "CKYC is India's central KYC registry. Learn what it is, how the CKYC identifier works and how banks and NBFCs use it to onboard customers faster.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights",
+        "item": "https://somayaji-fintech.com/media/blogs/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "What is CKYC, and how does it speed up onboarding?",
+        "item": "https://somayaji-fintech.com/media/blogs/what-is-ckyc/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the full form of CKYC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "CKYC stands for Central Know Your Customer. The registry is the Central KYC Records Registry (CKYCR)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who operates the CKYC registry?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The registry is operated by CERSAI, the Central Registry of Securitisation Asset Reconstruction and Security Interest of India."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a CKYC number?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a 14-digit KYC identifier issued to a customer once their KYC record is registered in the CKYC registry."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do customers need to complete KYC again if they have a CKYC number?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often not in full. An institution can download the existing record with the customer's consent, though it may still ask for additional or updated information as its own policies and regulations require."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is CKYC the same as eKYC?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. eKYC verifies a customer electronically, for example through Aadhaar. CKYC is the central registry where completed KYC records are stored and shared."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What is CKYC, and how does it speed up onboarding?",
+    "description": "CKYC is India's central KYC registry. Learn what it is, how the CKYC identifier works and how banks and NBFCs use it to onboard customers faster.",
+    "author": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "mainEntityOfPage": "https://somayaji-fintech.com/media/blogs/what-is-ckyc/",
+    "inLanguage": "en-IN"
+  }
+];
 ---
-<Base title="What is CKYC" description="What is CKYC, and how does it speed up onboarding?">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">KYC &amp; compliance</p>
-      <h1>What is CKYC, and how does it speed up onboarding?</h1>
-      <p>Insights for financial institutions.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="prose">
-      <p class="placeholder-note">[PLACEHOLDER] Article text to be added.</p>
-      </div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<p class="crumbs"><a href="/media/blogs/">Insights</a> / KYC &amp; compliance</p>
+<h1 class="x-a2ecf5">What is CKYC, and how does it speed up onboarding?</h1>
+<div class="post-meta"><span><b>KYC &amp; compliance</b></span><span>5 min read</span><span>By SOMAYAJI FinTECH</span></div></div></section>
+<section class="x-cc0e58">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>Every regulated financial institution in India has to know its customer before it opens an account or grants a loan. For years, that meant every bank, NBFC, insurer and fund house collected the same documents from the same customer, verified them separately and stored them in their own systems.</p>
+<p><strong>Central KYC (CKYC)</strong> was created to end that repetition. It gives each customer one KYC record, held centrally, that regulated institutions can retrieve instead of starting from scratch.</p>
+<h2 id="what-is-ckyc">What is CKYC?</h2>
+<p>CKYC is India's <strong>Central KYC Records Registry (CKYCR)</strong>, a central repository of the KYC records of customers of regulated financial institutions. It is operated by the <strong>Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI)</strong> under the Prevention of Money-laundering rules, and applies to entities regulated by the RBI, SEBI, IRDAI and PFRDA.</p>
+<p>When a customer completes KYC with a regulated institution for the first time, the institution uploads their KYC details and documents to the registry. The registry then issues the customer a <strong>14-digit KYC identifier</strong>, often called the CKYC number or KIN.</p>
+<h2 id="how-ckyc-works">How CKYC works</h2>
+<p>The process has three simple parts:</p>
+<ol>
+<li><strong>Upload.</strong> When a new customer completes KYC, the institution uploads the record to the CKYC registry.</li>
+<li><strong>Identifier.</strong> The registry de-duplicates the record and generates a 14-digit KYC identifier, which is shared with the customer.</li>
+<li><strong>Download.</strong> When the customer approaches another regulated institution, that institution can search the registry and download the existing KYC record with the customer's consent, instead of collecting the documents again.</li>
+</ol>
+<p>When a customer's details change, such as a new address, the updated record is uploaded and made available to other institutions linked to that customer.</p>
+<h2 id="why-ckyc-matters-for-banks-and-nbfcs">Why CKYC matters for banks and NBFCs</h2>
+<p><strong>Faster onboarding.</strong> Downloading an existing, verified record takes far less time than collecting and checking documents from scratch. That means quicker account openings and quicker loan decisions.</p>
+<p><strong>Less paperwork for customers.</strong> Customers don't have to submit the same documents to every institution they deal with, which makes for a smoother first experience.</p>
+<p><strong>Consistent records.</strong> One central record reduces the risk of different institutions holding conflicting versions of the same customer's details.</p>
+<p><strong>Easier compliance.</strong> Uploading and updating records is a regulatory requirement. A disciplined CKYC process helps institutions meet it and show auditors a clean trail.</p>
+<h2 id="common-ckyc-challenges">Common CKYC challenges</h2>
+<p>In practice, many institutions find CKYC harder than it should be:</p>
+<ul>
+<li><strong>Manual uploads.</strong> Records are prepared and uploaded in batches, often by hand, which creates backlogs.</li>
+<li><strong>Rejected records.</strong> Incomplete data or poor-quality document images lead to rejections that must be fixed and resubmitted.</li>
+<li><strong>Scattered data.</strong> KYC information sits across branch files, the core banking system and separate onboarding tools.</li>
+<li><strong>Missed updates.</strong> Changes in customer details aren't always uploaded on time, and periodic KYC refresh dates are easy to miss.</li>
+</ul>
+<h2 id="how-technology-helps">How technology helps</h2>
+<p>A good KYC platform connects onboarding directly to the CKYC registry, so the registry is checked automatically at the start of every onboarding, records are validated before upload to avoid rejections, and new and updated records are uploaded without manual batching. It also keeps a central, audit-ready record of every customer's KYC status and refresh dates.</p>
+<p><strong>OrangeCKYC</strong>, part of OrangeSUITE, does exactly this. It works with OrangeEMBARK for digital onboarding, with eKYC, Aadhaar and PAN checks, and feeds verified customer data straight into the lending journey in OrangeCREDOS. Every document is stored once, securely, in the platform's document repository.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>What is the full form of CKYC?</strong>
+CKYC stands for Central Know Your Customer. The registry is the Central KYC Records Registry (CKYCR).</p>
+<p><strong>Who operates the CKYC registry?</strong>
+The registry is operated by CERSAI, the Central Registry of Securitisation Asset Reconstruction and Security Interest of India.</p>
+<p><strong>What is a CKYC number?</strong>
+It is a 14-digit KYC identifier issued to a customer once their KYC record is registered in the CKYC registry.</p>
+<p><strong>Do customers need to complete KYC again if they have a CKYC number?</strong>
+Often not in full. An institution can download the existing record with the customer's consent, though it may still ask for additional or updated information as its own policies and regulations require.</p>
+<p><strong>Is CKYC the same as eKYC?</strong>
+No. eKYC verifies a customer electronically, for example through Aadhaar. CKYC is the central registry where completed KYC records are stored and shared.</p>
+<div class="post-end">
+<h3>Make KYC fast, centralised and audit-ready.</h3>
+<div class="b"><a class="btn btn-line-dark" href="/platform/orangecredos/">Explore OrangeCREDOS</a><a class="btn btn-orange" href="/contact/">Request a demo</a></div></div></article></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Keep reading</p>
+<div class="posts x-b509a4"><a class="ins" href="/media/blogs/los-vs-lms/">
+<div><span>Digital lending · 6 min read</span>
+<h3>LOS vs LMS: what each system does in the loan journey</h3></div><span class="link">Read</span></a><a class="ins" href="/media/blogs/maker-checker/">
+<div><span>Banking operations · 5 min read</span>
+<h3>Maker-checker in banking: two sets of eyes on every critical action</h3></div><span class="link">Read</span></a></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

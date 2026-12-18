@@ -1,47 +1,369 @@
 ---
+// Page built from the approved inner-page design (about-who-we-serve.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "Software for Banks, NBFCs & Financial Institutions | SOMAYAJI FinTECH";
+const description = "How OrangeSUITE helps banks, co-operative banks, NBFCs and other financial institutions run operations, digitise lending and stay audit-ready.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://somayaji-fintech.com/about/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Who we serve",
+        "item": "https://somayaji-fintech.com/about/who-we-serve/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is OrangeSUITE suitable for co-operative banks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Co-operative banks are part of our Banks segment. OrangeSUITE is configured to their processes and implemented and supported by our team, so a large in-house IT team isn't needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "We are a small NBFC. Is the platform too big for us?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. You can start with the modules you need most, such as OrangeLOS and OrangeLMS, and add others as you grow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does OrangeSUITE replace our core banking system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It works alongside your core banking and payment systems and connects to them through APIs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can different branches follow different approval rules?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Approval hierarchies and business rules are configured to your policies, by product, amount, branch or role."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does implementation take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Requirements are signed off in days, and go-live follows a structured roll-out measured in months, not years."
+        }
+      }
+    ]
+  }
+];
 ---
-<Base title="Who we serve" description="Banks, co-operative banks, NBFCs and other financial institutions that use OrangeSUITE.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Who we serve</p>
-      <h1>Built for the institutions that keep finance moving.</h1>
-      <p>Banks, co-operative banks, NBFCs and other financial institutions.</p>
-    </div>
-  </section>
-  <section class="section" id="banks">
-    <div class="wrap">
-      <p class="eyebrow">Banks</p>
-      <h2>One platform, from head office to every branch.</h2>
-      <p class="lead">Commercial, co-operative and regional banks run branch networks under close supervision, and must show control over every decision.</p>
-      <div class="grid grid-2 mt">
-        <div class="card"><h3>The challenge</h3><ul class="feature-list"><li>Branches and departments on different applications</li><li>Approvals by email, paper and phone</li><li>Scattered KYC and missed refresh dates</li><li>Month-end reports that arrive late</li></ul></div>
-        <div class="card card-accent"><h3>What changes</h3><ul class="feature-list"><li>One governed workplace for every employee</li><li>Maker-checker on every critical decision</li><li>Centralised, audit-ready KYC</li><li>Live dashboards for leadership</li></ul></div>
-      </div>
-    </div>
-  </section>
-  <section class="section section-soft" id="nbfcs">
-    <div class="wrap">
-      <p class="eyebrow">NBFCs</p>
-      <h2>Lend faster, collect smarter.</h2>
-      <p class="lead">RBI-registered lenders reaching borrowers banks often under-serve, through branches, DSAs and partners.</p>
-      <div class="grid grid-2 mt">
-        <div class="card"><h3>The challenge</h3><ul class="feature-list"><li>Leads lost between channels</li><li>Credit decisions that vary by officer</li><li>Collections run on calls and spreadsheets</li></ul></div>
-        <div class="card card-accent"><h3>What changes</h3><ul class="feature-list"><li>Every enquiry captured and routed</li><li>Your credit policy, applied every time</li><li>Collections through to tracked recovery</li></ul></div>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="other-fis">
-    <div class="wrap">
-      <p class="eyebrow">Other FIs</p>
-      <h2>Serve more people with lean teams.</h2>
-      <p class="lead">Small finance banks, regional rural banks, housing finance companies, microfinance institutions and credit societies.</p>
-      <div class="grid grid-2 mt">
-        <div class="card"><h3>The challenge</h3><ul class="feature-list"><li>High volumes of small-ticket loans</li><li>KYC and reporting outgrowing headcount</li><li>Limited in-house IT capacity</li></ul></div>
-        <div class="card card-accent"><h3>What changes</h3><ul class="feature-list"><li>Digital lending from field to recovery</li><li>MIS and regulatory reports on demand</li><li>One view of the whole institution</li></ul></div>
-      </div>
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/about/">About</a> / Who we serve</p>
+<p class="hero-eyebrow x-b7ebac">Who we serve</p>
+<h1>Built for the institutions that keep finance moving.</h1>
+<p class="sub">Every financial institution serves people, but no two face the same pressures. Here is how OrangeSUITE fits banks, NBFCs and other financial institutions, challenge by challenge.</p></div></div></div></section>
+<section class="s-white" id="overview">
+<div class="wrap">
+<p class="kicker">Three kinds of institution</p>
+<h2 class="h2">One platform, configured for how you work.</h2>
+<p class="lede">Choose your institution to see its challenges and how OrangeSUITE answers each one.</p>
+<div class="segtiles"><a href="#banks"><span class="n">01</span>
+<h3>Banks</h3>
+<p>Commercial, co-operative and regional banks running head offices and branch networks.</p><span class="more">See how we help →</span></a><a href="#nbfcs"><span class="n">02</span>
+<h3>NBFCs</h3>
+<p>RBI-registered lenders growing through branches, DSAs and partners.</p><span class="more">See how we help →</span></a><a href="#other-fis"><span class="n">03</span>
+<h3>Other FIs</h3>
+<p>Small finance banks, RRBs, housing finance, microfinance and credit societies.</p><span class="more">See how we help →</span></a></div></div></section>
+<section class="seghead" id="banks">
+<div class="wrap">
+<p class="tag">01 · Banks</p>
+<h2>One platform, from head office to every branch.</h2>
+<p>Banks take deposits, lend and provide payment services to large numbers of customers through head offices, regional offices and branch networks, under close regulatory supervision.</p>
+<ul class="facts">
+<li>Commercial banks</li>
+<li>Co-operative banks</li>
+<li>Regional banks</li>
+<li>Head office to branch</li></ul></div></section>
+<section class="s-white">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Who they are</p>
+<p class="body">Banks must show control over every decision: who approved a loan, who changed a customer record and when a regulatory return was filed. That control is hard to prove when each department runs its own application.</p>
+<p class="body">Co-operative banks add member ownership and local roots. In India they answer to both the RBI and the Registrar of Co-operative Societies, and often run lean, with small IT teams and many processes still on paper.</p></div>
+<div>
+<p class="kicker">The challenges they face</p>
+<ol class="chal">
+<li>Branches, departments and back offices run on applications that don't share data.</li>
+<li>Approvals travel through email, paper notes and phone calls, with no single audit trail.</li>
+<li>KYC records are scattered, and refresh dates are easy to miss.</li>
+<li>Regulatory and legal obligations sit in spreadsheets and personal calendars.</li>
+<li>Leadership waits for month-end reports that arrive late and disagree with each other.</li>
+<li>Customers and members expect the speed of digital banks and fintech apps.</li></ol></div></div></div></section>
+<section class="s-grey">
+<div class="wrap">
+<p class="kicker">How OrangeSUITE helps banks</p>
+<h2 class="h2">Each challenge, matched to a solution.</h2>
+<div class="mtab">
+<div class="mrow h">
+<div>The challenge</div>
+<div>How OrangeSUITE helps</div>
+<div>Module</div></div>
+<div class="mrow">
+<div>Applications that don't share data</div>
+<div><b>One governed workplace</b> for every employee, from head office to the farthest branch, connected to your core banking system.</div>
+<div class="mod">OrangeONE</div></div>
+<div class="mrow">
+<div>Approvals by email and paper</div>
+<div><b>Structured approvals and maker-checker</b> put every critical decision on record, with a full audit trail.</div>
+<div class="mod">OrangeONE</div></div>
+<div class="mrow">
+<div>Files and circulars moving by hand</div>
+<div><b>e-files, notes and circulars online</b>, stored once in a secure document repository.</div>
+<div class="mod">OrangeE-OFFICE · OrangeECM</div></div>
+<div class="mrow">
+<div>Scattered KYC</div>
+<div><b>Centralised KYC</b> connected to the CKYC registry, with refresh dates tracked.</div>
+<div class="mod">OrangeCKYC</div></div>
+<div class="mrow">
+<div>Slow, paper-based lending</div>
+<div><b>A digital loan journey</b> for retail, MSME and agri loans across the branch network.</div>
+<div class="mod">OrangeCREDOS</div></div>
+<div class="mrow">
+<div>Late, conflicting reports</div>
+<div><b>Live dashboards</b> and MIS for every level of leadership, from branch to board.</div>
+<div class="mod">OrangeBI</div></div></div></div></section>
+<section class="s-orange x-c35888">
+<div class="wrap">
+<p class="kicker">What changes</p>
+<div class="outc">
+<div><strong>One view of the bank</strong>
+<p>Every branch, department and process visible in one place.</p></div>
+<div><strong>Faster turnaround</strong>
+<p>Approvals and loans move in hours or days, not weeks.</p></div>
+<div><strong>Audit-ready by default</strong>
+<p>Every decision recorded, every obligation tracked.</p></div></div></div></section>
+<section class="s-white x-61b33f">
+<div class="wrap">
+<div class="fitrow">
+<p>Where Banks usually start: OrangeONE for approvals and e-Office, then OrangeCREDOS for lending.</p>
+<div class="b"><a class="btn btn-outline" href="/platform/orangeone/">OrangeONE</a><a class="btn btn-outline" href="/platform/orangecredos/">OrangeCREDOS</a><a class="btn btn-black" href="/contact/">Request a demo</a></div></div></div></section>
+<section class="seghead" id="nbfcs">
+<div class="wrap">
+<p class="tag">02 · NBFCs</p>
+<h2>Lend faster. Collect smarter. Stay audit-ready.</h2>
+<p>Non-Banking Financial Companies are RBI-registered lenders that bring credit to people and businesses banks often under-serve.</p>
+<ul class="facts">
+<li>Vehicle and two-wheeler finance</li>
+<li>MSME lenders</li>
+<li>Microfinance</li>
+<li>Gold and consumer loans</li></ul></div></section>
+<section class="s-white">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Who they are</p>
+<p class="body">NBFCs lend to small businesses, self-employed borrowers, vehicle buyers and rural households. Most cannot take demand deposits, so growth depends on efficient lending, branch networks and partnerships with DSAs and merchants.</p>
+<p class="body">As NBFCs grow, regulators expect the same discipline as banks: consistent credit decisions, fair collection practices and records that stand up to inspection.</p></div>
+<div>
+<p class="kicker">The challenges they face</p>
+<ol class="chal">
+<li>High lead volumes from DSAs, partners and digital channels, many lost along the way.</li>
+<li>Manual KYC and document collection slow down onboarding.</li>
+<li>Credit decisions vary by branch or credit officer.</li>
+<li>Collections depend on phone calls and spreadsheets.</li>
+<li>Overdue accounts slip into legal recovery without tracking.</li>
+<li>Growing regulatory scrutiny at every step.</li></ol></div></div></div></section>
+<section class="s-grey">
+<div class="wrap">
+<p class="kicker">How OrangeSUITE helps NBFCs</p>
+<h2 class="h2">Each challenge, matched to a solution.</h2>
+<div class="mtab">
+<div class="mrow h">
+<div>The challenge</div>
+<div>How OrangeSUITE helps</div>
+<div>Module</div></div>
+<div class="mrow">
+<div>Lost leads</div>
+<div><b>Every enquiry captured and routed</b>, from DSAs, partners, branches and digital channels.</div>
+<div class="mod">OrangeLEAD</div></div>
+<div class="mrow">
+<div>Slow onboarding</div>
+<div><b>Digital onboarding</b> with eKYC, CKYC, Aadhaar and PAN checks.</div>
+<div class="mod">OrangeEMBARK · OrangeCKYC</div></div>
+<div class="mrow">
+<div>Inconsistent decisions</div>
+<div><b>Your credit policy applied every time</b> through configurable rule engines, with bank statement analysis and bureau checks.</div>
+<div class="mod">OrangeLOS</div></div>
+<div class="mrow">
+<div>Collections on spreadsheets</div>
+<div><b>Loan servicing, reminders and field collection</b> working from the same live data.</div>
+<div class="mod">OrangeLMS</div></div>
+<div class="mrow">
+<div>Untracked recovery</div>
+<div><b>Legal recovery and case tracking</b>, fully compliant.</div>
+<div class="mod">OrangeLEGAL</div></div>
+<div class="mrow">
+<div>Back office on many tools</div>
+<div><b>HR, finance, helpdesk and compliance</b> in one governed workplace.</div>
+<div class="mod">OrangeONE</div></div></div></div></section>
+<section class="s-orange x-c35888">
+<div class="wrap">
+<p class="kicker">What changes</p>
+<div class="outc">
+<div><strong>More leads converted</strong>
+<p>No enquiry lost between channels.</p></div>
+<div><strong>Consistent decisions</strong>
+<p>The same policy, applied by every branch and officer.</p></div>
+<div><strong>Better collections</strong>
+<p>Every overdue account tracked through to recovery.</p></div></div></div></section>
+<section class="s-white x-61b33f">
+<div class="wrap">
+<div class="fitrow">
+<p>Where NBFCs usually start: OrangeCREDOS for the full loan journey, then OrangeONE for the back office.</p>
+<div class="b"><a class="btn btn-outline" href="/platform/orangecredos/">OrangeCREDOS</a><a class="btn btn-outline" href="/platform/orangeone/">OrangeONE</a><a class="btn btn-black" href="/contact/">Request a demo</a></div></div></div></section>
+<section class="seghead" id="other-fis">
+<div class="wrap">
+<p class="tag">03 · Other financial institutions</p>
+<h2>Serve more people with lean teams.</h2>
+<p>A wide range of regulated institutions bring financial services to specific communities, often in semi-urban and rural areas.</p>
+<ul class="facts">
+<li>Small finance banks</li>
+<li>Regional rural banks</li>
+<li>Housing finance companies</li>
+<li>Microfinance institutions</li>
+<li>Credit co-operative societies</li></ul></div></section>
+<section class="s-white">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Who they are</p>
+<p class="body">These institutions serve large numbers of customers with small-ticket products and lean teams. Field staff and branches do much of the work, and documentation and reporting demands keep growing.</p>
+<p class="body">Most have limited in-house IT capacity, so they need technology that is configured, implemented and supported for them, not a toolkit to build on.</p></div>
+<div>
+<p class="kicker">The challenges they face</p>
+<ol class="chal">
+<li>High volumes of small-ticket loans, handled by field teams and branches.</li>
+<li>KYC, documentation and reporting demands that grow faster than headcount.</li>
+<li>Operations spread across registers, spreadsheets and disconnected systems.</li>
+<li>Limited in-house IT capacity to build or maintain technology.</li></ol></div></div></div></section>
+<section class="s-grey">
+<div class="wrap">
+<p class="kicker">How OrangeSUITE helps other financial institutions</p>
+<h2 class="h2">Each challenge, matched to a solution.</h2>
+<div class="mtab">
+<div class="mrow h">
+<div>The challenge</div>
+<div>How OrangeSUITE helps</div>
+<div>Module</div></div>
+<div class="mrow">
+<div>High loan volumes</div>
+<div><b>The full loan journey digitised</b>, from field enquiry to collection and recovery.</div>
+<div class="mod">OrangeCREDOS</div></div>
+<div class="mrow">
+<div>Growing KYC demands</div>
+<div><b>KYC centralised</b>, current and audit-ready.</div>
+<div class="mod">OrangeCKYC</div></div>
+<div class="mrow">
+<div>Disconnected operations</div>
+<div><b>HR, finance, approvals and helpdesk</b> in one governed workplace.</div>
+<div class="mod">OrangeONE</div></div>
+<div class="mrow">
+<div>Reporting load</div>
+<div><b>MIS and regulatory reports</b> generated from live system data.</div>
+<div class="mod">OrangeBI</div></div>
+<div class="mrow">
+<div>Small IT team</div>
+<div><b>Configured, implemented and supported</b> by our team, so no large IT department is needed.</div>
+<div class="mod">Our team</div></div></div></div></section>
+<section class="s-orange x-c35888">
+<div class="wrap">
+<p class="kicker">What changes</p>
+<div class="outc">
+<div><strong>More customers per employee</strong>
+<p>Less paperwork for every loan and every account.</p></div>
+<div><strong>Cleaner compliance</strong>
+<p>KYC, reports and obligations under control.</p></div>
+<div><strong>One view</strong>
+<p>The whole institution visible in one place.</p></div></div></div></section>
+<section class="s-white x-61b33f">
+<div class="wrap">
+<div class="fitrow">
+<p>Where other FIs usually start: OrangeCREDOS and OrangeCKYC, with OrangeONE as operations grow.</p>
+<div class="b"><a class="btn btn-outline" href="/platform/orangecredos/">OrangeCREDOS</a><a class="btn btn-outline" href="/platform/orangeone/">OrangeONE</a><a class="btn btn-black" href="/contact/">Request a demo</a></div></div></div></section>
+<section class="s-grey" id="roles">
+<div class="wrap">
+<p class="kicker">Who uses OrangeSUITE</p>
+<h2 class="h2">Every role in the institution gets what it needs.</h2>
+<p class="lede">Whatever kind of institution you run, the same people rely on OrangeSUITE every day.</p>
+<div class="rgrid x-3a388e">
+<div><span class="r">Board and CEO</span>
+<h3>One view of the institution</h3>
+<p>Live dashboards on lending, operations and compliance, without waiting for month-end.</p></div>
+<div><span class="r">CTO and IT</span>
+<h3>One platform to manage</h3>
+<p>API-first integration with core banking and 100+ services, certified security and fewer systems to maintain.</p></div>
+<div><span class="r">Credit and lending</span>
+<h3>Faster, consistent decisions</h3>
+<p>Rule engines, bureau checks and bank statement analysis in one journey.</p></div>
+<div><span class="r">Operations</span>
+<h3>Paperless daily work</h3>
+<p>Files, approvals, HR and procurement in one workplace.</p></div>
+<div><span class="r">Compliance and risk</span>
+<h3>Proof of control</h3>
+<p>Maker-checker, audit trails and tracked obligations for every critical action.</p></div>
+<div><span class="r">Branches and field teams</span>
+<h3>Less paperwork</h3>
+<p>Digital onboarding, collections and requests from the branch or the field.</p></div></div></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>Is OrangeSUITE suitable for co-operative banks?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Co-operative banks are part of our Banks segment. OrangeSUITE is configured to their processes and implemented and supported by our team, so a large in-house IT team isn't needed.</p></details>
+<details><summary>We are a small NBFC. Is the platform too big for us?<span aria-hidden="true" class="pm">+</span></summary>
+<p>No. You can start with the modules you need most, such as OrangeLOS and OrangeLMS, and add others as you grow.</p></details>
+<details><summary>Does OrangeSUITE replace our core banking system?<span aria-hidden="true" class="pm">+</span></summary>
+<p>No. It works alongside your core banking and payment systems and connects to them through APIs.</p></details>
+<details><summary>Can different branches follow different approval rules?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Approval hierarchies and business rules are configured to your policies, by product, amount, branch or role.</p></details>
+<details><summary>How long does implementation take?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Requirements are signed off in days, and go-live follows a structured roll-out measured in months, not years.</p></details></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Not sure where you <em>fit?</em></h2>
+<p>Tell us about your institution and we'll show you the modules that matter most to you.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/#ready-title">Take the two-minute check</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

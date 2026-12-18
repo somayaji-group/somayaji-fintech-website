@@ -4,16 +4,17 @@ import site from '../data/site.json';
 const g = site.grievance;
 ---
 <Base title="Grievance Redressal" description={`How to raise a grievance with ${site.name}.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Grievance Redressal</h1><p>We take every complaint seriously and aim to resolve it quickly and fairly.</p></div>
+<div class="lt">
+  <section class="lhero x-d73530">
+    <div class="wrap"><p class="crumbs">Legal</p><h1 class="x-1099d2">Grievance redressal</h1><p class="sub">We take every complaint seriously and aim to resolve it quickly and fairly.</p>
+      <div class="draftbar">Template text. Have this page reviewed by your compliance team before the site goes live on the main domain.</div></div>
   </section>
-  <section class="section">
-    <div class="wrap prose">
-      <div class="notice">Template text. Have this page reviewed by your compliance team before the site goes live on the main domain.</div>
+  <section class="x-4332a6">
+    <div class="wrap"><div class="prose-wrap"><article class="prose">
 
       <h2>Grievance Officer</h2>
       <p>In line with the Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000 and its rules, we have appointed a Grievance Officer:</p>
-      <div class="card">
+      <div class="legal-card">
         <p><strong>{g.officerName}</strong><br />{g.designation}, {site.legalName}<br />
         Email: <a href={`mailto:${g.email}`}>{g.email}</a><br />
         Phone: <a href={`tel:${g.phone.replace(/[^+\d]/g, '')}`}>{g.phone}</a><br />
@@ -36,6 +37,7 @@ const g = site.grievance;
 
       <h2>If you are not satisfied</h2>
       <p>If you are not satisfied with our response, you may escalate to [PLACEHOLDER: escalation contact, e.g. Managing Director, email]. Under the DPDP Act you may also approach the Data Protection Board of India.</p>
-    </div>
+    </article></div></div>
   </section>
+</div>
 </Base>

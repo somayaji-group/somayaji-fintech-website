@@ -1,20 +1,112 @@
 ---
+// Page built from the approved inner-page design (media-case-studies.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "Case Studies | Banks & NBFCs on OrangeSUITE | SOMAYAJI FinTECH";
+const description = "See how banks, NBFCs and financial institutions use OrangeSUITE to run operations, digitise lending and go live in months.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Media",
+      "item": "https://somayaji-fintech.com/media/blogs/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Case studies",
+      "item": "https://somayaji-fintech.com/media/case-studies/"
+    }
+  ]
+};
 ---
-<Base title="Case studies" description="Results from institutions using OrangeSUITE.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Media</p>
-      <h1>Case studies</h1>
-      <p>Results from institutions like yours.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="placeholder-note">[PLACEHOLDER] Case studies will be published here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<div>
+<p class="crumbs"><a href="/media/blogs/">Media</a> / Case studies</p>
+<p class="hero-eyebrow">Case studies</p>
+<h1>Results from institutions like yours.</h1>
+<p class="sub">How banks, NBFCs and financial institutions run on OrangeSUITE: the challenge they faced, what we implemented and what changed.</p></div></div></section>
+<section class="x-364b34">
+<div class="wrap">
+<div aria-label="Filter" class="filters" role="group"><button aria-pressed="true" type="button">All</button><button aria-pressed="false" type="button">OrangeONE</button><button aria-pressed="false" type="button">OrangeCREDOS</button><button aria-pressed="false" type="button">Banks</button><button aria-pressed="false" type="button">NBFCs</button><button aria-pressed="false" type="button">Other FIs</button></div>
+<div class="empty x-47c857">
+<h3>Our first case studies are on their way.</h3>
+<p>We're working with our clients to share their results. Meanwhile, we're happy to connect you with an institution already running OrangeSUITE.</p><a class="btn btn-orange" href="/contact/">Ask for a reference</a></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">What we measure</p>
+<h2 class="h2">The results every case study reports.</h2>
+<p class="lede">We report the same measures for every implementation, so you can compare results across institutions like yours.</p>
+<div class="cards x-823d07">
+<div class="card"><span class="icon-dot"></span>
+<h3>Time to go-live</h3>
+<p>From signed-off requirements to the first users working live.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Loan turnaround time</h3>
+<p>From application to sanction and disbursement, before and after.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Paper removed</h3>
+<p>Files, registers and forms replaced by digital journeys.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Users and branches live</h3>
+<p>How far the platform reaches across the institution.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Audit and compliance</h3>
+<p>Obligations tracked, audit observations closed and reports generated on time.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Collections</h3>
+<p>Overdue accounts tracked through reminders to recovery.</p></div></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">How each case study reads</p>
+<h2 class="h2">The same structure, every time.</h2>
+<div class="cs-tpl">
+<div class="card">
+<h3>At a glance</h3>
+<ul>
+<li>Institution type and size</li>
+<li>Location</li>
+<li>Solution and modules</li>
+<li>Go-live time</li>
+<li>Number of users and branches</li></ul></div>
+<div class="card">
+<p class="x-012cb5">Headline result</p>
+<h3 class="x-24f753">Coming soon</h3>
+<ul>
+<li>The challenge: what wasn't working before</li>
+<li>What we implemented: modules and integrations</li>
+<li>How we rolled it out: phases and training</li>
+<li>Results: three or four figures</li>
+<li>In their words: a quote with name and title</li></ul></div></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">While you wait</p>
+<h2 class="h2">See OrangeSUITE at work today.</h2>
+<div class="cards"><a class="card" href="/media/use-cases/">
+<h3>Use cases</h3>
+<p>Five everyday situations, and what changes when they run on one platform.</p><span class="link"><span>Read the use cases</span></span></a><a class="card" href="/media/blogs/">
+<h3>Insights</h3>
+<p>Practical articles on lending, operations and compliance.</p><span class="link"><span>Read the blog</span></span></a><a class="card" href="/media/e-brochure/">
+<h3>e-Brochure</h3>
+<p>OrangeSUITE for banks and financial institutions, in four pages.</p><span class="link"><span>Download</span></span></a></div></div></section>
+<section class="lcta dk">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Let's build the institution of the <em>future.</em></h2>
+<p>See OrangeSUITE on your own processes. Book a demo tailored to your institution, or download the e-Brochure.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/media/e-brochure/">Download e-Brochure</a></div></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

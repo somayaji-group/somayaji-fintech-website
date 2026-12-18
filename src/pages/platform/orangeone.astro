@@ -1,22 +1,336 @@
 ---
+// Page built from the approved inner-page design (platform-orangeone.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "OrangeONE: Banking Workflow & Operations Software | SOMAYAJI FinTECH";
+const description = "Run workflow, approvals, HR, finance, legal, helpdesk and analytics in one governed workplace built for banks, NBFCs and financial institutions.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Platform",
+        "item": "https://somayaji-fintech.com/platform/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "OrangeONE",
+        "item": "https://somayaji-fintech.com/platform/orangeone/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can OrangeONE work with our existing core banking system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It connects to core banking and your existing applications, so your teams work in one place without replacing what already works."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can we start with one module?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Start where the need is greatest, such as approvals or e-Office, and add modules as you grow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does OrangeONE support maker-checker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Maker-checker and structured approvals are built in, with a full audit trail for every critical action."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can approval rules differ by branch or amount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The business rule engine routes approvals by amount, product, branch, department or role, to match your delegation of powers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is OrangeONE suitable for co-operative banks?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It is built for banks, co-operative banks, NBFCs and financial institutions of every size."
+        }
+      }
+    ]
+  }
+];
 ---
-<Base title="OrangeONE" description="OrangeONE: the operating system for your institution.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">OrangeONE</p>
-      <h1>The operating system for your institution.</h1>
-      <p>Every process, approval and number in one governed workplace, including the tools your teams already use. No more switching between applications.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <h2>Capabilities</h2>
-      <ul class="caps-list"><li>Workflow &amp; approvals</li><li>Maker-checker</li><li>HR &amp; workforce</li><li>Finance &amp; accounts</li><li>Legal &amp; compliance</li><li>Helpdesk &amp; grievance</li><li>e-Office</li><li>BI &amp; analytics</li></ul>
-      <p class="placeholder-note">[PLACEHOLDER] Full OrangeONE product details will be added here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/platform/">Platform</a> / OrangeONE</p>
+<p class="hero-eyebrow x-b7ebac">OrangeONE</p>
+<h1>The operating system for your institution.</h1>
+<p class="sub">One gateway to every process, ours or ones already in use, connected and governed in one place. Every process, approval and number in one workplace.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-ghost-light" href="/media/e-brochure/">Download the e-Brochure</a></div></div></div></div></section>
+<section class="s-white" id="problem">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">The problem</p>
+<h2 class="h2">Most institutions don't have one system. They have dozens.</h2>
+<div class="x-fcf402">
+<div aria-hidden="true" class="window">
+<div class="win-bar"><strong>Approvals inbox</strong><span>Head office</span></div>
+<div class="rows">
+<div class="row">
+<div><strong>Branch renovation budget</strong><span>Finance · raised by Branch 014</span></div><span class="pill o">Awaiting checker</span></div>
+<div class="row">
+<div><strong>Staff transfer order</strong><span>HR · Regional office</span></div><span class="pill k">Approved</span></div>
+<div class="row">
+<div><strong>Regulatory return, quarterly</strong><span>Compliance · due in 5 days</span></div><span class="pill g">Tracked</span></div>
+<div class="row">
+<div><strong>Vendor contract renewal</strong><span>Legal · procurement</span></div><span class="pill o">Awaiting maker</span></div>
+</div>
+<p class="illus">Illustrative screen</p></div></div></div>
+<div>
+<p class="body">Staff switch between a dozen applications to finish one task. Approvals live in inboxes and messaging apps. Compliance deadlines sit in personal calendars. Leaders wait for month-end reports that are already out of date when they arrive.</p>
+<p class="body">Each system works on its own, but nothing connects them, so nobody can see the whole institution, and nobody can prove who approved what.</p>
+<p class="body">OrangeONE brings every process into one governed workplace, and connects the applications you already rely on, so your teams work in one place and leadership sees one version of the truth.</p></div></div></div></section>
+<section class="s-grad" id="outcomes">
+<div class="wrap">
+<p class="kicker">What changes</p>
+<h2 class="h2">Four things every institution gets.</h2>
+<div class="lc x-be8386">
+<div>
+<h3>Every employee</h3>
+<p>One workplace. No more switching between applications. Everything a person needs to do their job is in one place.</p></div>
+<div>
+<h3>Every decision</h3>
+<p>Approved and audited. Structured approvals and maker-checker replace email and messaging chains.</p></div>
+<div>
+<h3>Every obligation</h3>
+<p>Always tracked. Legal and regulatory commitments have owners and due dates, so nothing is missed.</p></div>
+<div>
+<h3>Every number</h3>
+<p>System-generated. Leadership sees the truth live, not in spreadsheets.</p></div></div></div></section>
+<section class="s-grey" id="modules">
+<div class="wrap">
+<p class="kicker">What's inside</p>
+<h2 class="h2">One gateway to every process.</h2>
+<p class="lede">OrangeONE's capabilities, grouped by what they help you do. Select a group to see its modules.</p>
+<div class="tabs-wrap lt-tabs">
+<div class="tabs-wrap">
+<div class="tabs" role="tablist"><button aria-controls="mp0" aria-selected="true" class="tab" id="mt0" role="tab">Govern</button><button aria-controls="mp1" aria-selected="false" class="tab" id="mt1" role="tab" tabindex="-1">Operate</button><button aria-controls="mp2" aria-selected="false" class="tab" id="mt2" role="tab" tabindex="-1">Serve</button><button aria-controls="mp3" aria-selected="false" class="tab" id="mt3" role="tab" tabindex="-1">Decide</button></div>
+<div aria-labelledby="mt0" id="mp0" role="tabpanel">
+<div class="lc x-3a388e">
+<div class="bar">
+<h3>Workflow &amp; approvals</h3>
+<p>Design any approval flow, from branch to board, and track it end to end.</p>
+<ul>
+<li>Configurable approval hierarchies</li>
+<li>Escalations and reminders</li>
+<li>Status visible to everyone involved</li></ul></div>
+<div class="bar">
+<h3>Maker-checker &amp; business rule engine</h3>
+<p>Two sets of eyes on every critical action, and rules that apply your policy automatically.</p>
+<ul>
+<li>Maker and checker roles enforced</li>
+<li>Rules by amount, product or branch</li>
+<li>Before-and-after views for checkers</li></ul></div>
+<div class="bar">
+<h3>Legal &amp; compliance tracking</h3>
+<p>Legal matters, notices and regulatory obligations with owners and due dates.</p>
+<ul>
+<li>Obligation calendar</li>
+<li>Owners and reminders</li>
+<li>Evidence stored with each item</li></ul></div></div></div>
+<div aria-labelledby="mt1" hidden="" id="mp1" role="tabpanel">
+<div class="lc x-3a388e">
+<div class="bar">
+<h3><span class="brand">Orange<b>CREW</b></span></h3>
+<p class="tagl">HR, optimized.</p>
+<p>Employee records, attendance, leave, transfers and appraisals.</p>
+<ul>
+<li>Employee self-service</li>
+<li>Transfers and postings</li>
+<li>Appraisal cycles</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>E-OFFICE</b></span></h3>
+<p class="tagl">Digital workplace, simplified.</p>
+<p>e-files, notes, circulars and file tracking, without paper.</p>
+<ul>
+<li>e-files and notings</li>
+<li>Circulars with read receipts</li>
+<li>File movement tracking</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>PROCURE</b></span></h3>
+<p class="tagl">Streamlining your spending.</p>
+<p>Purchase requests, vendors, approvals and purchase orders.</p>
+<ul>
+<li>Purchase requests and approvals</li>
+<li>Vendor records</li>
+<li>Purchase orders</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>SHELF</b></span></h3>
+<p class="tagl">Elevate your inventory excellence.</p>
+<p>Branch-wise assets and stationery, always accounted for.</p>
+<ul>
+<li>Asset register</li>
+<li>Branch-wise stock</li>
+<li>Requests and issues</li></ul></div>
+<div class="bar">
+<h3>Finance &amp; accounts</h3>
+<p>Day-to-day finance in the same workplace.</p>
+<ul>
+<li>Expense and payment approvals</li>
+<li>Budgets</li>
+<li>Reports</li></ul></div>
+<div class="bar">
+<h3>Tasks &amp; projects</h3>
+<p>Work management for every team.</p>
+<ul>
+<li>Tasks with owners and dates</li>
+<li>Project tracking</li>
+<li>Reminders</li></ul></div></div></div>
+<div aria-labelledby="mt2" hidden="" id="mp2" role="tabpanel">
+<div class="lc x-3a388e">
+<div class="bar">
+<h3><span class="brand">Orange<b>CRM</b></span></h3>
+<p class="tagl">Collaborative, analytical, operational.</p>
+<p>A 360° view of every customer, with sales pipeline and service history.</p>
+<ul>
+<li>Customer 360°</li>
+<li>Sales pipeline</li>
+<li>Service history</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>DESK</b></span></h3>
+<p>Helpdesk and grievance redressal for customers and staff, with SLA tracking and escalation.</p>
+<ul>
+<li>Tickets from any channel</li>
+<li>SLA tracking</li>
+<li>Escalation matrix</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>ECM</b></span></h3>
+<p class="tagl">Content life cycle management.</p>
+<p>Every document secure, version-controlled and findable.</p>
+<ul>
+<li>Central repository</li>
+<li>Version control</li>
+<li>Access control</li></ul></div></div></div>
+<div aria-labelledby="mt3" hidden="" id="mp3" role="tabpanel">
+<div class="lc x-b4581f">
+<div class="bar">
+<h3><span class="brand">Orange<b>BI</b></span></h3>
+<p class="tagl">Transform data into useful insights.</p>
+<p>Live dashboards, MIS and regulatory reports, from branch to board.</p>
+<ul>
+<li>Role-based dashboards</li>
+<li>MIS on demand</li>
+<li>Regulatory reports</li></ul></div></div></div></div></div></div></section>
+<section class="s-white" id="example">
+<div class="wrap">
+<p class="kicker">An approval, start to finish</p>
+<h2 class="h2">See how one request moves through OrangeONE.</h2>
+<p class="lede">An illustrative example: a branch requests budget for a renovation.</p>
+<ol class="flow">
+<li>
+<div>
+<h3>Raised</h3><span class="who">Branch manager</span></div>
+<p>The request is raised in OrangeONE with the quotation attached. It's stored once in OrangeECM.</p></li>
+<li>
+<div>
+<h3>Checked by rules</h3><span class="who">Business rule engine</span></div>
+<p>Rules route it by amount and type: above the branch limit, so it goes to the regional office.</p></li>
+<li>
+<div>
+<h3>Made and checked</h3><span class="who">Regional office</span></div>
+<p>A maker reviews and recommends; a checker approves. Neither can do both.</p></li>
+<li>
+<div>
+<h3>Approved and recorded</h3><span class="who">Head office finance</span></div>
+<p>Finance approves the spend. Every step, comment and document is in the audit trail.</p></li>
+<li>
+<div>
+<h3>Visible to leadership</h3><span class="who">Dashboards</span></div>
+<p>The spend appears in OrangeBI dashboards the same day, with no manual report.</p></li></ol></div></section>
+<section class="s-grey" id="roles">
+<div class="wrap">
+<p class="kicker">Who uses it</p>
+<h2 class="h2">Every role, one workplace.</h2>
+<div class="rgrid x-3a388e">
+<div><span class="r">Leadership</span>
+<h3>Live view of the institution</h3>
+<p>Dashboards on operations, approvals and obligations, without waiting for reports.</p></div>
+<div><span class="r">Branch staff</span>
+<h3>Less paperwork</h3>
+<p>Requests, files and approvals from one screen.</p></div>
+<div><span class="r">HR and admin</span>
+<h3>People processes in one place</h3>
+<p>Records, leave, transfers and appraisals in OrangeCREW.</p></div>
+<div><span class="r">Finance and procurement</span>
+<h3>Governed spending</h3>
+<p>Requests, approvals and purchase orders with a full trail.</p></div>
+<div><span class="r">Compliance and legal</span>
+<h3>Nothing missed</h3>
+<p>Obligations tracked with owners, dates and evidence.</p></div>
+<div><span class="r">IT</span>
+<h3>Fewer systems to run</h3>
+<p>One platform, connected to core banking and existing applications.</p></div></div></div></section>
+<section class="s-dark" id="integrations">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Integrations</p>
+<h2 class="h2">Works with what you already use.</h2></div>
+<div>
+<p class="body">OrangeONE connects to core banking, your existing applications, Microsoft 365, Canva and 100+ Digital India APIs, and brings them under one gateway. Your teams keep the tools they know, now inside a governed workplace.</p>
+<ul class="chips">
+<li>Core banking</li>
+<li>Existing applications</li>
+<li>Microsoft 365</li>
+<li>Canva</li>
+<li>100+ Digital India APIs</li></ul>
+<p class="x-062d4a"><a class="btn btn-white" href="/platform/#integrations">See the integration framework</a></p></div></div></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>Can OrangeONE work with our existing core banking system?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. It connects to core banking and your existing applications, so your teams work in one place without replacing what already works.</p></details>
+<details><summary>Can we start with one module?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Start where the need is greatest, such as approvals or e-Office, and add modules as you grow.</p></details>
+<details><summary>Does OrangeONE support maker-checker?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Maker-checker and structured approvals are built in, with a full audit trail for every critical action.</p></details>
+<details><summary>Can approval rules differ by branch or amount?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. The business rule engine routes approvals by amount, product, branch, department or role, to match your delegation of powers.</p></details>
+<details><summary>Is OrangeONE suitable for co-operative banks?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. It is built for banks, co-operative banks, NBFCs and financial institutions of every size.</p></details></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Bring every process under <em>one roof.</em></h2>
+<p>See OrangeONE on your own processes, with a demo tailored to your institution.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/platform/orangecredos/">Explore OrangeCREDOS</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>
