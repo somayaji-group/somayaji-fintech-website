@@ -1,17 +1,18 @@
-// Animated globe in the "Let's build the institution of the future" panel on the home page.
-// The yellow pole and the orange crescent stay fixed (globe-static.png). The six red rings are
-// drawn here as circles of latitude on a tilted globe; neighbouring rings turn in opposite
-// directions. Without JavaScript, or when the visitor prefers reduced motion, the original
-// still picture (globe.png) is shown instead. No tracking, no external requests.
+// Animated globe in the "Let's build the institution of the future" panel on the home page,
+// drawn like the logo: yellow cap on top (north), golden crescent underneath (south), and six
+// red rings with white-centred connector dots. The yellow parts stay fixed; the red rings are
+// circles of latitude on a tilted globe and neighbouring rings turn in opposite directions.
+// Visitors who prefer reduced motion see the same drawing standing still. Without JavaScript the
+// still picture (globe.png) is shown. No tracking, no external requests.
 (function () {
   var box = document.querySelector('.cta-globe');
   if (!box || !document.createElement('canvas').getContext) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Geometry measured from globe.png (363 x 353 pixels).
   var W = 363, H = 353, CX = 181, CY = 178, R = 181;
   var TILT = 32.5 * Math.PI / 180, ST = Math.sin(TILT), CT = Math.cos(TILT);
-  var RED = '#ff0000';
+  var RED = '#ff0000', YELLOW = '#ffb200', WHITE = '#ffffff';
   var D2R = Math.PI / 180;
   var HALF = 3.0;          // half thickness of a ring, in degrees of latitude
   var NODE = 8.0, HOLE = 3.6; // connector dot radius and hole radius, in degrees on the globe
@@ -102,8 +103,25 @@
     ctx.closePath(); ctx.fill();
   }
 
+  // Golden crescent under the globe (south), measured from the logo: the band inside one circle
+  // and outside a second, higher one.
+  function crescent(ctx) {
+    ctx.save();
+    ctx.beginPath(); ctx.rect(0, 290, W, H - 290); ctx.clip();
+    ctx.beginPath(); ctx.arc(180.7, 146, 207.1, 0, 2 * Math.PI); ctx.clip();
+    ctx.beginPath(); ctx.rect(0, 200, W, H - 200); ctx.arc(180.8, 115.4, 231.2, 0, 2 * Math.PI);
+    ctx.fillStyle = YELLOW; ctx.fill('evenodd');
+    ctx.restore();
+  }
+  // Yellow cap on top (north pole).
+  function cap(ctx) {
+    ctx.beginPath(); ctx.ellipse(181, 25.5, 24.5, 12.8, 0, 0, 2 * Math.PI);
+    ctx.fillStyle = YELLOW; ctx.fill();
+  }
+
   function draw(ctx, turn) {
     ctx.clearRect(0, 0, W, H);
+    crescent(ctx);
     ctx.save();
     ctx.beginPath(); ctx.arc(CX, CY, R, 0, 2 * Math.PI); ctx.clip();
     ctx.fillStyle = RED;
@@ -112,23 +130,22 @@
       ring.dashes.forEach(function (d) { dash(ctx, ring.lat, d[0] + off, d[1] + off); });
       ring.dots.forEach(function (x) { if (depth(ring.lat, x + off) > -0.12) circleOnGlobe(ctx, ring.lat, x + off, NODE); });
     });
-    ctx.globalCompositeOperation = 'destination-out';
+    ctx.fillStyle = WHITE; // white centres in the connector dots, as in the logo
     RINGS.forEach(function (ring, k) {
       var off = (k % 2 ? 1 : -1) * turn;
       ring.dots.forEach(function (x) { if (depth(ring.lat, x + off) > -0.12) circleOnGlobe(ctx, ring.lat, x + off, HOLE); });
     });
     ctx.restore();
+    cap(ctx);
   }
 
-  // Swap the still picture for the fixed layer plus the moving rings.
-  var still = box.querySelector('.globe-still');
-  var fixed = new Image();
-  fixed.className = 'globe-fixed'; fixed.alt = ''; fixed.src = '/images/globe-static.png';
+  // Replace the still picture with the drawing.
+  var picture = box.querySelector('.globe-still');
   var canvas = document.createElement('canvas');
   canvas.className = 'globe-rings'; canvas.setAttribute('aria-hidden', 'true');
   var ctx = canvas.getContext('2d');
-  box.appendChild(fixed); box.appendChild(canvas);
-  if (still) still.hidden = true;
+  box.appendChild(canvas);
+  if (picture) picture.hidden = true;
 
   var scale = 1;
   function resize() {
@@ -150,6 +167,7 @@
   resize();
   ctx.setTransform(scale, 0, 0, scale, 0, 0); draw(ctx, 0);
   window.addEventListener('resize', function () { resize(); ctx.setTransform(scale, 0, 0, scale, 0, 0); draw(ctx, last / 1000 * 360 / PERIOD); });
+  if (still) return; // reduced motion: keep the drawing standing still
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? play() : pause(); }); }).observe(box);
   } else play();
