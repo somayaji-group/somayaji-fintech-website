@@ -1,21 +1,137 @@
 ---
+// Page built from the approved inner-page design (partner-become-a-partner.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "Become a Partner | SOMAYAJI FinTECH";
+const description = "Apply to partner with SOMAYAJI FinTECH as a technology, implementation or white-label partner for OrangeSUITE.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Partner",
+        "item": "https://somayaji-fintech.com/partner/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Become a partner",
+        "item": "https://somayaji-fintech.com/partner/become-a-partner/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can we partner in more than one way?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. For example, a technology firm can integrate with OrangeSUITE and also offer it under its own brand."
+        }
+      }
+    ]
+  }
+];
 ---
-<Base title="Become a partner" description="Join the SOMAYAJI FinTECH partner network.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Partner</p>
-      <h1>Become a partner</h1>
-      <p>Join the network.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="placeholder-note">[PLACEHOLDER] How to become a partner, and what partners receive, will be added here.</p>
-      <div class="btn-row"><a class="btn btn-orange" href="/contact/">Talk to us about partnership</a></div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/partner/">Partner</a> / Become a partner</p>
+<p class="hero-eyebrow x-b7ebac">Become a partner</p>
+<h1>Join the network.</h1>
+<p class="sub">Tell us about your organisation and how you'd like to work with us. Our partnerships team will respond.</p></div></div></div></section>
+<section class="s-grey" id="apply">
+<div class="wrap">
+<div class="formwrap">
+<div>
+<p class="kicker">Apply</p>
+<h2 class="h2">Three steps to partnership.</h2>
+<ol class="chal x-47c857">
+<li><span><b>Apply.</b> Fill in the short form. It takes about three minutes.</span></li>
+<li><span><b>Talk.</b> We assess fit and agree the partnership model with you.</span></li>
+<li><span><b>Onboard.</b> We set you up with access, training and a dedicated contact, then go live.</span></li></ol>
+<div class="fitrow">
+<p class="x-1e29ee">Lenders, DSAs and merchants joining the OrangeFINNEX marketplace apply on the SOMAYAJI TechSERV site.</p>
+<div class="b"><a class="btn btn-outline" href="https://www.somayaji-techserv.com/">Go to TechSERV ↗</a></div></div></div>
+<form action="/api/contact" class="fc x-eeb223" data-form="partner" data-subject="Partnership" method="post" novalidate="">
+<h2>Partner application</h2><input name="site" type="hidden" value="fintech"/><input name="started_at" type="hidden" value=""/>
+<div aria-hidden="true" class="hp">
+<label>Leave this empty<input autocomplete="off" name="company_website" tabindex="-1" type="text"/></label></div>
+<div class="x-be2540"><span class="x-2e5190">Partnership type</span>
+<div class="pills">
+<label><input data-label="Partnership type" data-text="Technology partner" name="partnership_type" required="" type="radio" value="Technology partner"/><span>Technology partner</span></label>
+<label><input data-label="Partnership type" data-text="Implementation partner" name="partnership_type" type="radio" value="Implementation partner"/><span>Implementation partner</span></label>
+<label><input data-label="Partnership type" data-text="White-label partner" name="partnership_type" type="radio" value="White-label partner"/><span>White-label partner</span></label>
+<label><input data-label="Partnership type" data-text="Something else" name="partnership_type" type="radio" value="Something else"/><span>Something else</span></label></div></div>
+<div class="row2">
+<label>Organisation name<input data-label="Organisation name" name="organisation_name" required="" type="text"/></label>
+<label>Website <span class="opt">(optional)</span><input data-label="Website" name="website" type="url"/></label></div>
+<label>City and country<input data-label="City and country" name="city_and_country" required="" type="text"/></label>
+<div class="row2">
+<label>Your name<input autocomplete="name" name="name" required="" type="text"/></label>
+<label>Designation <span class="opt">(optional)</span><input data-label="Designation" name="designation" type="text"/></label></div>
+<div class="row2">
+<label>Work email<input autocomplete="email" name="email" required="" type="email"/></label>
+<label>Phone<input autocomplete="tel" name="phone" required="" type="tel"/></label></div>
+<label>Tell us about your organisation and what you'd like to build together <span class="opt">(optional)</span><textarea data-label="Tell us about your organisation and what you'd like to build together" name="tell_us_about_your_organisation_and_what"></textarea></label>
+<label class="chk"><input name="consent" required="" type="checkbox" value="1"/><span>I agree that SOMAYAJI FinTECH may contact me about this application, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label><button class="btn btn-orange" type="submit">Apply to partner</button>
+<p class="msg f-ok" hidden="" role="status">Thank you. Your application is with our partnerships team, and we'll be in touch.</p>
+<p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p></form></div></div></section>
+<section class="s-white" id="who">
+<div class="wrap">
+<p class="kicker">Who should apply</p>
+<h2 class="h2">We look for partners who share our standards.</h2>
+<div class="lc x-3a388e">
+<div>
+<h3>Experience with financial institutions</h3>
+<p>You already work with banks, NBFCs or other regulated institutions, or serve them through your products.</p></div>
+<div>
+<h3>Complementary strengths</h3>
+<p>Your services, data or reach add something OrangeSUITE clients need.</p></div>
+<div>
+<h3>Commitment to quality and security</h3>
+<p>You hold yourself to standards that institutions, and their regulators, can rely on.</p></div></div></div></section>
+<section class="s-grey" id="next">
+<div class="wrap">
+<p class="kicker">What happens next</p>
+<h2 class="h2">A clear timeline after you apply.</h2>
+<ol class="seq x-7ed04b">
+<li>
+<h3>Acknowledgement</h3>
+<p>You receive an email confirming we have your application.</p><span class="when">Same day</span></li>
+<li>
+<h3>First conversation</h3>
+<p>Our partnerships team calls to understand your goals.</p></li>
+<li>
+<h3>Proposal</h3>
+<p>We agree the partnership model, scope and responsibilities.</p></li>
+<li>
+<h3>Onboarding</h3>
+<p>Access, documentation, training and your first joint opportunity.</p></li></ol></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details><summary>Can we partner in more than one way?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. For example, a technology firm can integrate with OrangeSUITE and also offer it under its own brand.</p></details></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

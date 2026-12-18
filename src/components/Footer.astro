@@ -14,7 +14,7 @@ const showCin = !site.cin.includes('PLACEHOLDER');
         <p class="foot-brief">{site.footerBrief}</p>
         <div class="foot-certs">{site.certifications.map((x) => <span>{x.name}</span>)}</div>
       </div>
-      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/who-we-serve/">Who we serve</a></li><li><a href="/leadership/">Leadership</a></li><li><a href="/careers/">Career</a></li></ul></div>
+      <div><h4>About</h4><ul><li><a href="/about/">Who we are</a></li><li><a href="/about/who-we-serve/">Who we serve</a></li><li><a href="/about/leadership/">Leadership</a></li><li><a href="/about/career/">Career</a></li></ul></div>
       <div><h4>Solutions</h4><ul><li><a href="/platform/orangeone/">OrangeONE</a></li><li><a href="/platform/orangecredos/">OrangeCREDOS</a></li><li><a href="https://www.somayaji-techserv.com/" rel="noopener">OrangeFINNEX ↗</a></li><li><a href="/partner/white-label/">White-label</a></li></ul></div>
       <div><h4>{site.parent.name}</h4><ul>
         {site.groupCompanies.map((g) => <li>{g.url ? <a href={g.url} rel="noopener">{g.name} ↗</a> : <span class="muted">{g.name}</span>}</li>)}

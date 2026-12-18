@@ -1,24 +1,116 @@
 ---
+// Page built from the approved inner-page design (media-blogs.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../../layouts/Base.astro';
-import PageCta from '../../../components/PageCta.astro';
+const title = "Insights on Digital Lending & Banking Technology | SOMAYAJI FinTECH";
+const description = "Practical insights on digital lending, banking operations, KYC and compliance for banks, NBFCs and financial institutions.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ideas for financial institutions.",
+      "item": "https://somayaji-fintech.com/media/blogs/"
+    }
+  ]
+};
 ---
-<Base title="Blogs" description="Insights on lending, operations and compliance for financial institutions.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Media</p>
-      <h1>Ideas for financial institutions.</h1>
-      <p>Lending, operations and compliance.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="grid grid-3">
-        <a class="card" href="/media/blogs/los-vs-lms/"><span class="tag">Digital lending</span><h3>LOS vs LMS: what each system does in the loan journey</h3><p>Read</p></a>
-        <a class="card" href="/media/blogs/what-is-ckyc/"><span class="tag">KYC &amp; compliance</span><h3>What is CKYC, and how does it speed up onboarding?</h3><p>Read</p></a>
-        <a class="card" href="/media/blogs/maker-checker/"><span class="tag">Banking operations</span><h3>Maker-checker in banking: two sets of eyes on every critical action</h3><p>Read</p></a>
-      </div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<div>
+<p class="crumbs">Media / Blogs</p>
+<p class="hero-eyebrow">Insights</p>
+<h1>Ideas for financial institutions.</h1>
+<p class="sub">Practical thinking on lending, operations and compliance, from people who build banking technology.</p></div></div></section>
+<section class="x-364b34">
+<div class="wrap">
+<div aria-label="Filter" class="filters" data-filter="" role="group"><button aria-pressed="true" type="button">All</button><button aria-pressed="false" type="button">Digital lending</button><button aria-pressed="false" type="button">Banking operations</button><button aria-pressed="false" type="button">KYC &amp; compliance</button><button aria-pressed="false" type="button">Company news</button></div>
+<p class="filter-empty" hidden="">No articles on this topic yet. Coming soon.</p><a class="feature" data-topic="Digital lending" href="/media/blogs/los-vs-lms/">
+<div class="art">LOS<br/>vs LMS</div>
+<div class="txt"><span class="m">Featured · Digital lending · 6 min read</span>
+<h3>LOS vs LMS: what each system does in the loan journey</h3>
+<p>A loan origination system takes a loan to disbursement; a loan management system runs it to closure. Here's where one ends and the other begins.</p><span class="link x-47c857">Read the article</span></div></a>
+<div class="posts"><a class="ins" data-topic="KYC &amp; compliance" href="/media/blogs/what-is-ckyc/">
+<div><span>KYC &amp; compliance · 5 min read</span>
+<h3>What is CKYC, and how does it speed up onboarding?</h3></div><span class="link">Read</span></a><a class="ins" data-topic="Banking operations" href="/media/blogs/maker-checker/">
+<div><span>Banking operations · 5 min read</span>
+<h3>Maker-checker in banking: two sets of eyes on every critical action</h3></div><span class="link">Read</span></a><a class="ins brochure" data-topic="" href="/media/e-brochure/">
+<div><span>e-Brochure</span>
+<h3>OrangeSUITE for banks and financial institutions, in four pages</h3></div><span class="link">Download</span></a></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Topics we cover</p>
+<h2 class="h2">Four subjects, written for practitioners.</h2>
+<div class="cards">
+<div class="card"><span class="icon-dot"></span>
+<h3>Digital lending</h3>
+<p>Loan journeys, origination and management, rule engines, collections and recovery.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Banking operations</h3>
+<p>Approvals, e-Office, HR, procurement and the controls that keep an institution running.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>KYC &amp; compliance</h3>
+<p>CKYC, eKYC, audit trails and the regulatory obligations institutions track.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>Company news</h3>
+<p>Product updates, implementations and events from SOMAYAJI FinTECH.</p></div></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Coming next</p>
+<h2 class="h2">Articles in the pipeline.</h2>
+<div class="roles">
+<div class="role x-b02b90"><strong>ULI and JanSamarth explained: what lenders need to know</strong><span>Digital lending</span><span class="pill g x-52bce9">Coming soon</span></div>
+<div class="role x-b02b90"><strong>Digital onboarding for co-operative banks: where to start</strong><span>KYC &amp; compliance</span><span class="pill g x-52bce9">Coming soon</span></div>
+<div class="role x-b02b90"><strong>From reminder to recovery: running collections on one platform</strong><span>Digital lending</span><span class="pill g x-52bce9">Coming soon</span></div>
+<div class="role x-b02b90"><strong>Building MIS that leadership actually trusts</strong><span>Banking operations</span><span class="pill g x-52bce9">Coming soon</span></div></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Glossary</p>
+<h2 class="h2">Terms we use, in plain words.</h2>
+<div class="cards x-94f736"><a class="card" href="/media/blogs/los-vs-lms/">
+<h3 class="x-fb8f59">LOS</h3>
+<p>Loan origination system: software that takes a loan from application to disbursement.</p></a><a class="card" href="/media/blogs/los-vs-lms/">
+<h3 class="x-fb8f59">LMS</h3>
+<p>Loan management system: software that manages a loan from disbursement to closure.</p></a><a class="card" href="/media/blogs/what-is-ckyc/">
+<h3 class="x-fb8f59">CKYC</h3>
+<p>Central KYC: India's central registry of customer KYC records, operated by CERSAI.</p></a><a class="card" href="/media/blogs/what-is-ckyc/">
+<h3 class="x-fb8f59">eKYC</h3>
+<p>Electronic KYC: verifying a customer's identity digitally, for example through Aadhaar.</p></a><a class="card" href="/media/blogs/maker-checker/">
+<h3 class="x-fb8f59">Maker-checker</h3>
+<p>A control where one person makes a change and a second person must approve it.</p></a><a class="card" href="/platform/orangecredos/">
+<h3 class="x-fb8f59">BRE / CRE</h3>
+<p>Business and credit rule engines: software that applies an institution's policies automatically.</p></a><a class="card" href="/platform/orangecredos/">
+<h3 class="x-fb8f59">DSA</h3>
+<p>Direct selling agent: a partner who sources loan applications for a lender.</p></a>
+<div class="card">
+<h3 class="x-fb8f59">ULI</h3>
+<p>Unified Lending Interface: the RBI-backed digital infrastructure that gives lenders consented access to borrower data.</p></div></div></div></section>
+<section>
+<div class="wrap">
+<div class="wcard one newsl">
+<div>
+<h3>Get new insights by email.</h3>
+<p>One short email when we publish something worth reading. No spam.</p></div>
+<form action="/api/contact" data-form="newsletter" data-subject="Other" method="post" novalidate=""><input name="site" type="hidden" value="fintech"/><input name="started_at" type="hidden" value=""/>
+<div aria-hidden="true" class="hp">
+<label>Leave this empty<input autocomplete="off" name="company_website" tabindex="-1" type="text"/></label></div><input aria-label="Work email" autocomplete="email" name="email" placeholder="Work email" required="" type="email"/><button class="btn btn-dark" type="submit">Subscribe</button>
+<p class="nl-msg" hidden="" role="status"></p></form></div></div></section>
+<section class="lcta dk">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Let's build the institution of the <em>future.</em></h2>
+<p>See OrangeSUITE on your own processes. Book a demo tailored to your institution, or download the e-Brochure.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/media/e-brochure/">Download e-Brochure</a></div></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

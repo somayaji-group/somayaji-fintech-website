@@ -1,22 +1,175 @@
 ---
+// Page built from the approved inner-page design (blog-maker-checker.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../../layouts/Base.astro';
-import PageCta from '../../../components/PageCta.astro';
+const title = "What is Maker-Checker in Banking? | SOMAYAJI FinTECH";
+const description = "Maker-checker means no critical action takes effect until a second person approves it. Learn how it works, where banks use it and how to automate it.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights",
+        "item": "https://somayaji-fintech.com/media/blogs/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Maker-checker in banking: two sets of eyes on every critical action",
+        "item": "https://somayaji-fintech.com/media/blogs/maker-checker/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is maker-checker in banking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a control where one person (the maker) creates or changes something and a second person (the checker) must approve it before it takes effect."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is maker-checker the same as the four-eyes principle?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Both describe the same idea: two people must be involved in every critical action."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the same person be the maker and the checker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The point of the control is that the two roles are held by different people, and a good system enforces this."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does maker-checker slow operations down?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not when it is automated. A system-enforced workflow routes items instantly to the right checker and flags anything pending, which is usually faster than chasing approvals by email."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Maker-checker in banking: two sets of eyes on every critical action",
+    "description": "Maker-checker means no critical action takes effect until a second person approves it. Learn how it works, where banks use it and how to automate it.",
+    "author": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "mainEntityOfPage": "https://somayaji-fintech.com/media/blogs/maker-checker/",
+    "inLanguage": "en-IN"
+  }
+];
 ---
-<Base title="Maker-checker in banking" description="Maker-checker in banking: two sets of eyes on every critical action">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Banking operations</p>
-      <h1>Maker-checker in banking: two sets of eyes on every critical action</h1>
-      <p>Insights for financial institutions.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="prose">
-      <p class="placeholder-note">[PLACEHOLDER] Article text to be added.</p>
-      </div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<p class="crumbs"><a href="/media/blogs/">Insights</a> / Banking operations</p>
+<h1 class="x-a2ecf5">Maker-checker in banking: two sets of eyes on every critical action</h1>
+<div class="post-meta"><span><b>Banking operations</b></span><span>5 min read</span><span>By SOMAYAJI FinTECH</span></div></div></section>
+<section class="x-cc0e58">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>In a financial institution, a single mistyped digit can send money to the wrong account, change a customer's limit or approve a loan that should have been declined. And a single person acting alone can, deliberately or not, do serious damage.</p>
+<p>The <strong>maker-checker</strong> principle exists to prevent both. It is one of the oldest controls in banking, and one of the most important.</p>
+<h2 id="what-is-maker-checker">What is maker-checker?</h2>
+<p>Maker-checker, also known as the <strong>four-eyes principle</strong> or <strong>dual control</strong>, means that no critical action takes effect until two different people have handled it:</p>
+<ul>
+<li>The <strong>maker</strong> creates or changes something: enters a transaction, edits a customer record, sets up a new product.</li>
+<li>The <strong>checker</strong> reviews what the maker did and either approves it, rejects it or sends it back for correction.</li>
+</ul>
+<p>Until the checker approves, the change is pending. It doesn't touch the customer's account, the ledger or the live system.</p>
+<h2 id="why-it-matters">Why it matters</h2>
+<p><strong>It catches errors.</strong> A second person reviewing a transaction is far more likely to spot a wrong amount, a wrong account or a missing document.</p>
+<p><strong>It prevents fraud.</strong> When one person cannot complete a critical action alone, committing fraud requires collusion, which is much harder and much more likely to be detected.</p>
+<p><strong>It creates accountability.</strong> Every critical action has a named maker and a named checker, with a record of who did what and when.</p>
+<p><strong>It satisfies regulators and auditors.</strong> Segregation of duties is a basic expectation of regulators, and auditors look for evidence that critical actions were independently reviewed.</p>
+<h2 id="where-banks-and-nbfcs-use-maker-checker">Where banks and NBFCs use maker-checker</h2>
+<p>Maker-checker applies wherever an action carries financial, legal or reputational risk. Common examples include:</p>
+<ul>
+<li><strong>Payments and fund transfers</strong>, especially above set limits.</li>
+<li><strong>Customer master changes</strong>, such as names, addresses, contact numbers and bank account details.</li>
+<li><strong>Loan sanctions and disbursements.</strong></li>
+<li><strong>Limit changes</strong>, interest rate changes and fee waivers.</li>
+<li><strong>New products and configuration changes</strong> to rules, charges and approval hierarchies.</li>
+<li><strong>User access</strong>, such as creating users and changing roles and permissions.</li>
+<li><strong>Vendor payments and purchase orders.</strong></li>
+</ul>
+<h2 id="the-problem-with-manual-maker-checker">The problem with manual maker-checker</h2>
+<p>Many institutions still run maker-checker on paper, through email or through messaging apps. That creates real weaknesses:</p>
+<ul>
+<li><strong>No reliable trail.</strong> Approvals scattered across inboxes and chats are hard to prove during an audit.</li>
+<li><strong>Easy to bypass.</strong> When the control lives outside the system, a change can be made without the check ever happening.</li>
+<li><strong>Slow.</strong> Requests wait in someone's inbox with no visibility of where they are stuck.</li>
+<li><strong>Inconsistent.</strong> Different branches and departments apply different rules.</li>
+</ul>
+<h2 id="what-good-maker-checker-looks-like">What good maker-checker looks like</h2>
+<p>When maker-checker is built into the system, the control becomes reliable, fast and provable:</p>
+<ul>
+<li><strong>Enforced by the system.</strong> A critical change simply cannot take effect without approval.</li>
+<li><strong>Separation of roles.</strong> The system prevents the same person from acting as both maker and checker on the same item.</li>
+<li><strong>Rules by value and risk.</strong> Higher amounts or riskier actions can require more senior checkers, or more than one.</li>
+<li><strong>Before-and-after views.</strong> The checker sees exactly what changed, not just the final values.</li>
+<li><strong>A complete audit trail.</strong> Every action is recorded with the user, time and outcome.</li>
+<li><strong>Alerts and escalation.</strong> Pending items are flagged, so approvals don't sit waiting.</li>
+</ul>
+<h2 id="how-orangeone-handles-maker-checker">How OrangeONE handles maker-checker</h2>
+<p>In OrangeONE, part of OrangeSUITE, maker-checker and structured approvals are built into the platform, alongside a business rule engine that applies your policies automatically. Approval flows can be designed from branch to board, and every critical decision is recorded with a full audit trail. The same controls carry through to lending in OrangeCREDOS, so loan sanctions and disbursements follow the same discipline.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>What is maker-checker in banking?</strong>
+It is a control where one person (the maker) creates or changes something and a second person (the checker) must approve it before it takes effect.</p>
+<p><strong>Is maker-checker the same as the four-eyes principle?</strong>
+Yes. Both describe the same idea: two people must be involved in every critical action.</p>
+<p><strong>Can the same person be the maker and the checker?</strong>
+No. The point of the control is that the two roles are held by different people, and a good system enforces this.</p>
+<p><strong>Does maker-checker slow operations down?</strong>
+Not when it is automated. A system-enforced workflow routes items instantly to the right checker and flags anything pending, which is usually faster than chasing approvals by email.</p>
+<div class="post-end">
+<h3>Put every critical decision on record.</h3>
+<div class="b"><a class="btn btn-line-dark" href="/platform/orangeone/">Explore OrangeONE</a><a class="btn btn-orange" href="/contact/">Request a demo</a></div></div></article></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Keep reading</p>
+<div class="posts x-b509a4"><a class="ins" href="/media/blogs/los-vs-lms/">
+<div><span>Digital lending · 6 min read</span>
+<h3>LOS vs LMS: what each system does in the loan journey</h3></div><span class="link">Read</span></a><a class="ins" href="/media/blogs/what-is-ckyc/">
+<div><span>KYC &amp; compliance · 5 min read</span>
+<h3>What is CKYC, and how does it speed up onboarding?</h3></div><span class="link">Read</span></a></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

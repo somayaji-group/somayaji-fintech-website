@@ -1,32 +1,58 @@
 ---
+// Page built from the approved inner-page design (contact.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../layouts/Base.astro';
-import ContactForm from '../components/ContactForm.astro';
 import site from '../data/site.json';
-const c = site.contact;
+const title = "Contact & Request a Demo | SOMAYAJI FinTECH";
+const description = "Talk to SOMAYAJI FinTECH or book a tailored OrangeSUITE demo for your bank, NBFC or financial institution.";
 ---
-<Base title="Contact Us" description={`Contact ${site.name}.`}>
-  <section class="page-hero">
-    <div class="wrap">
-      <h1>Contact Us</h1>
-      <p>Send us a message and our team will reply within two working days.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap contact-grid">
-      <div>
-        <h2>Reach us</h2>
-        <ul class="info-list">
-          <li><strong>Email</strong><a href={`mailto:${c.email}`}>{c.email}</a></li>
-          <li><strong>Phone</strong><a href={`tel:${c.phoneLink}`}>{c.phone}</a></li>
-          <li><strong>Office</strong>{c.addressLines.map((l) => <>{l}<br /></>)}</li>
-          <li><strong>Working hours</strong>{c.hours}</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h2>Send an enquiry</h2>
-        <ContactForm subjects={["Request a demo", "Product enquiry", "Partnership", "Support", "Careers", "Other"]} />
-      </div>
-    </div>
-  </section>
+<Base fullTitle={title} description={description}>
+<section class="phero">
+<div class="wrap">
+<div class="formwrap">
+<div class="side">
+<p class="hero-eyebrow">Contact</p>
+<h1>Let's build the institution of the <span class="x-d44033">future.</span></h1>
+<p class="sub">Tell us where your institution is headed. We'll respond and tailor a demo to your processes.</p>
+<h3>Write or call</h3>
+<p class="bigline"><a class="x-116e33" href={`mailto:${site.contact.email}`}>{site.contact.email}</a></p>
+<p class="bigline"><a class="x-116e33" href={`tel:${site.contact.phoneLink}`}>{site.contact.phone}</a></p>
+<h3>Visit us</h3>
+<p>SOMAYAJI FinTECH India Pvt. Ltd.<br/>{site.contact.addressLines[0]}<br/>{site.contact.addressLines[1]}</p>
+<h3>Follow us</h3>
+<p>LinkedIn · YouTube</p></div>
+<form action="/api/contact" class="fc" data-form="contact" data-subject="Other" method="post" novalidate="">
+<h2>Request a demo or get in touch</h2><input name="site" type="hidden" value="fintech"/><input name="started_at" type="hidden" value=""/>
+<div aria-hidden="true" class="hp">
+<label>Leave this empty<input autocomplete="off" name="company_website" tabindex="-1" type="text"/></label></div>
+<div class="row2">
+<label>Name<input autocomplete="name" name="name" required="" type="text"/></label>
+<label>Designation <span class="opt">(optional)</span><input data-label="Designation" name="designation" type="text"/></label></div>
+<label>Institution name<input data-label="Institution name" name="institution_name" required="" type="text"/></label>
+<label>Institution type<select data-label="Institution type" name="institution_type" required=""><option value="">Select</option><option>Bank</option><option>NBFC</option><option>Other financial institution</option><option>Fintech or technology partner</option><option>Other</option></select></label>
+<div class="row2">
+<label>Work email<input autocomplete="email" name="email" required="" type="email"/></label>
+<label>Phone<input autocomplete="tel" name="phone" required="" type="tel"/></label></div>
+<div class="x-be2540"><span class="x-2e5190">I'm interested in</span>
+<div class="pills">
+<label><input data-label="I'm interested in" data-subject="Request a demo" data-text="OrangeONE" name="i_m_interested_in" type="radio" value="orangeone"/><span>OrangeONE</span></label>
+<label><input data-label="I'm interested in" data-subject="Request a demo" data-text="OrangeCREDOS" name="i_m_interested_in" type="radio" value="orangecredos"/><span>OrangeCREDOS</span></label>
+<label><input data-label="I'm interested in" data-subject="Request a demo" data-text="OrangeFINNEX" name="i_m_interested_in" type="radio" value="orangefinnex"/><span>OrangeFINNEX</span></label>
+<label><input data-label="I'm interested in" data-subject="Partnership" data-text="Partnership" name="i_m_interested_in" type="radio" value="partnership"/><span>Partnership</span></label>
+<label><input data-label="I'm interested in" data-subject="Partnership" data-text="White-label" name="i_m_interested_in" type="radio" value="white-label"/><span>White-label</span></label>
+<label><input data-label="I'm interested in" data-subject="Other" data-text="Something else" name="i_m_interested_in" type="radio" value="other"/><span>Something else</span></label></div></div>
+<label>Message <span class="opt">(optional)</span><textarea data-label="Message" name="message"></textarea></label>
+<label class="chk"><input name="consent" required="" type="checkbox" value="1"/><span>I agree that SOMAYAJI FinTECH may contact me about my enquiry, in line with the <a class="x-358d69" href="/privacy/">Privacy policy</a>.</span></label><button class="btn btn-orange" type="submit">Request engagement</button>
+<p class="msg f-ok" hidden="" role="status">Thank you. A member of our team will contact you.</p>
+<p class="msg f-err" hidden="" role="alert">Some details are missing. Check the highlighted fields and try again.</p></form></div></div></section>
+<section class="x-742359">
+<div class="wrap">
+<div class="cards"><a class="card" href="/partner/become-a-partner/">
+<h3>Become a partner</h3>
+<p>Technology, implementation and white-label partnerships.</p><span class="link"><span>Apply</span></span></a><a class="card" href="/about/career/">
+<h3>Careers</h3>
+<p>Build what financial institutions run on.</p><span class="link"><span>See roles</span></span></a><a class="card" href="/media/e-brochure/">
+<h3>Download the e-Brochure</h3>
+<p>OrangeSUITE in four pages.</p><span class="link"><span>Download</span></span></a></div></div></section>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

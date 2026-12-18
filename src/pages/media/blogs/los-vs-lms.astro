@@ -1,22 +1,211 @@
 ---
+// Page built from the approved inner-page design (blog-los-vs-lms.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../../layouts/Base.astro';
-import PageCta from '../../../components/PageCta.astro';
+const title = "LOS vs LMS: What's the Difference? | SOMAYAJI FinTECH";
+const description = "A loan origination system (LOS) takes a loan from application to disbursement; a loan management system (LMS) runs it to closure. Here's how they differ and why lenders need both.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Insights",
+        "item": "https://somayaji-fintech.com/media/blogs/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "LOS vs LMS: what each system does in the loan journey",
+        "item": "https://somayaji-fintech.com/media/blogs/los-vs-lms/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between an LOS and an LMS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An LOS manages a loan from application to disbursement. An LMS manages it from disbursement to closure, including servicing and collections."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is an LOS the same as a loan management system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Some vendors use the terms loosely, but origination and management are different stages with different users, data and goals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can one platform do both?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Platforms such as OrangeCREDOS cover origination and management on one platform, so loans move from decision to servicing without re-keying."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which comes first, LOS or LMS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The LOS comes first: it creates the loan. The LMS then manages it for the rest of its life."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "LOS vs LMS: what each system does in the loan journey",
+    "description": "A loan origination system (LOS) takes a loan from application to disbursement; a loan management system (LMS) runs it to closure. Here's how they differ and why lenders need both.",
+    "author": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SOMAYAJI FinTECH",
+      "url": "https://somayaji-fintech.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://somayaji-fintech.com/images/logo.png"
+      }
+    },
+    "mainEntityOfPage": "https://somayaji-fintech.com/media/blogs/los-vs-lms/",
+    "inLanguage": "en-IN"
+  }
+];
 ---
-<Base title="LOS vs LMS" description="LOS vs LMS: what each system does in the loan journey">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Digital lending</p>
-      <h1>LOS vs LMS: what each system does in the loan journey</h1>
-      <p>A loan origination system (LOS) takes a loan from application to disbursement. A loan management system (LMS) manages it from disbursement to closure.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="prose">
-      <p class="placeholder-note">[PLACEHOLDER] Article text to be added.</p>
-      </div>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<p class="crumbs"><a href="/media/blogs/">Insights</a> / Digital lending</p>
+<h1 class="x-a2ecf5">LOS vs LMS: what each system does in the loan journey</h1>
+<div class="post-meta"><span><b>Digital lending</b></span><span>6 min read</span><span>By SOMAYAJI FinTECH</span></div></div></section>
+<section class="x-cc0e58">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>Every loan has two lives. The first starts when a customer enquires and ends when money reaches their account. The second starts at disbursement and only ends when the loan is fully repaid, or recovered. Lenders run these two lives on two kinds of software: a <strong>loan origination system (LOS)</strong> and a <strong>loan management system (LMS)</strong>.</p>
+<p>The terms are often used loosely, and some vendors use them interchangeably. They are not the same thing. Knowing where one ends and the other begins helps banks, NBFCs and financial institutions choose the right technology, and spot the gaps where loans, data and customers get lost.</p>
+<h2 id="what-is-a-loan-origination-system-los">What is a loan origination system (LOS)?</h2>
+<p>A loan origination system manages everything that happens <strong>before</strong> a loan is disbursed. Its job is to turn an application into a sound, documented credit decision as quickly as possible.</p>
+<p>A typical LOS handles:</p>
+<ul>
+<li><strong>Application capture.</strong> Collecting the borrower's details from a branch, a website, a DSA or a partner.</li>
+<li><strong>KYC and verification.</strong> Checking identity and address through eKYC, CKYC, Aadhaar and PAN, and verifying business details such as GST registration.</li>
+<li><strong>Credit assessment.</strong> Pulling credit bureau reports, analysing bank statements and assessing repayment capacity.</li>
+<li><strong>Rules and underwriting.</strong> Applying the institution's credit policy through a credit rule engine (CRE) and business rule engine (BRE), so similar applications get similar decisions.</li>
+<li><strong>Approvals.</strong> Routing the application to the right authority based on amount, product and risk.</li>
+<li><strong>Sanction and documentation.</strong> Generating the sanction letter and loan agreement, and collecting signatures.</li>
+<li><strong>Disbursement.</strong> Releasing funds and passing the loan to the system that will manage it.</li>
+</ul>
+<p>The measures that matter for an LOS are speed (turnaround time from application to decision), consistency (the same policy applied every time) and conversion (how many genuine applications become loans).</p>
+<h2 id="what-is-a-loan-management-system-lms">What is a loan management system (LMS)?</h2>
+<p>A loan management system takes over at disbursement and manages the loan <strong>for the rest of its life</strong>. Its job is to keep the loan accurate, the customer informed and the money coming back.</p>
+<p>A typical LMS handles:</p>
+<ul>
+<li><strong>Loan servicing.</strong> Repayment schedules, interest calculation, EMIs and account statements.</li>
+<li><strong>Customer requests.</strong> Prepayments, part-payments, restructuring, address changes and closure.</li>
+<li><strong>Collections.</strong> Repayment reminders, tracking of missed payments and field collection.</li>
+<li><strong>Delinquency management.</strong> Identifying overdue accounts early and classifying them correctly.</li>
+<li><strong>Closure.</strong> Final settlement, no-dues certificates and release of security.</li>
+</ul>
+<p>When an account cannot be recovered through collections, it moves to legal recovery: notices, cases and settlements, which need their own careful tracking.</p>
+<p>The measures that matter for an LMS are accuracy (every account correct to the rupee), collection efficiency and the ageing of overdue accounts.</p>
+<h2 id="los-vs-lms-at-a-glance">LOS vs LMS at a glance</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Loan origination system (LOS)</th>
+<th>Loan management system (LMS)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stage</td>
+<td>Application to disbursement</td>
+<td>Disbursement to closure</td>
+</tr>
+<tr>
+<td>Main question</td>
+<td>Should we lend, and on what terms?</td>
+<td>Is the loan being repaid as agreed?</td>
+</tr>
+<tr>
+<td>Key users</td>
+<td>Sales, credit, operations</td>
+<td>Servicing, collections, finance</td>
+</tr>
+<tr>
+<td>Key data</td>
+<td>Applicant profile, KYC, bureau, bank statements</td>
+<td>Schedules, payments, overdues</td>
+</tr>
+<tr>
+<td>Measures of success</td>
+<td>Turnaround time, consistency, conversion</td>
+<td>Accuracy, collection efficiency, overdue ageing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="why-the-hand-off-matters">Why the hand-off matters</h2>
+<p>The weakest point in many lending operations is not inside the LOS or the LMS. It is the gap <strong>between</strong> them.</p>
+<p>When origination and management run on separate systems from separate vendors, the loan has to be re-keyed or pushed through an integration that breaks whenever either side changes. Documents collected at onboarding are stored in one place, while the collections team works in another. A customer who calls about their EMI is asked for details they gave weeks ago. Leadership sees origination numbers and portfolio numbers in reports that don't quite agree.</p>
+<p>Each of these gaps costs time, adds risk and erodes the customer's trust.</p>
+<h2 id="do-lenders-need-both">Do lenders need both?</h2>
+<p>Yes. Every lender originates loans and every lender manages them, so every lender needs both capabilities. The real question is whether they should be <strong>two separate systems</strong> or <strong>one continuous journey</strong>.</p>
+<p>Separate best-of-breed systems can work for large lenders with strong in-house IT teams to maintain the integrations. For most banks, NBFCs and financial institutions, a single platform that covers origination and management brings clear advantages:</p>
+<ul>
+<li><strong>One customer record</strong> from first enquiry to final repayment.</li>
+<li><strong>One document repository</strong>, so nothing collected at onboarding has to be collected again.</li>
+<li><strong>No re-keying</strong> at disbursement, and no integration to maintain between the two.</li>
+<li><strong>One view of the portfolio</strong>, from pipeline to collections.</li>
+<li><strong>A complete audit trail</strong> across the full life of every loan.</li>
+</ul>
+<h2 id="how-orangecredos-brings-them-together">How OrangeCREDOS brings them together</h2>
+<p>OrangeCREDOS, part of OrangeSUITE, covers the whole loan journey in seven stages on one platform: <strong>Attract</strong> (OrangeLEAD), <strong>Onboard</strong> (OrangeEMBARK and OrangeCKYC), <strong>Decide</strong> and <strong>Disburse</strong> (OrangeLOS), <strong>Manage</strong> and <strong>Collect</strong> (OrangeLMS) and <strong>Recover</strong> (OrangeLEGAL).</p>
+<p>OrangeLOS and OrangeLMS share the same data, documents and audit trail, so a loan moves from decision to servicing without a hand-off. It supports retail, MSME and agri lending, and connects to credit bureaus, core banking, payment systems and national lending platforms such as ULI and JanSamarth.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>What is the difference between an LOS and an LMS?</strong>
+An LOS manages a loan from application to disbursement. An LMS manages it from disbursement to closure, including servicing and collections.</p>
+<p><strong>Is an LOS the same as a loan management system?</strong>
+No. Some vendors use the terms loosely, but origination and management are different stages with different users, data and goals.</p>
+<p><strong>Can one platform do both?</strong>
+Yes. Platforms such as OrangeCREDOS cover origination and management on one platform, so loans move from decision to servicing without re-keying.</p>
+<p><strong>Which comes first, LOS or LMS?</strong>
+The LOS comes first: it creates the loan. The LMS then manages it for the rest of its life.</p>
+<div class="post-end">
+<h3>See the full loan journey on one platform.</h3>
+<div class="b"><a class="btn btn-line-dark" href="/platform/orangecredos/">Explore OrangeCREDOS</a><a class="btn btn-orange" href="/contact/">Request a demo</a></div></div></article></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Keep reading</p>
+<div class="posts x-b509a4"><a class="ins" href="/media/blogs/what-is-ckyc/">
+<div><span>KYC &amp; compliance · 5 min read</span>
+<h3>What is CKYC, and how does it speed up onboarding?</h3></div><span class="link">Read</span></a><a class="ins" href="/media/blogs/maker-checker/">
+<div><span>Banking operations · 5 min read</span>
+<h3>Maker-checker in banking: two sets of eyes on every critical action</h3></div><span class="link">Read</span></a></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

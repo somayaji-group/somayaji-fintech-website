@@ -14,6 +14,7 @@
   "contact": {
     "email": "cbt@somayaji-group.com",
     "salesEmail": "sales@somayaji-fintech.com",
+    "careersEmail": "careers@somayaji-fintech.com",
     "phone": "+91 73497 45581–85",
     "addressLines": [
       "#401, Eden Park, 20, Vittal Mallya Road",
@@ -86,7 +87,7 @@
         {
           "label": "Leadership",
           "desc": "The people behind OrangeSUITE",
-          "href": "/leadership/"
+          "href": "/about/leadership/"
         },
         {
           "label": "Who we serve",
@@ -96,7 +97,7 @@
         {
           "label": "Career",
           "desc": "Build what institutions run on",
-          "href": "/careers/"
+          "href": "/about/career/"
         }
       ]
     },

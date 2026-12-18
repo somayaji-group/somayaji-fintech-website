@@ -1,39 +1,269 @@
 ---
+// Page built from the approved inner-page design (platform.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
-import Brand from '../../components/Brand.astro';
+const title = "OrangeSUITE: Enterprise Banking Software Platform | SOMAYAJI FinTECH";
+const description = "OrangeSUITE is one AI-enabled, API-first platform to run bank operations, digitise lending and reach the credit market. 100+ integrations, ISO 27001 certified.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is OrangeSUITE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An AI-enabled enterprise platform for banks and financial institutions, with three solutions on one foundation: OrangeONE runs the institution, OrangeCREDOS powers lending end to end and OrangeFINNEX connects the credit marketplace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we have to replace our core banking system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. OrangeSUITE works alongside your core banking and payment systems and connects to them through APIs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we start with one solution?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Many institutions start with OrangeONE or OrangeCREDOS and add the other as they grow."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is OrangeSUITE certified?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SOMAYAJI FinTECH is certified to ISO 9001:2015, ISO 27001:2022 and CMMI Level 3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is OrangeFINNEX different?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "OrangeFINNEX works outside your institution, connecting lenders with merchants, DSAs and borrowers. It is operated by SOMAYAJI TechSERV and is a technology platform only: lending decisions stay with the participating institutions."
+      }
+    }
+  ]
+};
 ---
-<Base title="Platform" description="OrangeSUITE: three solutions on one secure foundation.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Platform</p>
-      <h1>Three solutions. One foundation.</h1>
-      <p>OrangeSUITE runs your institution, digitises your lending and connects you to the credit market.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="grid grid-3">
-        <a class="card card-accent" href="/platform/orangeone/"><span class="tag">Inside your institution</span><h3><Brand name="OrangeONE" /></h3><p>The operating system for your institution. Every process, approval and number in one governed workplace.</p></a>
-        <a class="card card-accent" href="/platform/orangecredos/"><span class="tag">Inside your institution</span><h3><Brand name="OrangeCREDOS" /></h3><p>Lending, as it should be. One continuous digital journey from first enquiry to final recovery.</p></a>
-        <a class="card card-accent" href="https://www.somayaji-techserv.com/" rel="noopener"><span class="tag">Beyond your institution</span><h3><Brand name="OrangeFINNEX" /> ↗</h3><p>The marketplace for credit, bringing merchants, partners, borrowers and lenders together. Operated by SOMAYAJI TechSERV.</p></a>
-      </div>
-      <p class="placeholder-note">[PLACEHOLDER] More detail on how OrangeSUITE fits together will be added here.</p>
-
-    </div>
-  </section>
-  <section class="section section-soft" id="integrations">
-    <div class="wrap">
-      <h2>Integration framework</h2>
-      <p class="lead">OrangeSUITE is API-first. It fits into your stack instead of replacing it, with 100+ API integrations, including Digital India services, ready to switch on.</p>
-      <div class="grid grid-3 mt">
-        <div class="card"><h3>Identity &amp; KYC</h3><ul class="caps-list"><li>Aadhaar</li><li>PAN</li><li>eKYC</li><li>CKYC</li></ul></div>
-        <div class="card"><h3>Credit &amp; verification</h3><ul class="caps-list"><li>Credit bureaus</li><li>GST</li><li>Bank statement analysis</li></ul></div>
-        <div class="card"><h3>National lending platforms</h3><ul class="caps-list"><li>ULI</li><li>JanSamarth</li></ul></div>
-        <div class="card"><h3>Banking rails</h3><ul class="caps-list"><li>Core banking</li><li>Payment systems</li></ul></div>
-        <div class="card"><h3>Productivity</h3><ul class="caps-list"><li>Microsoft 365</li><li>Canva</li></ul></div>
-      </div>
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="hero-eyebrow x-b7ebac">The platform</p>
+<h1>Three solutions. <span class="line2">One foundation.</span></h1>
+<p class="sub">OrangeSUITE runs your institution, digitises your lending and connects you to the wider credit market, on one secure, AI-enabled platform built for banks and financial institutions.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-ghost-light" href="/media/e-brochure/">Download the e-Brochure</a></div></div></div></div></section>
+<section class="s-white" id="problem">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Why one platform</p>
+<h2 class="h2">Every institution is its people.</h2></div>
+<div>
+<p class="body">Customers, employees, partners, vendors and regulators all depend on your institution. Yet most institutions still serve them through dozens of disconnected systems: one for loans, one for HR, one for documents, a spreadsheet for compliance and email for approvals.</p>
+<p class="body">The result is familiar. Data sits in silos, decisions are made on spreadsheets, and leadership never sees the complete picture. Every new system adds another integration to maintain and another place for information to go missing.</p>
+<p class="body"><b>Our belief:</b> one platform that sees every stakeholder, every process and every transaction in a single 360° view.</p></div></div>
+<div class="lc x-3a388e">
+<div class="dark">
+<h3>Data in silos</h3>
+<p>Customer, loan and staff records live in different places.</p></div>
+<div class="dark">
+<h3>Decisions on spreadsheets</h3>
+<p>Approvals travel by email and chat, with no audit trail.</p></div>
+<div class="dark">
+<h3>No complete view</h3>
+<p>Leadership waits for reports instead of seeing the numbers live.</p></div></div></div></section>
+<section class="s-grey" id="fit">
+<div class="wrap">
+<p class="kicker">How it fits together</p>
+<h2 class="h2">Inside your institution, and beyond it.</h2>
+<p class="lede">Two solutions run your institution. A third connects it to the wider credit market. All three share one foundation.</p>
+<div class="lc x-3a388e"><a class="bar" href="/platform/orangeone/">
+<p class="sm">Inside your institution</p>
+<h3><span class="brand">Orange<b>ONE</b></span></h3>
+<p>Runs the institution. Workflow, CRM, HR, finance, legal, helpdesk, tasks, e-Office and BI, every process through one gateway, including the applications you already use.</p>
+<ul>
+<li>Workflow, approvals and maker-checker</li>
+<li>HR, finance, procurement and inventory</li>
+<li>Helpdesk, CRM and document management</li></ul><span class="more"><span>Explore OrangeONE</span></span></a><a class="bar" href="/platform/orangecredos/">
+<p class="sm">Inside your institution</p>
+<h3><span class="brand">Orange<b>CREDOS</b></span></h3>
+<p>Powers lending, end to end. Leads, onboarding, eKYC, CKYC, bank statement analysis, underwriting, origination, disbursement, collections and legal recovery.</p>
+<ul>
+<li>Seven-stage loan journey</li>
+<li>Retail, MSME and agri loans</li>
+<li>LOS and LMS on one platform</li></ul><span class="more"><span>Explore OrangeCREDOS</span></span></a><a href="https://www.somayaji-techserv.com/">
+<p class="sm">Beyond your institution · SaaS</p>
+<h3><span class="brand">Orange<b>FINNEX</b></span></h3>
+<p>Connects the credit marketplace. Merchant onboarding, partner network, lead hub, eKYC and digital disbursement, bringing banks, NBFCs, fintechs, DSAs and borrowers into one multi-lender marketplace.</p>
+<ul>
+<li>Operated by SOMAYAJI TechSERV</li>
+<li>A technology platform only</li></ul><span class="more"><span>Visit OrangeFINNEX ↗</span></span></a></div>
+<div class="foundation x-3ae1f6"><strong>One shared foundation</strong>
+<ul>
+<li>ECM</li>
+<li>AI</li>
+<li>API-first</li>
+<li>Secure</li>
+<li>Cloud-ready</li>
+<li>BI &amp; analytics</li></ul></div></div></section>
+<section class="s-white" id="serves">
+<div class="wrap">
+<p class="kicker">Who it serves</p>
+<h2 class="h2">Built for everyone your institution depends on.</h2>
+<p class="lede">OrangeSUITE serves four groups of people, in one connected system.</p>
+<div class="rgrid x-be8386">
+<div><span class="r">Customers</span>
+<h3>Faster, simpler service</h3>
+<p>Digital onboarding, quicker loan decisions and requests handled without repeat visits.</p></div>
+<div><span class="r">Employees</span>
+<h3>One workplace</h3>
+<p>Every task, approval and document in one place, from head office to branch.</p></div>
+<div><span class="r">Partners</span>
+<h3>Easy to work with</h3>
+<p>DSAs and partners submit leads and track them through the same journey.</p></div>
+<div><span class="r">Vendors</span>
+<h3>Clear and governed</h3>
+<p>Purchase requests, approvals and orders managed with a full trail.</p></div></div></div></section>
+<section class="s-grad" id="foundation">
+<div class="wrap">
+<p class="kicker">The shared foundation</p>
+<h2 class="h2">Built once. Used by every module.</h2>
+<p class="lede">Every OrangeSUITE module stands on the same six capabilities, so data, documents and controls work the same way everywhere.</p>
+<div class="lc x-3a388e">
+<div>
+<h3>Document management (ECM)</h3>
+<p>Every document from every stage, stored once in a secure, version-controlled repository with access control.</p></div>
+<div>
+<h3>AI</h3>
+<p>Smarter decisions and automation across modules.</p></div>
+<div>
+<h3>API-first</h3>
+<p>Connect any system, old or new, through documented APIs, without custom rebuilding.</p></div>
+<div>
+<h3>Bank-grade security</h3>
+<p>Role-based access, maker-checker on critical actions and a full audit trail of who did what, and when.</p></div>
+<div>
+<h3>Cloud-ready</h3>
+<p>Deploy the way your institution needs.</p></div>
+<div>
+<h3>BI &amp; analytics</h3>
+<p>Live dashboards and MIS for every level, built on system data rather than spreadsheets.</p></div></div></div></section>
+<section class="s-grey" id="integrations">
+<div class="wrap">
+<p class="kicker">Integration framework</p>
+<h2 class="h2">Connects to the systems you already trust.</h2>
+<p class="lede">OrangeSUITE fits into your stack instead of replacing it. Nothing you rely on today has to be ripped out.</p>
+<div class="ints">
+<div class="big"><strong>100+</strong>
+<p>API integrations, including Digital India services, ready to switch on.</p></div>
+<div>
+<h3>Identity &amp; KYC</h3>
+<p>Verify customers digitally at onboarding and keep records current.</p>
+<ul class="chips">
+<li>Aadhaar</li>
+<li>PAN</li>
+<li>eKYC</li>
+<li>CKYC</li></ul></div>
+<div>
+<h3>Credit &amp; verification</h3>
+<p>Assess borrowers with bureau data, GST records and bank statements.</p>
+<ul class="chips">
+<li>Credit bureaus</li>
+<li>GST</li>
+<li>Bank statement analysis</li></ul></div>
+<div>
+<h3>National lending platforms</h3>
+<p>Take part in India's digital lending infrastructure.</p>
+<ul class="chips">
+<li>ULI</li>
+<li>JanSamarth</li></ul></div>
+<div>
+<h3>Banking rails</h3>
+<p>Work alongside the systems that hold accounts and move money.</p>
+<ul class="chips">
+<li>Core banking</li>
+<li>Payment systems</li></ul></div>
+<div>
+<h3>Productivity</h3>
+<p>Bring familiar tools into the governed workplace.</p>
+<ul class="chips">
+<li>Microsoft 365</li>
+<li>Canva</li></ul></div></div></div></section>
+<section class="s-white" id="security">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Security and governance</p>
+<h2 class="h2">Control you can prove.</h2></div>
+<div>
+<ol class="flow">
+<li>
+<div>
+<h3>Role-based access</h3><span class="who">Every user</span></div>
+<p>People see and do only what their role allows, by branch, department and product.</p></li>
+<li>
+<div>
+<h3>Maker-checker</h3><span class="who">Critical actions</span></div>
+<p>No critical change takes effect until a second person approves it.</p></li>
+<li>
+<div>
+<h3>Full audit trail</h3><span class="who">Every record</span></div>
+<p>Who did what, and when, is recorded across every module.</p></li>
+<li>
+<div>
+<h3>Certified practices</h3><span class="who">Our company</span></div>
+<p>ISO 27001:2022 information security, ISO 9001:2015 quality and CMMI Level 3 process maturity.</p></li></ol></div></div></div></section>
+<section class="s-grey" id="start">
+<div class="wrap">
+<p class="kicker">Getting started</p>
+<h2 class="h2">Live in months, not years.</h2>
+<p class="lede">A structured path from first conversation to go-live.</p>
+<ol class="seq x-7ed04b">
+<li>
+<h3>Discover</h3>
+<p>We map your processes, policies and priorities with your teams.</p><span class="when">Weeks</span></li>
+<li>
+<h3>Configure</h3>
+<p>Requirements signed off in days; the platform set up to your rules and products.</p><span class="when">Days to sign-off</span></li>
+<li>
+<h3>Go live</h3>
+<p>A phased roll-out across head office and branches, with training for every user group.</p><span class="when">Months</span></li>
+<li>
+<h3>Grow</h3>
+<p>Support, upgrades and new modules as your institution grows.</p><span class="when">Ongoing</span></li></ol></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>What is OrangeSUITE?<span aria-hidden="true" class="pm">+</span></summary>
+<p>An AI-enabled enterprise platform for banks and financial institutions, with three solutions on one foundation: OrangeONE runs the institution, OrangeCREDOS powers lending end to end and OrangeFINNEX connects the credit marketplace.</p></details>
+<details><summary>Do we have to replace our core banking system?<span aria-hidden="true" class="pm">+</span></summary>
+<p>No. OrangeSUITE works alongside your core banking and payment systems and connects to them through APIs.</p></details>
+<details><summary>Can we start with one solution?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. Many institutions start with OrangeONE or OrangeCREDOS and add the other as they grow.</p></details>
+<details><summary>Is OrangeSUITE certified?<span aria-hidden="true" class="pm">+</span></summary>
+<p>SOMAYAJI FinTECH is certified to ISO 9001:2015, ISO 27001:2022 and CMMI Level 3.</p></details>
+<details><summary>How is OrangeFINNEX different?<span aria-hidden="true" class="pm">+</span></summary>
+<p>OrangeFINNEX works outside your institution, connecting lenders with merchants, DSAs and borrowers. It is operated by SOMAYAJI TechSERV and is a technology platform only: lending decisions stay with the participating institutions.</p></details></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Let's build the institution of the <em>future.</em></h2>
+<p>See OrangeSUITE on your own processes. Book a demo tailored to your institution, or download the e-Brochure.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/media/e-brochure/">Download e-Brochure</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

@@ -1,0 +1,201 @@
+---
+// Page built from the approved inner-page design (about-career.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
+import Base from '../../layouts/Base.astro';
+import site from '../../data/site.json';
+const title = "Careers in Fintech | SOMAYAJI FinTECH";
+const description = "Build the platform banks and financial institutions run on. Explore careers in product engineering, implementation and client support at SOMAYAJI FinTECH.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://somayaji-fintech.com/about/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Career",
+        "item": "https://somayaji-fintech.com/about/career/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Where will I work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our team is based in Bengaluru, at #401, Eden Park, Vittal Mallya Road."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need banking experience?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It helps, but it isn't required for most roles. We value curiosity and care, and we'll teach you the domain."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will I travel to client sites?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Implementation and support roles may include visits to client institutions."
+        }
+      }
+    ]
+  }
+];
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/about/">About</a> / Career</p>
+<p class="hero-eyebrow x-b7ebac">Careers</p>
+<h1>Build what financial institutions run on.</h1>
+<p class="sub">Your work goes live inside banks and financial institutions that millions of people depend on. Join a team that has spent three decades in banking technology.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="#roles">See open roles</a><a class="btn btn-ghost-light" href="#cv">Send your CV</a></div></div></div></div></section>
+<section class="s-white" id="why">
+<div class="wrap">
+<p class="kicker">Why SOMAYAJI</p>
+<h2 class="h2">Work that matters, with people who know the domain.</h2>
+<div class="lc x-be8386">
+<div>
+<h3>Real impact</h3>
+<p>What you build runs inside real institutions, approving real loans and serving real customers.</p></div>
+<div>
+<h3>Deep expertise</h3>
+<p>Learn from people who have spent decades in banking technology, and understand both the code and the bank.</p></div>
+<div>
+<h3>Room to grow</h3>
+<p>A platform still growing fast, with new modules, new clients and new problems to solve.</p></div>
+<div>
+<h3>Certified ways of working</h3>
+<p>Work inside ISO 9001, ISO 27001 and CMMI Level 3 processes, a strong foundation for any career in enterprise software.</p></div></div></div></section>
+<section class="s-grad" id="work">
+<div class="wrap">
+<p class="kicker">What you'll work on</p>
+<h2 class="h2">Problems with real consequences.</h2>
+<p class="lede">A taste of the work across OrangeSUITE.</p>
+<div class="lc x-be8386">
+<div>
+<h3>Digital lending journeys</h3>
+<p>Lead capture, onboarding, rule engines and loan management that decide how fast a borrower gets credit.</p></div>
+<div>
+<h3>Integrations</h3>
+<p>Connecting to Aadhaar, PAN, GST, credit bureaus, CKYC, ULI, JanSamarth and core banking systems.</p></div>
+<div>
+<h3>Governed workflows</h3>
+<p>Approvals, maker-checker and audit trails that institutions rely on to prove control.</p></div>
+<div>
+<h3>Data and dashboards</h3>
+<p>Turning operational data into live views for branch managers, boards and regulators.</p></div></div></div></section>
+<section class="s-grey" id="teams">
+<div class="wrap">
+<p class="kicker">Teams we hire for</p>
+<h2 class="h2">Find your place.</h2>
+<p class="lede">We hire for skills and attitude. Domain knowledge helps, and we'll teach you the rest.</p>
+<div class="lc x-3a388e">
+<div>
+<h3>Product engineering</h3>
+<p>Build and scale OrangeSUITE's modules, integrations and shared platform.</p>
+<ul>
+<li>Backend and frontend development</li>
+<li>APIs and integrations</li>
+<li>Performance and security</li></ul></div>
+<div>
+<h3>Implementation</h3>
+<p>Take institutions from discovery to go-live.</p>
+<ul>
+<li>Process mapping</li>
+<li>Configuration and data migration</li>
+<li>User training</li></ul></div>
+<div>
+<h3>Quality assurance</h3>
+<p>Keep every release secure, stable and correct.</p>
+<ul>
+<li>Functional and regression testing</li>
+<li>Test automation</li>
+<li>Security testing</li></ul></div>
+<div>
+<h3>Client support</h3>
+<p>Help institutions get the most from the platform every day.</p>
+<ul>
+<li>Issue resolution</li>
+<li>Service levels</li>
+<li>Client communication</li></ul></div>
+<div>
+<h3>Sales and partnerships</h3>
+<p>Bring OrangeSUITE to new institutions and partners.</p>
+<ul>
+<li>Institution relationships</li>
+<li>Solution demos</li>
+<li>Partner management</li></ul></div></div></div></section>
+<section class="s-white" id="hiring">
+<div class="wrap">
+<p class="kicker">How we hire</p>
+<h2 class="h2">Four steps, clearly communicated.</h2>
+<p class="lede">We keep you informed at every step.</p>
+<ol class="seq x-7ed04b">
+<li>
+<h3>Apply</h3>
+<p>Send your CV for an open role, or to our careers inbox for future roles.</p></li>
+<li>
+<h3>Conversation</h3>
+<p>A first call to understand your experience and what you're looking for.</p></li>
+<li>
+<h3>Skills discussion</h3>
+<p>A practical conversation or task related to the role.</p></li>
+<li>
+<h3>Offer</h3>
+<p>We share the offer and help you plan your start.</p></li></ol></div></section>
+<section class="s-grey" id="roles">
+<div class="wrap">
+<p class="kicker">Open roles</p>
+<h2 class="h2">Current openings.</h2>
+<div class="lc x-aa2fde">
+<div class="x-5cfe37">
+<h3 class="x-47ec41">No open roles right now</h3>
+<p class="x-24d0b2">We're always glad to hear from good people. Send your CV to <a href={`mailto:${site.contact.careersEmail}`}>{site.contact.careersEmail}</a> and we'll be in touch when something fits.</p></div></div></div></section>
+<section class="s-white x-fb867c">
+<div class="wrap">
+<div class="lcta x-57ce1f" id="cv">
+<div class="panel2">
+<div>
+<h2 class="x-c399e4">Think you can contribute to the <em>team?</em></h2>
+<p>Send your CV to <a href={`mailto:${site.contact.careersEmail}`}>{site.contact.careersEmail}</a> with the role or team you're interested in.</p></div>
+<div class="b"><a class="btn btn-orange" href={`mailto:${site.contact.careersEmail}`}>Email your CV</a></div></div></div></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>Where will I work?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Our team is based in Bengaluru, at #401, Eden Park, Vittal Mallya Road.</p></details>
+<details><summary>Do I need banking experience?<span aria-hidden="true" class="pm">+</span></summary>
+<p>It helps, but it isn't required for most roles. We value curiosity and care, and we'll teach you the domain.</p></details>
+<details><summary>Will I travel to client sites?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Implementation and support roles may include visits to client institutions.</p></details></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

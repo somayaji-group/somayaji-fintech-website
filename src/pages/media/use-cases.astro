@@ -1,20 +1,165 @@
 ---
+// Page built from the approved inner-page design (media-use-cases.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "Use Cases for Banks, NBFCs & Financial Institutions | SOMAYAJI FinTECH";
+const description = "See OrangeSUITE at work: digital lending, paperless operations, KYC and compliance, collections and recovery, and leadership insight.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "See OrangeSUITE at work.",
+      "item": "https://somayaji-fintech.com/media/use-cases/"
+    }
+  ]
+};
 ---
-<Base title="Use cases" description="How institutions use OrangeSUITE.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Media</p>
-      <h1>Use cases</h1>
-      <p>OrangeSUITE at work.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <p class="placeholder-note">[PLACEHOLDER] Use cases will be published here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<section class="phero compact">
+<div class="wrap">
+<div>
+<p class="crumbs">Media / Use cases</p>
+<p class="hero-eyebrow">Use cases</p>
+<h1>See OrangeSUITE at work.</h1>
+<p class="sub">Five everyday situations in banks and financial institutions: what happens today, what changes on one platform, and how it works step by step.</p></div></div></section>
+<section class="x-c86016">
+<div class="wrap">
+<div class="uc-list x-53896a">
+<article class="uc" id="digital-lending">
+<div>
+<h3>Digital lending</h3>
+<p class="lbl">Who it helps</p>
+<p>Credit teams, branches, DSAs and borrowers</p></div>
+<div>
+<p class="lbl x-53896a">The situation</p>
+<p>A loan application moves on paper from branch to credit to operations. Documents are re-entered at each step, and customers wait days for an answer.</p>
+<p class="lbl">With OrangeSUITE</p>
+<p class="x-b5df23">The whole journey is digital. Leads are captured, customers are verified with eKYC and CKYC, credit follows your rules, and disbursement happens without paper. The same platform then manages the loan through collections and recovery.</p></div>
+<div>
+<p class="lbl x-53896a">How it works</p>
+<ol class="x-1dcf8a">
+<li>Lead captured from branch, DSA or portal</li>
+<li>Customer verified with eKYC and CKYC</li>
+<li>Credit decided by your rules</li>
+<li>Loan disbursed and managed to closure</li></ol>
+<ul class="caps">
+<li>OrangeLEAD</li>
+<li>OrangeEMBARK</li>
+<li>OrangeCKYC</li>
+<li>OrangeLOS</li>
+<li>OrangeLMS</li></ul><a class="link" href="/platform/orangecredos/">Explore OrangeCREDOS</a></div></article>
+<article class="uc light" id="paperless-operations">
+<div>
+<h3>Paperless operations</h3>
+<p class="lbl">Who it helps</p>
+<p>Branch staff, head office departments and auditors</p></div>
+<div>
+<p class="lbl x-53896a">The situation</p>
+<p>Files, notes and circulars travel by hand between branches and head office. Nobody knows where a file is, or how long it has been waiting.</p>
+<p class="lbl">With OrangeSUITE</p>
+<p class="x-b5df23">Files, notes, circulars and approvals move online, with a full trail. Every document is stored once, securely, and is easy to find.</p></div>
+<div>
+<p class="lbl x-53896a">How it works</p>
+<ol class="x-1dcf8a">
+<li>File or note created online</li>
+<li>Routed to the right approver</li>
+<li>Approved with a full trail</li>
+<li>Stored once, found in seconds</li></ol>
+<ul class="caps">
+<li>OrangeE-OFFICE</li>
+<li>OrangeECM</li></ul><a class="link" href="/platform/orangeone/">Explore OrangeONE</a></div></article>
+<article class="uc" id="kyc-compliance">
+<div>
+<h3>KYC and compliance</h3>
+<p class="lbl">Who it helps</p>
+<p>Compliance, operations and branches</p></div>
+<div>
+<p class="lbl x-53896a">The situation</p>
+<p>KYC records sit in different systems, refresh deadlines slip, and audits mean days of searching.</p>
+<p class="lbl">With OrangeSUITE</p>
+<p class="x-b5df23">KYC is centralised and connected to the CKYC registry, refresh dates are tracked, critical actions go through maker-checker, and every obligation has an owner and a due date.</p></div>
+<div>
+<p class="lbl x-53896a">How it works</p>
+<ol class="x-1dcf8a">
+<li>KYC checked against the CKYC registry</li>
+<li>Record stored centrally</li>
+<li>Refresh date tracked</li>
+<li>Obligations owned and evidenced</li></ol>
+<ul class="caps">
+<li>OrangeCKYC</li>
+<li>OrangeONE</li></ul><a class="link" href="/platform/orangeone/">Explore OrangeONE</a></div></article>
+<article class="uc light" id="collections-recovery">
+<div>
+<h3>Collections and recovery</h3>
+<p class="lbl">Who it helps</p>
+<p>Collections teams, field staff and legal</p></div>
+<div>
+<p class="lbl x-53896a">The situation</p>
+<p>Overdue accounts are chased by phone and spreadsheet, and accounts that need legal action are tracked by hand.</p>
+<p class="lbl">With OrangeSUITE</p>
+<p class="x-b5df23">Reminders go out automatically, field teams work from live data, and accounts move to tracked, compliant legal recovery when needed.</p></div>
+<div>
+<p class="lbl x-53896a">How it works</p>
+<ol class="x-1dcf8a">
+<li>Reminder sent before the due date</li>
+<li>Missed payment flagged to the field team</li>
+<li>Field visit recorded live</li>
+<li>Case moved to tracked legal recovery</li></ol>
+<ul class="caps">
+<li>OrangeLMS</li>
+<li>OrangeLEGAL</li></ul><a class="link" href="/platform/orangecredos/">Explore OrangeCREDOS</a></div></article>
+<article class="uc" id="leadership-insight">
+<div>
+<h3>Leadership insight</h3>
+<p class="lbl">Who it helps</p>
+<p>Board, CEO, regional heads and branch managers</p></div>
+<div>
+<p class="lbl x-53896a">The situation</p>
+<p>Month-end reports arrive late, are built by hand, and don't always agree with each other.</p>
+<p class="lbl">With OrangeSUITE</p>
+<p class="x-b5df23">Leaders see live, system-generated dashboards, from branch to board, and regulatory and MIS reports run on demand.</p></div>
+<div>
+<p class="lbl x-53896a">How it works</p>
+<ol class="x-1dcf8a">
+<li>Data captured in daily work</li>
+<li>Dashboards update automatically</li>
+<li>MIS and regulatory reports on demand</li>
+<li>Leaders act on live numbers</li></ol>
+<ul class="caps">
+<li>OrangeBI</li></ul><a class="link" href="/platform/orangeone/">Explore OrangeONE</a></div></article></div></div></section>
+<section>
+<div class="wrap">
+<p class="kicker">Across every use case</p>
+<h2 class="h2">The same foundation underneath.</h2>
+<div class="cards">
+<div class="card"><span class="icon-dot"></span>
+<h3>One record</h3>
+<p>Customer, loan and staff data shared across modules, never re-keyed.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>One repository</h3>
+<p>Every document stored once, securely, and easy to find.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>One audit trail</h3>
+<p>Who did what, and when, recorded everywhere.</p></div>
+<div class="card"><span class="icon-dot"></span>
+<h3>One view</h3>
+<p>Live dashboards built from the work itself.</p></div></div></div></section>
+<section class="lcta dk">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Which of these sounds like your <em>institution?</em></h2>
+<p>Tell us where it hurts most and we'll show you that part of OrangeSUITE first.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/#ready-title">Take the two-minute check</a></div></div></div></section>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

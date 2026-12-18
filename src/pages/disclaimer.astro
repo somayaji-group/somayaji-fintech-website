@@ -1,22 +1,50 @@
 ---
+// Page built from the approved inner-page design (disclaimer.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
+const title = "Disclaimer | SOMAYAJI FinTECH";
+const description = "Important information about the content on the SOMAYAJI FinTECH website.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Disclaimer",
+      "item": "https://somayaji-fintech.com/disclaimer/"
+    }
+  ]
+};
 ---
-<Base title="Disclaimer" description={`Disclaimer for the ${site.name} website.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Disclaimer</h1></div>
-  </section>
-  <section class="section">
-    <div class="wrap prose">
-      <div class="notice">Template text. Have this page reviewed by your legal team before the site goes live on the main domain.</div>
-      <h2>Not a bank or lender</h2>
-      <p>{site.name} is a technology company. We do not accept deposits, give loans or offer any financial product to the public. We provide software and services to regulated financial institutions.</p>
-      <h2>Beware of fraud</h2>
-      <p>{site.name} will never ask you for passwords, OTPs, PINs, card numbers or payments for loans or jobs. If someone claiming to be from {site.name} asks for these, do not share them. Report it to <a href={`mailto:${site.grievance.email}`}>{site.grievance.email}</a> and at <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or by calling 1930.</p>
-      <h2>Information only</h2>
-      <p>Content on this website is for general information. Product features and availability can change, and depend on each client's agreement.</p>
-      <h2>Trademarks</h2>
-      <p>Names of regulators, government bodies and other organisations are used only to describe compatibility or compliance. They do not imply endorsement.</p>
-    </div>
-  </section>
+<Base fullTitle={title} description={description} noindex>
+<div class="lt">
+<section class="lhero x-d73530">
+<div class="wrap">
+<p class="crumbs">Legal</p>
+<h1 class="x-1099d2">Disclaimer</h1>
+<div class="draftbar">DRAFT FOR LEGAL REVIEW.</div></div></section>
+<section class="x-4332a6">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>The information on this website is provided by SOMAYAJI FinTECH India Pvt. Ltd. for general information only.</p>
+<p><strong>Not professional advice.</strong> Content on this website, including articles and insights on lending, KYC and compliance, is not legal, regulatory, financial or professional advice. Institutions should refer to the applicable regulations and their own advisers.</p>
+<p><strong>Product information.</strong> Product descriptions, features, screens and integrations are illustrative and may change. The exact scope of any solution is set out in a written agreement. Screens shown on the website are representative and do not contain real customer data.</p>
+<p><strong>Figures and certifications.</strong> Figures such as years of experience, number of institutions and deployments reflect our records at the time of writing. Certifications are valid for the scope and period stated on each certificate.</p>
+<p><strong>Third-party names.</strong> Names of third-party systems, platforms and services, such as credit bureaus, national lending platforms and productivity tools, are used only to describe integrations and belong to their owners. Their use does not imply endorsement.</p>
+<p><strong>Group companies.</strong> SOMAYAJI Group companies are separate legal entities. OrangeFINNEX is operated by SOMAYAJI TechSERV, and links to it lead to that company's website.</p>
+<p><strong>Accuracy.</strong> We take care to keep content accurate and current, but we make no guarantee that it is complete or error-free.</p>
+<p><strong>Fraud warning.</strong> SOMAYAJI FinTECH will never ask you for passwords, OTPs, PINs, card numbers or payments for loans or jobs. If someone claiming to be from SOMAYAJI FinTECH asks for these, do not share them. Report it to <a href={`mailto:${site.grievance.email}`}>{site.grievance.email}</a> and at <a href="https://cybercrime.gov.in" rel="noopener">cybercrime.gov.in</a> or by calling 1930.</p>
+<p>Questions? Contact {site.contact.email}.</p></article></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

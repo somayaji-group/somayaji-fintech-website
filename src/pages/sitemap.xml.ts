@@ -2,11 +2,13 @@
 import type { APIRoute } from 'astro';
 
 const pages = import.meta.glob('./**/*.astro', { eager: false });
+// Pages kept out of search results (they carry noindex), so they are not listed here.
+const hidden = ['404', 'terms', 'privacy', 'cookies', 'disclaimer'];
 
 export const GET: APIRoute = ({ site }) => {
   const urls = Object.keys(pages)
     .map((p) => p.replace(/^\.\//, '').replace(/\.astro$/, ''))
-    .filter((p) => p !== '404')
+    .filter((p) => !hidden.includes(p))
     .map((p) => (p === 'index' ? '' : p.replace(/\/index$/, '') + '/'))
     .sort()
     .map((p) => `  <url><loc>${new URL('/' + p, site).href}</loc></url>`)

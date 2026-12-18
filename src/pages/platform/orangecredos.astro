@@ -1,50 +1,277 @@
 ---
+// Page built from the approved inner-page design (platform-orangecredos.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
-import Brand from '../../components/Brand.astro';
+const title = "OrangeCREDOS: End-to-End Digital Lending Platform (LOS & LMS) | SOMAYAJI FinTECH";
+const description = "Digitise the full loan journey, from lead to recovery, for retail, MSME and agri lending. LOS, LMS, eKYC, CKYC, collections and legal recovery on one platform.";
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://somayaji-fintech.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Platform",
+        "item": "https://somayaji-fintech.com/platform/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "OrangeCREDOS",
+        "item": "https://somayaji-fintech.com/platform/orangecredos/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between an LOS and an LMS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A loan origination system (LOS) takes a loan from application to disbursement. A loan management system (LMS) manages it from disbursement to closure. OrangeCREDOS gives you both, OrangeLOS and OrangeLMS, on one platform. Read more: LOS vs LMS"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which loans does OrangeCREDOS support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Retail, MSME and agri loans, each configured with its own rules, documents and approval hierarchy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it connect to ULI and JanSamarth?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. OrangeCREDOS connects to national lending platforms including ULI and JanSamarth."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can DSAs and partners submit leads directly?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. DSA and partner leads flow straight into the journey through OrangeLEAD."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work with our core banking system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It connects to core banking and payment systems through APIs."
+        }
+      }
+    ]
+  }
+];
 ---
-<Base title="OrangeCREDOS" description="OrangeCREDOS: digital lending from first enquiry to final recovery.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">OrangeCREDOS</p>
-      <h1>Lending, as it should be.</h1>
-      <p>One continuous digital journey from first enquiry to final recovery, for retail, MSME and agri loans. Decisions follow your policy through configurable rules.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <h2>Capabilities</h2>
-      <ul class="caps-list"><li>Lead management</li><li>eKYC &amp; CKYC</li><li>Bank statement analysis</li><li>Credit bureau</li><li>Rule engines</li><li>Disbursement</li><li>Collections</li><li>Legal recovery</li></ul>
-
-    </div>
-  </section>
-  <section class="section section-soft">
-    <div class="wrap">
-      <h2>Seven stages, one platform</h2>
-      <div class="grid grid-4 mt">
-        <div class="card"><span class="tag">1. Attract</span><h3><Brand name="OrangeLEAD" /></h3><p>Every enquiry is captured, whichever channel it comes from.</p></div>
-        <div class="card"><span class="tag">2. Onboard</span><h3><Brand name="OrangeEMBARK" /> + <Brand name="OrangeCKYC" /></h3><p>Customers are verified and onboarded digitally, in minutes.</p></div>
-        <div class="card"><span class="tag">3. Decide</span><h3><Brand name="OrangeLOS" /></h3><p>Credit decisions follow your policy, every time.</p></div>
-        <div class="card"><span class="tag">4. Disburse</span><h3><Brand name="OrangeLOS" /></h3><p>Approved loans move to disbursement without paper.</p></div>
-        <div class="card"><span class="tag">5. Manage</span><h3><Brand name="OrangeLMS" /></h3><p>Every loan is serviced in one place until closure.</p></div>
-        <div class="card"><span class="tag">6. Collect</span><h3><Brand name="OrangeLMS" /></h3><p>Reminders and field teams work from the same live data.</p></div>
-        <div class="card"><span class="tag">7. Recover</span><h3><Brand name="OrangeLEGAL" /></h3><p>Overdue accounts move to tracked, compliant legal recovery.</p></div>
-      </div>
-
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <h2>Supported lending products</h2>
-      <p class="lead">Configure each product with its own rules, documents and approval hierarchy.</p>
-      <div class="grid grid-3 mt">
-        <div class="card card-accent"><h3>Retail loans</h3><p>Loans for individuals, from enquiry to closure.</p></div>
-        <div class="card card-accent"><h3>MSME loans</h3><p>Credit for small and medium businesses, assessed on statements and bureau data.</p></div>
-        <div class="card card-accent"><h3>Agri loans</h3><p>Lending for farmers and rural households, including field collections.</p></div>
-      </div>
-      <p class="placeholder-note">[PLACEHOLDER] Full OrangeCREDOS product details will be added here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/platform/">Platform</a> / OrangeCREDOS</p>
+<p class="hero-eyebrow x-b7ebac">OrangeCREDOS</p>
+<h1>Lending, <span class="line2">as it should be.</span></h1>
+<p class="sub">One continuous digital lending journey, from first enquiry to final recovery. Retail, MSME and agri loans on one platform, with your credit policy applied at every step.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-ghost-light" href="/media/e-brochure/">Download the e-Brochure</a></div></div></div></div></section>
+<section class="s-white" id="problem">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">The problem</p>
+<h2 class="h2">Every hand-off between systems costs time, money and trust.</h2>
+<div class="x-fcf402">
+<div aria-hidden="true" class="window">
+<div class="win-bar"><strong>Loan pipeline</strong><span>This week</span></div>
+<div class="bars"><i class="x-6cca34"></i><i class="x-bb915f"></i><i class="hl x-07073b"></i><i class="x-843b97"></i><i class="x-c4d406"></i><i class="x-00b683"></i><i class="x-5658f2"></i></div>
+<div class="rows x-5371db">
+<div class="row">
+<div><strong>MSME term loan</strong><span>Bureau and bank statement checks complete</span></div><span class="pill o">Decide</span></div>
+<div class="row">
+<div><strong>Agri crop loan</strong><span>eKYC verified through Aadhaar</span></div><span class="pill k">Onboard</span></div>
+</div>
+<p class="illus">Illustrative screen</p></div></div></div>
+<div>
+<p class="body">Most lenders stitch the loan journey together from separate tools: one for leads, one for KYC, one for credit, another for loan servicing and spreadsheets for collections. At every hand-off, data is re-keyed, documents are collected again and the borrower waits.</p>
+<p class="body">Credit decisions vary by branch and officer. Overdue accounts drift into legal recovery without anyone tracking them. And when an auditor asks why a loan was approved, the answer is spread across five systems.</p>
+<p class="body">OrangeCREDOS replaces the hand-offs with one journey. The same customer record, documents and audit trail follow the loan from the first enquiry to the final recovery.</p></div></div></div></section>
+<section class="journey s-dark x-7cd40a" id="journey">
+<div class="wrap">
+<p class="kicker">The seven-stage journey</p>
+<h2 class="h2">Follow a loan from first enquiry to final recovery.</h2>
+<p class="lede">Select a stage to see the module that runs it.</p>
+<ol aria-label="Loan journey stages" class="steps" role="tablist">
+<span aria-hidden="true" class="bar"></span>
+</ol>
+<div aria-live="polite" class="step-detail">
+<div>
+<div class="mod" id="sd-mod"></div>
+<div class="modline" id="sd-line"></div></div>
+<div>
+<p class="what" id="sd-what"></p>
+<ul id="sd-list"></ul></div>
+</div>
+</div></section>
+<section class="s-white" id="stages">
+<div class="wrap">
+<p class="kicker">Stage by stage</p>
+<h2 class="h2">What happens at each step, and who does it.</h2>
+<ol class="flow">
+<li>
+<div>
+<h3>Attract</h3><span class="who">OrangeLEAD · sales, DSAs, partners</span></div>
+<p>Every enquiry is captured, whatever the channel: your portal, social media, branches, DSAs and partners. Leads are routed to the right team and tracked to conversion.</p></li>
+<li>
+<div>
+<h3>Onboard</h3><span class="who">OrangeEMBARK + OrangeCKYC · branch and operations</span></div>
+<p>Customers are onboarded digitally, with eKYC, CKYC, Aadhaar and PAN checks through 100+ APIs. KYC is stored centrally and kept current.</p></li>
+<li>
+<div>
+<h3>Decide</h3><span class="who">OrangeLOS · credit team</span></div>
+<p>Bank statement analysis, credit bureau checks and underwriting, with credit and business rule engines that apply your policy consistently.</p></li>
+<li>
+<div>
+<h3>Disburse</h3><span class="who">OrangeLOS · operations</span></div>
+<p>Sanction, documentation and disbursement move without paper, with every approval recorded.</p></li>
+<li>
+<div>
+<h3>Manage</h3><span class="who">OrangeLMS · servicing team</span></div>
+<p>Loan servicing and customer requests, from repayment schedules to prepayments and closure, in one place.</p></li>
+<li>
+<div>
+<h3>Collect</h3><span class="who">OrangeLMS · collections and field teams</span></div>
+<p>Reminders, collections and field collection, all working from the same live data.</p></li>
+<li>
+<div>
+<h3>Recover</h3><span class="who">OrangeLEGAL · legal team</span></div>
+<p>Overdue accounts move to tracked, compliant legal recovery, with every case and notice on record.</p></li></ol></div></section>
+<section class="s-grey" id="modules">
+<div class="wrap">
+<p class="kicker">The modules</p>
+<h2 class="h2">Six modules. One journey.</h2>
+<p class="lede">Each stage is run by a dedicated module. Together they form OrangeCREDOS.</p>
+<div class="lc x-3a388e">
+<div class="bar">
+<h3><span class="brand">Orange<b>LEAD</b></span></h3>
+<p class="tagl">From leads to leaps.</p>
+<p>Lead management across every channel.</p>
+<ul>
+<li>Portal, social and branch enquiries</li>
+<li>DSA and partner leads</li>
+<li>Routing and tracking</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>EMBARK</b></span></h3>
+<p class="tagl">Digital on-boarding platform.</p>
+<p>Fast, paperless customer onboarding.</p>
+<ul>
+<li>Digital forms and documents</li>
+<li>Aadhaar and PAN checks</li>
+<li>100+ verification APIs</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>CKYC</b></span></h3>
+<p class="tagl">Centralized KYC.</p>
+<p>One current KYC record for every customer.</p>
+<ul>
+<li>CKYC registry search and upload</li>
+<li>Refresh dates tracked</li>
+<li>Audit-ready records</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>LOS</b></span></h3>
+<p class="tagl">Configurable CRE/BRE platform.</p>
+<p>Loan origination, from application to disbursement.</p>
+<ul>
+<li>Bank statement analysis</li>
+<li>Credit bureau checks</li>
+<li>Credit and business rule engines</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>LMS</b></span></h3>
+<p class="tagl">Transforming the loan journey.</p>
+<p>Loan management, from disbursement to closure.</p>
+<ul>
+<li>Servicing and customer requests</li>
+<li>Reminders and collections</li>
+<li>Field collection</li></ul></div>
+<div class="bar">
+<h3><span class="brand">Orange<b>LEGAL</b></span></h3>
+<p class="tagl">Recovery, reinvented.</p>
+<p>Legal recovery for accounts that need it.</p>
+<ul>
+<li>Case tracking</li>
+<li>Notices and hearings</li>
+<li>Compliance</li></ul></div></div></div></section>
+<section class="s-white" id="products">
+<div class="wrap">
+<p class="kicker">Lending products</p>
+<h2 class="h2">Configure every product your way.</h2>
+<p class="lede">Each product gets its own rules, documents and approval hierarchy.</p>
+<div class="lc x-3a388e">
+<div class="bar">
+<h3>Retail loans</h3>
+<p>Loans for individuals, from enquiry to closure.</p></div>
+<div class="bar">
+<h3>MSME loans</h3>
+<p>Credit for small and medium businesses, assessed on bank statements, GST and bureau data.</p></div>
+<div class="bar">
+<h3>Agri loans</h3>
+<p>Lending for farmers and rural households, including field collections.</p></div></div></div></section>
+<section class="s-grad" id="why">
+<div class="wrap">
+<p class="kicker">Why lenders choose it</p>
+<h2 class="h2">Faster decisions. Fewer surprises.</h2>
+<div class="lc x-3a388e">
+<div>
+<h3>No lost leads</h3>
+<p>Every enquiry captured, from any channel.</p></div>
+<div>
+<h3>Consistent decisions</h3>
+<p>Decisions follow your policy through configurable rules.</p></div>
+<div>
+<h3>Instant checks</h3>
+<p>Aadhaar, PAN, GST and bureau checks via 100+ integrations.</p></div>
+<div>
+<h3>National platforms</h3>
+<p>Connects to ULI, JanSamarth and more.</p></div>
+<div>
+<h3>One repository</h3>
+<p>Every document from every stage in one secure place.</p></div></div></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>What is the difference between an LOS and an LMS?<span aria-hidden="true" class="pm">+</span></summary>
+<p>A loan origination system (LOS) takes a loan from application to disbursement. A loan management system (LMS) manages it from disbursement to closure. OrangeCREDOS gives you both, OrangeLOS and OrangeLMS, on one platform. <a href="/media/blogs/los-vs-lms/">Read more: LOS vs LMS</a></p></details>
+<details><summary>Which loans does OrangeCREDOS support?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Retail, MSME and agri loans, each configured with its own rules, documents and approval hierarchy.</p></details>
+<details><summary>Does it connect to ULI and JanSamarth?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. OrangeCREDOS connects to national lending platforms including ULI and JanSamarth.</p></details>
+<details><summary>Can DSAs and partners submit leads directly?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. DSA and partner leads flow straight into the journey through OrangeLEAD.</p></details>
+<details><summary>Does it work with our core banking system?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Yes. It connects to core banking and payment systems through APIs.</p></details></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Make every loan a digital <em>journey.</em></h2>
+<p>See OrangeCREDOS on your own lending products, with a demo tailored to your institution.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/platform/orangeone/">Explore OrangeONE</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

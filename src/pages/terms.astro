@@ -1,26 +1,68 @@
 ---
+// Page built from the approved inner-page design (terms.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../layouts/Base.astro';
 import site from '../data/site.json';
+const title = "Terms of Use | SOMAYAJI FinTECH";
+const description = "The terms that apply when you use the SOMAYAJI FinTECH website.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Terms of use",
+      "item": "https://somayaji-fintech.com/terms/"
+    }
+  ]
+};
 ---
-<Base title="Terms of Use" description={`Terms of use for the ${site.name} website.`}>
-  <section class="page-hero">
-    <div class="wrap"><h1>Terms of Use</h1></div>
-  </section>
-  <section class="section">
-    <div class="wrap prose">
-      <div class="notice">Template text. Have these terms reviewed by your legal team before the site goes live on the main domain.</div>
-      <h2>1. Use of this website</h2>
-      <p>This website provides general information about {site.name} and its products. By using it you agree to these terms.</p>
-      <h2>2. Information only</h2>
-      <p>Content on this website is for general information. It is not an offer, advice or a binding commitment. Please contact us for specific information.</p>
-      <h2>3. Intellectual property</h2>
-      <p>All names, logos, text and images on this website belong to {site.legalName} or are used with permission. Do not copy or reuse them without written permission.</p>
-      <h2>4. External links</h2>
-      <p>Links to other websites are provided for convenience. We are not responsible for their content.</p>
-      <h2>5. Limitation of liability</h2>
-      <p>We take care to keep this website accurate and secure, but we do not guarantee it is always error-free or available.</p>
-      <h2>6. Governing law</h2>
-      <p>These terms are governed by the laws of India. Courts at [PLACEHOLDER: city] have exclusive jurisdiction.</p>
-    </div>
-  </section>
+<Base fullTitle={title} description={description} noindex>
+<div class="lt">
+<section class="lhero x-d73530">
+<div class="wrap">
+<p class="crumbs">Legal</p>
+<h1 class="x-1099d2">Terms of use</h1>
+<div class="draftbar">DRAFT FOR LEGAL REVIEW. Do not publish until approved by SOMAYAJI's legal counsel.</div></div></section>
+<section class="x-4332a6">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>These terms apply to your use of www.somayaji-fintech.com (the "website"), operated by SOMAYAJI FinTECH India Pvt. Ltd. ("SOMAYAJI FinTECH", "we", "us"). By using the website, you agree to these terms. If you don't agree, please don't use the website.</p>
+<h2 id="1-about-the-website">1. About the website</h2>
+<p>The website gives information about SOMAYAJI FinTECH and its products and services. It does not form an offer or contract. Any products or services we provide are governed by a separate written agreement.</p>
+<h2 id="2-using-the-website">2. Using the website</h2>
+<p>You may use the website for lawful purposes only. You must not:</p>
+<ul>
+<li>attempt to gain unauthorised access to the website, its servers or connected systems;</li>
+<li>introduce viruses or other harmful code;</li>
+<li>use automated tools to scrape or copy content without our written permission;</li>
+<li>use the website in a way that could damage, disable or impair it.</li>
+</ul>
+<h2 id="3-intellectual-property">3. Intellectual property</h2>
+<p>All content on the website, including text, graphics, logos, product names (such as OrangeSUITE, OrangeONE, OrangeCREDOS and their modules) and software, belongs to SOMAYAJI FinTECH or its licensors. You may view and print pages for your own reference. You may not copy, modify, distribute or use our content or trademarks for any other purpose without our written permission.</p>
+<h2 id="4-information-you-submit">4. Information you submit</h2>
+<p>When you submit a form, you confirm that the information is accurate and that you are authorised to share it. We handle personal data as described in our Privacy policy.</p>
+<h2 id="5-third-party-links">5. Third-party links</h2>
+<p>The website links to other websites, including those of SOMAYAJI Group companies and partners. We are not responsible for the content or practices of websites we don't control.</p>
+<h2 id="6-no-warranty">6. No warranty</h2>
+<p>We take care to keep the website accurate and available, but we provide it "as is". We don't guarantee that it will be error-free, uninterrupted or free of harmful components, or that information on it is complete or current.</p>
+<h2 id="7-limitation-of-liability">7. Limitation of liability</h2>
+<p>To the extent permitted by law, SOMAYAJI FinTECH is not liable for any loss arising from your use of, or inability to use, the website or reliance on its content.</p>
+<h2 id="8-changes">8. Changes</h2>
+<p>We may update these terms from time to time. The "Last updated" date shows when they last changed. Continued use of the website means you accept the updated terms.</p>
+<h2 id="9-governing-law">9. Governing law</h2>
+<p>These terms are governed by the laws of India. The courts of Bengaluru, Karnataka have exclusive jurisdiction.</p>
+<h2 id="10-contact">10. Contact</h2>
+<p>SOMAYAJI FinTECH India Pvt. Ltd., #401, Eden Park, 20, Vittal Mallya Road, Bengaluru 560 001, India · {site.contact.email}</p></article></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

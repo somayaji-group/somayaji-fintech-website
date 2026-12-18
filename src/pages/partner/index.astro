@@ -1,24 +1,171 @@
 ---
+// Page built from the approved inner-page design (partner.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../../layouts/Base.astro';
-import PageCta from '../../components/PageCta.astro';
+const title = "Partner Ecosystem | SOMAYAJI FinTECH";
+const description = "Technology, implementation and white-label partners grow with OrangeSUITE, the AI-enabled platform for banks and financial institutions.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who can become a partner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Technology providers, system integrators, consultancies and fintechs that work with banks and financial institutions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I'm a lender or DSA. Where do I apply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lenders, DSAs and merchants join the OrangeFINNEX credit marketplace through SOMAYAJI TechSERV."
+      }
+    }
+  ]
+};
 ---
-<Base title="Partner ecosystem" description="Technology, implementation and white-label partnerships with SOMAYAJI FinTECH.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Partner</p>
-      <h1>Grow with OrangeSUITE.</h1>
-      <p>Technology, implementation and white-label partnerships.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="grid grid-2">
-        <a class="card card-accent" href="/partner/become-a-partner/"><h3>Become a partner</h3><p>Join the network.</p></a>
-        <a class="card card-accent" href="/partner/white-label/"><h3>White-label with us</h3><p>Our platform, your brand.</p></a>
-      </div>
-      <p class="placeholder-note">[PLACEHOLDER] Details of our partner ecosystem will be added here.</p>
-
-    </div>
-  </section>
-  <PageCta />
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="hero-eyebrow x-b7ebac">Partner ecosystem</p>
+<h1>Grow with OrangeSUITE.</h1>
+<p class="sub">We work with technology providers, implementation partners and white-label partners to bring better technology to more financial institutions.</p>
+<div class="hero-ctas"><a class="btn btn-orange" href="/partner/become-a-partner/">Become a partner</a><a class="btn btn-ghost-light" href="/partner/white-label/">White-label with us</a></div></div></div></div></section>
+<section class="s-white" id="why">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Why partner with us</p>
+<h2 class="h2">A platform worth building on.</h2></div>
+<div>
+<p class="body">Banks, NBFCs and financial institutions want fewer, better-connected systems. OrangeSUITE gives them one platform for operations and lending, and gives our partners a way to reach those institutions with their own services, skills and brands.</p>
+<p class="body">Partners build on 30 years of banking technology experience, an API-first platform and certified quality and security practices.</p></div></div>
+<div class="s-grad x-c0262f">
+<div class="nums">
+<div><strong>30 years</strong><span>in banking technology</span></div>
+<div><strong>100+</strong><span>financial institutions served</span></div>
+<div><strong>100+</strong><span>API integrations</span></div>
+<div><strong>3</strong><span>certifications: ISO 9001, ISO 27001, CMMI L3</span></div></div></div></div></section>
+<section class="s-grey" id="types">
+<div class="wrap">
+<p class="kicker">Ways to partner</p>
+<h2 class="h2">Three ways to build with us.</h2>
+<div class="lc x-3a388e"><a class="bar" href="/partner/become-a-partner/">
+<h3>Technology partners</h3>
+<p>Data, KYC, credit bureau, payment and infrastructure providers that connect to OrangeSUITE through our APIs, and reach the institutions we serve.</p>
+<ul>
+<li>Integrate through documented APIs</li>
+<li>Become part of client journeys</li>
+<li>Joint go-to-market</li></ul><span class="more"><span>Apply as a technology partner</span></span></a><a class="bar" href="/partner/become-a-partner/">
+<h3>Implementation partners</h3>
+<p>System integrators and consultancies that deploy and support OrangeSUITE for institutions in their region.</p>
+<ul>
+<li>Training and certification</li>
+<li>Implementation playbooks</li>
+<li>Support from our team</li></ul><span class="more"><span>Apply as an implementation partner</span></span></a><a class="org" href="/partner/white-label/">
+<h3>White-label partners</h3>
+<p>Fintechs and technology firms that offer our platform to their customers under their own brand.</p>
+<ul>
+<li>Your brand on every journey</li>
+<li>Configured to your products</li>
+<li>Backed by our team</li></ul><span class="more"><span>White-label with us</span></span></a></div>
+<div class="fitrow">
+<p>Lenders, DSAs and merchants looking to join the OrangeFINNEX credit marketplace apply through SOMAYAJI TechSERV.</p>
+<div class="b"><a class="btn btn-outline" href="https://www.somayaji-techserv.com/">Visit OrangeFINNEX ↗</a></div></div></div></section>
+<section class="s-white" id="get">
+<div class="wrap">
+<p class="kicker">What partners get</p>
+<h2 class="h2">Support at every stage of the partnership.</h2>
+<div class="lc x-be8386">
+<div>
+<h3>A dedicated partner contact</h3>
+<p>One person on our team who knows your business and your clients.</p></div>
+<div>
+<h3>Technical documentation</h3>
+<p>API documentation and integration guidance for technology partners.</p></div>
+<div>
+<h3>Training</h3>
+<p>Product and implementation training for your teams.</p></div>
+<div>
+<h3>Sales and solution support</h3>
+<p>Help with demos, proposals and solution design for joint opportunities.</p></div></div></div></section>
+<section class="s-grey" id="how">
+<div class="wrap">
+<p class="kicker">How partnership works</p>
+<h2 class="h2">From application to first client.</h2>
+<ol class="seq x-7ed04b">
+<li>
+<h3>Apply</h3>
+<p>Tell us about your organisation and how you'd like to work with us.</p></li>
+<li>
+<h3>Talk</h3>
+<p>We assess fit and agree the partnership model, scope and responsibilities.</p></li>
+<li>
+<h3>Onboard</h3>
+<p>Access, documentation, training and a named contact on our team.</p></li>
+<li>
+<h3>Go live</h3>
+<p>Your first joint client or integration goes live, with our team alongside.</p></li></ol></div></section>
+<section class="s-white" id="ecosystem">
+<div class="wrap">
+<p class="kicker">Our ecosystem</p>
+<h2 class="h2">Connected to the infrastructure Indian finance runs on.</h2>
+<p class="lede">OrangeSUITE connects to 100+ APIs across identity, credit, national lending platforms, banking rails and productivity tools.</p>
+<div class="ints">
+<div>
+<h3>Identity &amp; KYC</h3>
+<ul class="chips">
+<li>Aadhaar</li>
+<li>PAN</li>
+<li>eKYC</li>
+<li>CKYC</li></ul></div>
+<div>
+<h3>Credit &amp; verification</h3>
+<ul class="chips">
+<li>Credit bureaus</li>
+<li>GST</li>
+<li>Bank statements</li></ul></div>
+<div>
+<h3>National lending platforms</h3>
+<ul class="chips">
+<li>ULI</li>
+<li>JanSamarth</li></ul></div>
+<div>
+<h3>Banking rails</h3>
+<ul class="chips">
+<li>Core banking</li>
+<li>Payment systems</li></ul></div>
+<div>
+<h3>Productivity</h3>
+<ul class="chips">
+<li>Microsoft 365</li>
+<li>Canva</li></ul></div>
+<div class="big"><strong>100+</strong>
+<p>APIs, and growing with our partners.</p></div></div></div></section>
+<section class="s-white" id="faq">
+<div class="wrap lfaq">
+<div>
+<p class="kicker">Questions</p>
+<h2 class="h2">Questions people ask.</h2></div>
+<div>
+<details open=""><summary>Who can become a partner?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Technology providers, system integrators, consultancies and fintechs that work with banks and financial institutions.</p></details>
+<details><summary>I'm a lender or DSA. Where do I apply?<span aria-hidden="true" class="pm">+</span></summary>
+<p>Lenders, DSAs and merchants join the OrangeFINNEX credit marketplace through SOMAYAJI TechSERV.</p></details></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Let's grow <em>together.</em></h2>
+<p>Tell us what you build and who you serve, and we'll find the right way to work together.</p></div>
+<div class="b"><a class="btn btn-orange" href="/partner/become-a-partner/">Become a partner</a><a class="btn btn-white" href="/contact/">Contact us</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>

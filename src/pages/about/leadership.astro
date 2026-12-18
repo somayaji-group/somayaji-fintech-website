@@ -1,0 +1,135 @@
+---
+// Page built from the approved inner-page design (about-leadership.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
+import Base from '../../layouts/Base.astro';
+const title = "Leadership | SOMAYAJI FinTECH";
+const description = "Meet the leaders behind SOMAYAJI FinTECH and OrangeSUITE: decades of banking, technology and governance experience.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "About",
+      "item": "https://somayaji-fintech.com/about/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Leadership",
+      "item": "https://somayaji-fintech.com/about/leadership/"
+    }
+  ]
+};
+---
+<Base fullTitle={title} description={description}>
+<div class="lt">
+<section class="lhero">
+<div class="wrap">
+<div class="lhero-grid">
+<div>
+<p class="crumbs"><a href="/about/">About</a> / Leadership</p>
+<p class="hero-eyebrow x-b7ebac">Leadership</p>
+<h1>Led by domain experts.</h1>
+<p class="sub">Decades of banking, technology and governance experience stand behind every OrangeSUITE implementation.</p></div></div></div></section>
+<section class="s-white" id="team">
+<div class="wrap">
+<p class="kicker">Our leadership team</p>
+<h2 class="h2">The people accountable for your implementation.</h2>
+<p class="lede">Our leaders work directly with client institutions, from the first discovery workshop to long after go-live.</p>
+<div class="lleaders">
+<article class="lleader">
+<div aria-hidden="true" class="pic">KS</div>
+<div class="tx">
+<h3>Krishna Somayaji</h3>
+<p class="role">Founder &amp; CMD</p>
+<ul class="chips">
+<li>Strategy</li>
+<li>Banking relationships</li>
+<li>Group leadership</li></ul></div></article>
+<article class="lleader">
+<div aria-hidden="true" class="pic">NM</div>
+<div class="tx">
+<h3>Naveen Mandapati</h3>
+<p class="role">Director &amp; Chief Technology Officer</p>
+<ul class="chips">
+<li>Architecture</li>
+<li>Security</li>
+<li>Product engineering</li></ul></div></article>
+<article class="lleader">
+<div aria-hidden="true" class="pic">GC</div>
+<div class="tx">
+<h3>Ganesh CH</h3>
+<p class="role">Head, Client Support</p>
+<ul class="chips">
+<li>Client support</li>
+<li>Service levels</li>
+<li>Training</li></ul></div></article></div></div></section>
+<section class="s-grad x-8f3fa0">
+<div class="wrap">
+<p class="statement-l">We measure ourselves by one thing: institutions that <span class="x-11d296">run better</span> because of us.</p></div></section>
+<section class="s-grey" id="approach">
+<div class="wrap">
+<p class="kicker">How we lead</p>
+<h2 class="h2">Three commitments our leaders make to every client.</h2>
+<div class="lc x-3a388e">
+<div>
+<h3>Leaders in the room</h3>
+<p>A member of the leadership team takes part in discovery and go-live decisions for every implementation, so commitments are made by people who can keep them.</p></div>
+<div>
+<h3>Domain before technology</h3>
+<p>We start from how your institution works: its policies, approval hierarchies and regulators. The technology is configured to fit, not the other way round.</p></div>
+<div>
+<h3>Open escalation</h3>
+<p>Every client knows who to call when something matters. Issues reach the right leader quickly, with a clear owner and a clear answer.</p></div></div></div></section>
+<section class="s-white" id="teams">
+<div class="wrap">
+<p class="kicker">The teams behind OrangeSUITE</p>
+<h2 class="h2">One company, from code to client support.</h2>
+<p class="lede">Each team reports to the leadership above, so responsibility never gets lost between vendors.</p>
+<div class="rgrid x-3a388e">
+<div><span class="r">Build</span>
+<h3>Product engineering</h3>
+<p>Designs and develops OrangeSUITE modules, integrations and the shared platform foundation.</p></div>
+<div><span class="r">Assure</span>
+<h3>Quality assurance</h3>
+<p>Tests every release for correctness, security and performance before it reaches a client.</p></div>
+<div><span class="r">Deliver</span>
+<h3>Implementation</h3>
+<p>Runs discovery, configuration, data migration, training and go-live for each institution.</p></div>
+<div><span class="r">Support</span>
+<h3>Client support</h3>
+<p>Resolves issues, manages service levels and keeps institutions running every day.</p></div>
+<div><span class="r">Grow</span>
+<h3>Sales and partnerships</h3>
+<p>Works with institutions and partners to find the right solution and the right start.</p></div>
+<div><span class="r">Govern</span>
+<h3>Process and compliance</h3>
+<p>Maintains our ISO 9001, ISO 27001 and CMMI Level 3 practices across every team.</p></div></div></div></section>
+<section class="s-grey" id="governance">
+<div class="wrap">
+<div class="split">
+<div>
+<p class="kicker">Governance and accountability</p>
+<h2 class="h2">How we hold ourselves to account.</h2></div>
+<div>
+<p class="body">We ask our clients to run on governed processes, so we run on them too. Every requirement is documented and signed off, every change goes through change control, and every release is tested before it reaches you.</p>
+<p class="body">Our information security practices are certified to ISO 27001:2022, our quality management to ISO 9001:2015 and our delivery processes to CMMI Level 3. Each implementation has a named owner on our side and a regular review with your leadership.</p></div></div></div></section>
+<section class="lcta">
+<div class="wrap">
+<div class="panel2">
+<div>
+<h2>Talk to the people who <em>build it.</em></h2>
+<p>Our leadership team responds personally to every enquiry.</p></div>
+<div class="b"><a class="btn btn-orange" href="/contact/">Request a demo</a><a class="btn btn-white" href="/contact/">Contact us</a></div></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
+</Base>

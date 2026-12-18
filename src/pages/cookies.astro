@@ -1,24 +1,63 @@
 ---
+// Page built from the approved inner-page design (cookies.html).
+// Edit the text below directly. Contact details come from src/data/site.json.
 import Base from '../layouts/Base.astro';
-import PageCta from '../components/PageCta.astro';
+import site from '../data/site.json';
+const title = "Cookie Policy | SOMAYAJI FinTECH";
+const description = "How the SOMAYAJI FinTECH website uses cookies, and how you can control them.";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://somayaji-fintech.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Cookie policy",
+      "item": "https://somayaji-fintech.com/cookies/"
+    }
+  ]
+};
 ---
-<Base title="Cookie Policy" description="How this website uses cookies.">
-  <section class="page-hero">
-    <div class="wrap">
-      <p class="kicker">Legal</p>
-      <h1>Cookie Policy</h1>
-      <p>How this website uses cookies and similar storage.</p>
-    </div>
-  </section>
-  <section class="section">
-    <div class="wrap">
-      <div class="prose">
-        <div class="notice">Template text. Have this page reviewed by your compliance team before the site goes live on the main domain.</div>
-        <p>This website uses only essential cookies and browser storage needed for it to work. We do not use tracking or advertising cookies. See our <a href="/privacy/">Privacy Policy</a> for how we handle personal data.</p>
-      <p class="placeholder-note">[PLACEHOLDER] Full cookie policy text to be added.</p>
-      </div>
-
-    </div>
-  </section>
-
+<Base fullTitle={title} description={description} noindex>
+<div class="lt">
+<section class="lhero x-d73530">
+<div class="wrap">
+<p class="crumbs">Legal</p>
+<h1 class="x-1099d2">Cookie policy</h1>
+<div class="draftbar">DRAFT FOR LEGAL REVIEW. The cookie list must match the cookies the live site actually sets.</div></div></section>
+<section class="x-4332a6">
+<div class="wrap">
+<div class="prose-wrap">
+<article class="prose">
+<p>Cookies are small text files that a website stores on your device. This policy explains which cookies www.somayaji-fintech.com uses and how you can control them.</p>
+<h2 id="types-of-cookies-we-use">Types of cookies we use</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it does</th>
+<th>Can you turn it off?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Essential</td>
+<td>Keeps the website working and secure, and remembers your cookie choices.</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="your-choices">Your choices</h2>
+<p>We use only essential cookies and browser storage needed for the website to work. We do not use analytics, tracking or advertising cookies. You can clear or block cookies in your browser settings, but parts of the website may then not work properly.</p>
+<h2 id="more-information">More information</h2>
+<p>See our Privacy policy, or contact us at {site.contact.email}.</p></article></div></div></section>
+</div>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+<script src="/js/inner.js" is:inline defer></script>
 </Base>
