@@ -833,7 +833,7 @@ a.card{text-decoration:none}a.card:hover{background:#f2f2f2;color:#000;border-co
 .newsl input{min-width:0}
 @media (max-width:720px){
   .posts{grid-template-columns:1fr!important}
-  .lt .steps{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
   .prose table{font-size:14px}
   .prose th,.prose td{padding:12px 10px;overflow-wrap:anywhere}
 }
