@@ -63,7 +63,10 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .nav li:hover>.nav-btn,.nav li:focus-within>.nav-btn{opacity:1;color:var(--orange)}
 .nav li:hover>.nav-btn svg,.nav li:focus-within>.nav-btn svg{transform:rotate(180deg)}
 .mega{position:absolute;left:0;right:0;top:84px;background:var(--black);border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s,transform .22s,visibility .22s}
-.nav li:hover>.mega,.nav li:focus-within>.mega{opacity:1;visibility:visible;transform:none}
+.nav li.open>.mega{opacity:1;visibility:visible;transform:none}
+@media (hover:hover){.nav li:hover>.mega,.nav li:focus-within>.mega{opacity:1;visibility:visible;transform:none}}
+.nav li.open>.nav-btn{opacity:1;color:var(--orange)}
+.nav li.open>.nav-btn svg{transform:rotate(180deg)}
 .mega-in{display:grid;grid-template-columns:1.1fr 2fr;gap:64px;padding:48px 48px 52px;max-width:var(--wrap);margin:0 auto}
 .mega-intro h3{font-family:var(--display);font-weight:600;font-size:36px;line-height:1.08}
 .mega-intro p{margin-top:14px;font-size:16px;color:var(--grey)}
@@ -75,9 +78,6 @@ section{padding:80px 0;border-top:1px solid var(--line)}
 .mega-links strong{display:block;font-weight:700;font-size:17px}
 .mega-links span{display:block;font-size:15px;margin-top:3px;color:var(--grey)}
 .head-cta{padding:12px 24px;min-height:46px;font-size:15px}
-.nav-toggle{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
-.burger{display:none;padding:10px;cursor:pointer}
-.nav-toggle:focus-visible~.burger{outline:2px solid var(--orange);outline-offset:2px;border-radius:6px}
 .nav-btn[aria-current="page"],.nav li.current>.nav-btn{opacity:1;color:var(--orange)}
 .mega-links a[aria-current="page"]{border-color:var(--line-strong)}
 /* Hero */
@@ -298,14 +298,24 @@ details p{padding:0 56px 28px 0;font-size:17px;color:var(--grey)}
 .foot-bottom nav{display:flex;gap:20px;flex-wrap:wrap}
 /* Responsive */
 @media (max-width:1080px){
-  .nav,.head-cta{display:none}
-  .burger{display:block}
-  .nav-toggle:checked~.nav{display:block;height:auto;position:absolute;top:84px;left:0;right:0;background:var(--black);border-bottom:1px solid var(--line);max-height:calc(100vh - 84px);overflow:auto;padding:12px 24px 28px}
-  .nav-toggle:checked~.nav>ul{flex-direction:column;height:auto}
-  .nav-toggle:checked~.nav>ul>li{display:block}
-  .nav-toggle:checked~.nav .mega{position:static;opacity:1;visibility:visible;transform:none;border:0}
-  .nav-toggle:checked~.nav .mega-in{grid-template-columns:1fr;padding:0 0 12px;gap:8px}
-  .nav-toggle:checked~.nav .mega-intro{display:none}
+  /* Tablets and phones: logo and 'Request a demo' on the first line, menu row underneath (no burger) */
+  .head-row{flex-wrap:wrap;height:auto;row-gap:0;column-gap:12px;padding-top:10px}
+  .logo img{height:34px}
+  .head-cta{padding:8px 14px;min-height:36px;font-size:13px}
+  .nav{order:3;flex:0 0 100%;height:auto}
+  .nav>ul{width:100%;justify-content:space-between;gap:0}
+  .nav-btn{font-size:13.5px;padding:12px 4px;gap:4px}
+  .nav-btn svg{width:9px;height:9px}
+  .mega{top:100%}
+  .mega-in{grid-template-columns:1fr;padding:14px 22px 20px;gap:0}
+  .mega-intro{display:none}
+  .mega-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  .mega-links a{padding:12px 14px;border-color:var(--line)}
+  .mega-links strong{font-size:15px}
+  .mega-links span{display:none}
+  /* Closing call to action: small globe on the right, beside the heading */
+  .cta-panel .cta-globe{position:absolute;top:40px;right:24px;width:120px;margin:0}
+  .cta-panel h2{max-width:calc(100% - 130px)}
   .hero-grid,.belief-grid,.panel,.ready-grid,.faq-grid,.products,.step-detail{grid-template-columns:1fr}
   .serve-panel{grid-template-columns:1fr}
   .int-grid,.ins-grid{grid-template-columns:repeat(2,1fr)}
@@ -324,7 +334,10 @@ details p{padding:0 56px 28px 0;font-size:17px;color:var(--grey)}
   .answer{padding:36px 30px}
   .quiz{padding:10px 22px 26px}
   .q{grid-template-columns:1fr}
+  .cta-panel .cta-globe{top:32px;right:18px;width:96px}
+  .cta-panel h2{font-size:40px;max-width:calc(100% - 100px)}
 }
+@media (max-width:400px){.nav-btn{font-size:12.5px;padding:12px 2px}.head-cta{padding:7px 12px;font-size:12.5px}.logo img{height:30px}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
