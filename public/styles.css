@@ -851,3 +851,12 @@ a.card{text-decoration:none}a.card:hover{background:#f2f2f2;color:#000;border-co
   .prose table{font-size:14px}
   .prose th,.prose td{padding:12px 10px;overflow-wrap:anywhere}
 }
+/* Small screens and tablets: keep everything inside the screen */
+@media (max-width:1080px){.wcard.one{grid-template-columns:1fr}}
+@media (max-width:720px){.roles .role{grid-template-columns:1fr auto!important}.roles .role>span:not(.pill){grid-row:2}}
+@media (max-width:370px){.nav-btn{font-size:11.5px;padding:12px 0;gap:2px}.nav-btn svg{width:8px;height:8px}.head-cta{padding:6px 10px;font-size:12px}.logo img{height:26px}}
+.nav{overflow-x:auto;scrollbar-width:none}
+.panel>*,.split>*,.int-grid>*,.sol-tiles>*,.hero-grid>*{min-width:0}
+.sol .brand{overflow-wrap:anywhere}
+@media (max-width:1080px){.newsl form{flex:1 1 100%;max-width:none}}
+@media (max-width:400px){.nums{grid-template-columns:1fr}.nums div,.nums div+div{border-left:0;padding-left:0}}
