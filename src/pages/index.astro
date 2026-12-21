@@ -2,6 +2,8 @@
 // Home page. Hero text, figures and certifications come from src/data/site.json;
 // the other sections are written here. Interactive parts run from /js/home.js.
 import Base from '../layouts/Base.astro';
+// Version tag so browsers fetch the latest home page stylesheet after each change.
+const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 import site from '../data/site.json';
 const h = site.home;
 const companies = site.groupCompanies.filter((g) => g.url !== site.parent.url);
@@ -24,6 +26,8 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 <Base>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(org)}></script>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(faq)}></script>
+<link rel="stylesheet" href={`/home.css?v=${v}`} />
+<div class="hopt hopt3 hopt5 hopt6">
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
@@ -222,7 +226,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- READINESS CHECK -->
-<section aria-labelledby="ready-title">
+<section class="ready" aria-labelledby="ready-title">
   <div class="wrap ready-grid">
     <div>
       <p class="kicker">Two-minute check</p>
@@ -265,7 +269,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- WHY -->
-<section aria-labelledby="why-title">
+<section class="why" aria-labelledby="why-title">
   <div class="wrap">
     <p class="kicker">Why SOMAYAJI FinTECH</p>
     <h2 class="h2" id="why-title">Built by domain experts. Engineered for scale.</h2>
@@ -335,7 +339,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- FAQ -->
-<section aria-labelledby="faq-title">
+<section class="faq" aria-labelledby="faq-title">
   <div class="wrap faq-grid">
     <div><p class="kicker">Questions</p><h2 class="h2" id="faq-title">What people ask us first.</h2></div>
     <div>
@@ -362,6 +366,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     </div>
   </div></div></div>
 </section>
+</div>
 <script is:inline src="/js/home.js" defer></script>
 <script is:inline src="/js/globe.js" defer></script>
 </Base>
