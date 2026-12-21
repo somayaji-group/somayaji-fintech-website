@@ -860,3 +860,62 @@ a.card{text-decoration:none}a.card:hover{background:#f2f2f2;color:#000;border-co
 .sol .brand{overflow-wrap:anywhere}
 @media (max-width:1080px){.newsl form{flex:1 1 100%;max-width:none}}
 @media (max-width:400px){.nums{grid-template-columns:1fr}.nums div,.nums div+div{border-left:0;padding-left:0}}
+
+/* ==========================================================
+   Footer (all pages): graphite with soft orange light flowing behind,
+   logo, description and certifications in one row, four link columns,
+   three information cards, and a large faint "SOMAYAJI" behind.
+   ========================================================== */
+.foot{position:relative;overflow:hidden;isolation:isolate;padding:88px 0 40px; background:linear-gradient(180deg,#dedede 0%,#bdbdbd 55%,#a6a6a6 100%); --white:#000;--black:#fff;--grey:#333;--line:rgba(0,0,0,.14);--line-strong:rgba(0,0,0,.28);color:#000}
+.foot::after{content:"SOMAYAJI";position:absolute;left:50%;bottom:-0.18em;transform:translateX(-50%);z-index:-1;pointer-events:none; font-family:var(--display);font-weight:700;font-size:clamp(90px,19vw,330px);line-height:1;letter-spacing:-.03em;white-space:nowrap;color:rgba(255,255,255,.28)}
+.foot-top{grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.foot-top>div:first-child{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:48px;padding-bottom:44px;margin-bottom:44px;border-bottom:1px solid rgba(0,0,0,.14)}
+.foot-logo img{height:46px}
+.foot-brief{margin:0;max-width:52ch;font-size:16px;color:rgba(0,0,0,.75)}
+.foot-certs{margin:0;justify-content:flex-end}
+.foot-certs span{border:1px solid rgba(0,0,0,.22);background:transparent;color:#000;font-weight:700}
+.foot-top>div:not(:first-child){padding:0 32px;border-left:1px solid rgba(0,0,0,.14)}
+.foot-top>div:nth-child(2){padding-left:0;border-left:0}
+.foot h4{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(0,0,0,.55);margin-bottom:20px}
+.foot ul{gap:13px}
+.foot a,.foot .muted{color:#000;font-size:16px;font-weight:500}
+.foot .muted{color:rgba(0,0,0,.55)}
+.foot a{background:linear-gradient(#fd871b,#fd871b) left bottom/0 2px no-repeat;padding-bottom:2px;transition:background-size .3s,color .2s}
+.foot a:hover{color:#000;text-decoration:none;background-size:100% 2px}
+.foot-mid{margin-top:56px;padding-top:0;border-top:0;gap:14px}
+.foot-mid>div{background:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:24px 26px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.foot-mid h4{margin-bottom:10px}
+.foot-mid p{color:#000;font-size:15.5px}
+.foot-bottom{margin-top:44px;padding-top:24px;border-top:1px solid rgba(0,0,0,.16);color:rgba(0,0,0,.7);align-items:center}
+.foot-legal a{font-size:14px;font-weight:600}
+@media (max-width:1080px){
+.foot-top{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+.foot-top>div:first-child{grid-template-columns:1fr;gap:20px;text-align:left}
+.foot-certs{justify-content:flex-start}
+.foot-top>div:not(:first-child){padding:0 20px 0 0;border-left:0}
+}
+@media (max-width:720px){
+.foot{padding:64px 0 32px}
+.foot-mid{grid-template-columns:1fr}
+}
+.foot{background:#0a0a0a;--white:#fff;--black:#000;--grey:#c4c4c4;--line:rgba(255,255,255,.14);color:#fff}
+.foot::before{content:"";position:absolute;z-index:-2;width:70%;height:120%;left:-10%;top:-30%;border-radius:50%;filter:blur(70px);pointer-events:none; background:radial-gradient(closest-side,rgba(253,135,27,.42),rgba(253,135,27,.12) 55%,transparent)}
+.foot::after{color:rgba(255,255,255,.05)}
+.foot-top>div:first-child,.foot-bottom{border-color:rgba(255,255,255,.14)}
+.foot-top>div:not(:first-child){border-left-color:rgba(255,255,255,.12)}
+.foot-brief{color:rgba(255,255,255,.75)}
+.foot-certs span{border-color:rgba(255,255,255,.25);color:#fff}
+.foot h4{color:#fd871b}
+.foot a,.foot a:hover,.foot-mid p{color:#fff}
+.foot .muted{color:rgba(255,255,255,.5)}
+.foot-mid>div{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+.foot-bottom{color:rgba(255,255,255,.65)}
+@media (prefers-reduced-motion:no-preference){
+.foot::before{animation:hoFlowA 24s ease-in-out infinite}
+}
+.foot a[href^="tel:"]{white-space:nowrap}
+@media (max-width:720px){
+.foot{padding-bottom:96px}
+.foot-top>div:last-child{grid-column:1/-1}
+}
+@keyframes hoFlowA{0%{transform:translate(0,0) scale(1) rotate(0)}25%{transform:translate(35%,15%) scale(1.15) rotate(25deg)}50%{transform:translate(55%,-10%) scale(.9) rotate(60deg)}75%{transform:translate(15%,25%) scale(1.1) rotate(30deg)}100%{transform:translate(0,0) scale(1) rotate(0)}}
