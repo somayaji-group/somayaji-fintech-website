@@ -3,7 +3,7 @@
   "name": "SOMAYAJI FinTECH",
   "legalName": "SOMAYAJI FinTECH India Pvt. Ltd.",
   "tagline": "One institution. One intelligent platform.",
-  "description": "OrangeSUITE by SOMAYAJI FinTECH runs bank operations, digitises lending end to end and connects institutions to the credit market. ISO 27001 certified, 100+ integrations.",
+  "description": "SOMAYAJI FinTECH is a fintech company for banks, NBFCs and financial institutions. Our OrangeSUITE platform runs their operations and digitises lending.",
   "footerBrief": "SOMAYAJI FinTECH, the technology innovation arm of the SOMAYAJI Group, builds OrangeSUITE: one AI-enabled platform for banks and financial institutions.",
   "founded": "20XX",
   "cin": "[PLACEHOLDER: CIN]",
@@ -91,7 +91,7 @@
         },
         {
           "label": "Who we serve",
-          "desc": "Banks, co-operative banks, NBFCs and FIs",
+          "desc": "Banks, NBFCs and other FIs",
           "href": "/about/who-we-serve/"
         },
         {
@@ -223,7 +223,7 @@
   "about": {
     "intro": "[PLACEHOLDER] Somayaji Fintech, part of Somayaji Group, was founded to give Indian banks secure, practical and affordable technology. Replace this paragraph with the company's real story.",
     "mission": "[PLACEHOLDER] To help every bank in India, large or small, run secure and compliant digital operations.",
-    "vision": "[PLACEHOLDER] To be the most trusted technology partner for India's regional, cooperative and mid-sized banks.",
+    "vision": "[PLACEHOLDER] To be the most trusted technology partner for banks, NBFCs and financial institutions of every size.",
     "milestones": [
       {
         "year": "20XX",

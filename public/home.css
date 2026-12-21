@@ -1,0 +1,138 @@
+/* ==========================================================
+   Home page look: light, silver and graphite sections with flowing
+   orange light and motion. The footer styles are in styles.css.
+   Loaded only by the home page (src/pages/index.astro), whose content
+   sits inside <div class="hopt hopt3 hopt5 hopt6">.
+   Brand colours only: orange #fd871b, white, grey and black.
+   ========================================================== */
+body:has(.hopt) .head-cta{color:#fff;font-weight:800;letter-spacing:.01em;background:linear-gradient(120deg,#fd871b 0%,#e8690c 100%);border:0}
+body:has(.hopt) .head-cta:hover{background:#000;color:#fff}
+.hopt3 .hero,.hopt3 #platform,.hopt3 .serve,.hopt3 .integrate,.hopt3 .why,.hopt3 .insights,.hopt3 .faq,.hopt3 .cta,body:has(.hopt3) .site-head{--white:#000;--black:#fff;--grey:#4d4d4d;--line:rgba(0,0,0,.1);--line-strong:rgba(0,0,0,.22);--surface:rgba(0,0,0,.04);color:#000}
+.hopt3 .belief,.hopt3 .ready,.hopt3 .cta-panel{--white:#fff;--black:#000;--grey:#b8b8b8;--line:rgba(255,255,255,.13);--line-strong:rgba(255,255,255,.26);--surface:rgba(255,255,255,.06);color:#fff}
+.hopt3 .journey,.hopt3 .group{--white:#fff;--black:#000;--orange:#fff;--grey:rgba(255,255,255,.85);--line:rgba(255,255,255,.22);--line-strong:rgba(255,255,255,.45);--surface:rgba(0,0,0,.18);color:#fff}
+.hopt3 .window,.hopt3 .quiz,.hopt3 .int:not(.big){--white:#fff;--black:#000;--grey:#6b6b6b;--line:rgba(0,0,0,.1);--orange:#fd871b;color:#000}
+.hopt3 .int.big,.hopt3 .ins.brochure{--white:#fff;--black:#000;--grey:rgba(255,255,255,.85);--orange:#fd871b;color:#fff}
+.hopt3 .why .cert path[fill="#fff"]{fill:#000}
+.hopt3 .why .cert path[stroke="#000"]{stroke:#fff}
+.hopt3 section{border-top:0}
+.hopt3 .btn-orange{color:#fff;background:linear-gradient(110deg,#fd871b 0%,#e5650b 45%,#fd871b 100%);background-size:220% 100%;background-position:0 0;transition:background-position .6s,box-shadow .3s,translate .3s}
+.hopt3 .btn-orange:hover{color:#fff;background:linear-gradient(110deg,#fd871b 0%,#e5650b 45%,#fd871b 100%);background-size:220% 100%;background-position:100% 0;box-shadow:0 14px 34px rgba(253,135,27,.45);translate:0 -2px}
+.hopt3 .btn-ghost-light,.hopt3 .btn-white{transition:background .25s,color .25s,border-color .25s,translate .3s}
+.hopt3 .btn-ghost-light:hover{translate:0 -2px}
+html:has(.hopt3),body:has(.hopt3){background:#fff}
+body:has(.hopt3) .site-head{background:rgba(255,255,255,.9);border-bottom-color:rgba(0,0,0,.07)}
+body:has(.hopt3) .mega{background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+body:has(.hopt3) .mega-links a:hover{background:#f2f2f2;color:#000}
+@media (min-width:1081px){
+body:has(.hopt3) .nav{align-items:center}
+body:has(.hopt3) .nav>ul{height:auto;background:#f0f0f0;border-radius:999px;padding:5px}
+body:has(.hopt3) .nav-btn{border-radius:999px;padding:10px 18px}
+body:has(.hopt3) .nav li:hover>.nav-btn,body:has(.hopt3) .nav li.open>.nav-btn{background:#fff;color:#000;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+}
+.hopt3 .hero{background:radial-gradient(55% 75% at 82% 38%,rgba(253,135,27,.30),transparent 70%),linear-gradient(165deg,#ffffff 0%,#f1f1f1 50%,#d9d9d9 100%)}
+.hopt3 .hero::before{background:radial-gradient(closest-side,rgba(253,135,27,.22),transparent 70%)}
+.hopt3 .hero h1 .line2{background:linear-gradient(100deg,#fd871b 0%,#e0620a 45%,#000 120%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hopt3 .o-ticks line{stroke:rgba(0,0,0,.28)}
+.hopt3 .orbit svg>circle[stroke]{stroke:rgba(0,0,0,.12)}
+.hopt3 .o-arc{stroke:rgba(0,0,0,.14)}
+.hopt3 .node{background:#fff;color:#000;border-color:rgba(0,0,0,.12);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.hopt3 .node[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
+.hopt3 .sol{background:rgba(255,255,255,.6)}
+.hopt3 .sol[aria-pressed="true"]{background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.hopt3 .trust{border-top-color:rgba(0,0,0,.12)}
+.hopt3 .trust strong{background:linear-gradient(120deg,#000 0%,#000 45%,#fd871b 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hopt3 .belief{background:radial-gradient(60% 70% at 0% 100%,rgba(253,135,27,.28),transparent 65%),linear-gradient(160deg,#262626 0%,#0b0b0b 70%)}
+.hopt3 #platform{background:radial-gradient(50% 60% at 100% 0%,rgba(253,135,27,.16),transparent 70%),#fff}
+.hopt3 .window{box-shadow:0 40px 80px rgba(0,0,0,.12)}
+.hopt3 .journey{background:linear-gradient(125deg,#fd871b 0%,#d85c09 30%,#5a2604 70%,#0d0d0d 100%);background-size:180% 180%}
+.hopt3 .step-detail{background:rgba(0,0,0,.28);border-color:rgba(255,255,255,.18)}
+.hopt3 .step-detail .mod b{color:#fd871b}
+.hopt3 .journey .prod{border-top-color:rgba(255,255,255,.6)}
+.hopt3 .serve{background:linear-gradient(180deg,#f5f5f5 0%,#e3e3e3 100%)}
+.hopt3 .sp-intro{background:linear-gradient(150deg,#2a2a2a 0%,#000 80%);color:#fff}
+.hopt3 .sp-intro p{color:#c4c4c4}
+.hopt3 .sp-intro .link{color:#fff}
+.hopt3 .sp-col{background:#fff;border-color:transparent}
+.hopt3 .ready{background:radial-gradient(60% 80% at 0% 0%,rgba(253,135,27,.32),transparent 60%),radial-gradient(50% 60% at 100% 100%,rgba(253,135,27,.18),transparent 60%),#111}
+.hopt3 .integrate{background:#fff}
+.hopt3 .int:not(.big){background:#f2f2f2}
+.hopt3 .why{background:linear-gradient(180deg,#ececec 0%,#f8f8f8 100%)}
+.hopt3 .why-item strong{background:linear-gradient(120deg,#000 30%,#fd871b 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hopt3 .cert-band{background:radial-gradient(80% 140% at 50% 100%,rgba(253,135,27,.2),transparent 70%),#fff;border-color:transparent}
+.hopt3 .group{background:linear-gradient(225deg,#fd871b 0%,#c45208 30%,#3d1a03 65%,#0b0b0b 100%);background-size:180% 180%}
+.hopt3 .co{border-color:rgba(255,255,255,.25);background:rgba(0,0,0,.16)}
+.hopt3 .co.here{background:#fff;color:#000;border-color:#fff}
+.hopt3 .co.here p{color:#444}
+.hopt3 .co.here .co-tag{background:#fd871b;color:#fff}
+.hopt3 .co.here:hover{background:#fff;color:#000}
+.hopt3 .co.here:hover p{color:#444}
+.hopt3 .co:hover .co-link{color:#fd871b}
+.hopt3 .group-home span{border-bottom-color:#fd871b}
+.hopt3 .insights{background:#fff}
+.hopt3 .ins:not(.brochure){background:#f4f4f4;border-color:transparent}
+.hopt3 .faq{background:linear-gradient(180deg,#f2f2f2,#fff)}
+.hopt3 .cta{background:linear-gradient(180deg,#fff 0%,#e6e6e6 100%)}
+.hopt3 .cta-panel{border:0;background:radial-gradient(70% 120% at 100% 0%,rgba(253,135,27,.45),transparent 60%),radial-gradient(50% 80% at 0% 100%,rgba(253,135,27,.2),transparent 60%),linear-gradient(150deg,#222,#000);background-size:160% 160%;box-shadow:0 40px 90px rgba(0,0,0,.25)}
+.hopt3 .cta h2 em{background:linear-gradient(100deg,#fd871b,#ffd0a3 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:400px){
+.hopt3 .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.hopt3 .step .name{font-size:19px}
+}
+@keyframes hoIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes hoRise{from{opacity:0;transform:translateY(56px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes hoDrift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@keyframes hoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes hoBlobA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18%,12%) scale(1.15)}}
+@keyframes hoBlobB{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-20%,-10%) scale(.9)}}
+@keyframes hoMarquee{to{transform:translateX(-50%)}}
+@keyframes hoPulse{0%{box-shadow:0 0 0 0 rgba(253,135,27,.55)}80%,100%{box-shadow:0 0 0 9px rgba(253,135,27,0)}}
+@keyframes hoShine{0%{background-position:0% 0}100%{background-position:200% 0}}
+.hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.sp-intro,.trust li,.cert,.sol){transition:translate .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,background .3s,border-color .3s,color .3s}
+.hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.cert):hover{translate:0 -6px;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+@media (prefers-reduced-motion:no-preference){
+.hopt3 :is(.hero-eyebrow,.hero h1,.hero .sub,.hero-ctas,.orbit-wrap,.trust){animation:hoIn 1s cubic-bezier(.2,.7,.2,1) both}
+.hopt3 .hero h1{animation-delay:.12s}
+.hopt3 .hero .sub{animation-delay:.24s}
+.hopt3 .hero-ctas{animation-delay:.36s}
+.hopt3 .orbit-wrap{animation-delay:.3s}
+.hopt3 .trust{animation-delay:.5s}
+.hopt3 .orbit{animation:hoFloat 8s ease-in-out infinite}
+.hopt3 .kicker::before,.hopt3 .hero-eyebrow::before{animation:hoPulse 2.4s ease-out infinite}
+.hopt3 :is(.journey,.group,.cta-panel){animation:hoDrift 16s ease-in-out infinite alternate}
+.hopt3 .hero h1 .line2{background-size:200% 100%;animation:hoShine 8s linear infinite}
+.hopt3 .hero::before{animation:hoBlobB 16s ease-in-out infinite}
+@supports (animation-timeline:view()){
+.hopt3 section:not(.hero)>.wrap>*,.hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.prod,.cert){animation:hoRise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+}
+}
+.hopt5 #platform{background:#fff}
+.hopt5 #platform .explore-head{flex-direction:column;align-items:center;text-align:center}
+.hopt5 #platform .explore-head>div>:is(.kicker,.h2){text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.hopt5 #platform .explore-head .h2{max-width:22ch}
+.hopt5 #platform .tabs{background:#f2f2f2;border-color:transparent}
+.hopt5 #platform .window{box-shadow:0 40px 80px rgba(0,0,0,.12);border:1px solid #eee}
+.hopt5 :is(#platform,.ready) .kicker{display:flex;width:fit-content;border-radius:999px;padding:7px 16px 7px 12px;background:rgba(253,135,27,.12);color:#000;font-size:14px}
+.hopt5 .sp-intro{background:linear-gradient(150deg,#fd871b 0%,#f27b15 45%,#000 175%);color:#fff}
+.hopt5 .sp-intro p{color:rgba(255,255,255,.94)}
+.hopt5 .sp-intro .link{color:#fff;border-color:#fff}
+.hopt5 .sp-col{background:#fff;border-color:transparent}
+.hopt5 .ready{background:linear-gradient(135deg,#d2d2d2 0%,#a6a6a6 60%,#8e8e8e 100%); --white:#000;--black:#fff;--grey:#1f1f1f;--line:rgba(0,0,0,.16);--line-strong:rgba(0,0,0,.3);--surface:rgba(0,0,0,.04);color:#000}
+.hopt5 .quiz{box-shadow:0 30px 60px rgba(0,0,0,.18)}
+.hopt5 :is(.journey,.group){position:relative;overflow:hidden;isolation:isolate;background:#050505; --orange:#fd871b;--grey:#c4c4c4;--line:rgba(255,255,255,.14);--line-strong:rgba(255,255,255,.3);--surface:rgba(255,255,255,.05)}
+.hopt5 :is(.journey,.group)::before,.hopt5 :is(.journey,.group)::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:75%;height:110%;border-radius:50%;filter:blur(60px)}
+.hopt5 :is(.journey,.group)::before{left:-15%;top:-25%;background:radial-gradient(closest-side,rgba(253,135,27,.55),rgba(253,135,27,.18) 55%,transparent)}
+.hopt5 :is(.journey,.group)::after{right:-20%;bottom:-35%;background:radial-gradient(closest-side,rgba(253,135,27,.42),rgba(253,135,27,.12) 55%,transparent)}
+.hopt5 .group::before{left:auto;right:-10%;top:-30%}
+.hopt5 .group::after{right:auto;left:-20%;bottom:-40%}
+.hopt5 .step-detail{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hopt5 .journey .prod{border-top-color:#fd871b}
+.hopt5 .co{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
+.hopt5 .co:hover{background:#f2f2f2;color:#000;border-color:#f2f2f2}
+.hopt5 .co:hover p{color:#444}
+@keyframes hoFlowA{0%{transform:translate(0,0) scale(1) rotate(0)}25%{transform:translate(35%,15%) scale(1.15) rotate(25deg)}50%{transform:translate(55%,-10%) scale(.9) rotate(60deg)}75%{transform:translate(15%,25%) scale(1.1) rotate(30deg)}100%{transform:translate(0,0) scale(1) rotate(0)}}
+@keyframes hoFlowB{0%{transform:translate(0,0) scale(1)}25%{transform:translate(-30%,-20%) scale(1.2)}50%{transform:translate(-55%,5%) scale(.95)}75%{transform:translate(-20%,-30%) scale(1.1)}100%{transform:translate(0,0) scale(1)}}
+@media (prefers-reduced-motion:no-preference){
+.hopt5 :is(.journey,.group)::before{animation:hoFlowA 22s ease-in-out infinite}
+.hopt5 :is(.journey,.group)::after{animation:hoFlowB 27s ease-in-out infinite}
+.hopt5 .group::before{animation-direction:reverse}
+}

@@ -2,28 +2,36 @@
 // Home page. Hero text, figures and certifications come from src/data/site.json;
 // the other sections are written here. Interactive parts run from /js/home.js.
 import Base from '../layouts/Base.astro';
+// Version tag so browsers fetch the latest home page stylesheet after each change.
+const v = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 12);
 import site from '../data/site.json';
 const h = site.home;
 const companies = site.groupCompanies.filter((g) => g.url !== site.parent.url);
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization',
-  name: site.legalName, url: 'https://www.somayaji-fintech.com/',
+  name: site.legalName, alternateName: site.name, url: 'https://www.somayaji-fintech.com/',
+  logo: 'https://www.somayaji-fintech.com/favicon-192.png',
+  description: site.description,
   parentOrganization: { '@type': 'Organization', name: site.parent.name },
   address: { '@type': 'PostalAddress', streetAddress: site.contact.addressLines[0], addressLocality: 'Bengaluru', postalCode: '560001', addressCountry: 'IN' },
   email: site.contact.email,
 };
+const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: 'https://www.somayaji-fintech.com/' };
 const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What does SOMAYAJI FinTECH do?","acceptedAnswer":{"@type":"Answer","text":"SOMAYAJI FinTECH builds OrangeSUITE, an AI-enabled enterprise platform that runs the operations of banks and financial institutions, digitises lending from first enquiry to final recovery, and connects institutions to the wider credit market."}},
 {"@type":"Question","name":"What is OrangeSUITE?","acceptedAnswer":{"@type":"Answer","text":"OrangeSUITE is three solutions on one secure foundation: OrangeONE runs the institution, OrangeCREDOS powers lending end to end, and OrangeFINNEX connects the credit marketplace."}},
 {"@type":"Question","name":"Does OrangeSUITE work with our existing core banking system?","acceptedAnswer":{"@type":"Answer","text":"Yes. OrangeSUITE is API-first and connects to core banking, payment systems and more than 100 APIs, so you keep the systems you rely on."}},
 {"@type":"Question","name":"What is the difference between an LOS and an LMS?","acceptedAnswer":{"@type":"Answer","text":"A loan origination system (LOS) takes a loan from application to disbursement. A loan management system (LMS) manages it from disbursement to closure. OrangeCREDOS gives you both on one platform."}},
-{"@type":"Question","name":"Which institutions use OrangeSUITE?","acceptedAnswer":{"@type":"Answer","text":"Banks, co-operative banks, NBFCs and other regulated financial institutions."}},
+{"@type":"Question","name":"Which institutions use OrangeSUITE?","acceptedAnswer":{"@type":"Answer","text":"Banks of every size, NBFCs and other regulated financial institutions."}},
 {"@type":"Question","name":"How long does implementation take?","acceptedAnswer":{"@type":"Answer","text":"Requirements are signed off in days, and go-live follows a structured roll-out measured in months, not years."}}
 ]};
 ---
 <Base>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(org)}></script>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(website)}></script>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(faq)}></script>
+<link rel="stylesheet" href={`/home.css?v=${v}`} />
+<div class="hopt hopt3 hopt5 hopt6">
 <!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
@@ -204,7 +212,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
       <button class="tab" role="tab" aria-selected="false" aria-controls="s-fi" id="st-fi" tabindex="-1">Other FIs</button>
     </div>
     <div class="serve-panel" id="s-banks" role="tabpanel" aria-labelledby="st-banks">
-      <div class="sp-intro"><h3>One platform, from head office to every branch.</h3><p>Commercial, co-operative and regional banks run branch networks under close supervision, and must show control over every decision.</p><a class="link" href="/about/who-we-serve/#banks">How we help banks</a></div>
+      <div class="sp-intro"><h3>One platform, from head office to every branch.</h3><p>Banks of every type and size run branch networks under close supervision, and must show control over every decision.</p><a class="link" href="/about/who-we-serve/#banks">How we help banks</a></div>
       <div class="sp-col"><h4>The challenge</h4><ul><li>Branches and departments on different applications</li><li>Approvals by email, paper and phone</li><li>Scattered KYC and missed refresh dates</li><li>Month-end reports that arrive late</li></ul></div>
       <div class="sp-col"><h4>What changes</h4><ul><li>One governed workplace for every employee</li><li>Maker-checker on every critical decision</li><li>Centralised, audit-ready KYC</li><li>Live dashboards for leadership</li></ul></div>
     </div>
@@ -214,7 +222,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
       <div class="sp-col"><h4>What changes</h4><ul><li>Every enquiry captured and routed</li><li>Your credit policy, applied every time</li><li>Collections through to tracked recovery</li></ul></div>
     </div>
     <div class="serve-panel" id="s-fi" role="tabpanel" aria-labelledby="st-fi" hidden>
-      <div class="sp-intro"><h3>Serve more people with lean teams.</h3><p>Small finance banks, regional rural banks, housing finance companies, microfinance institutions and credit societies.</p><a class="link" href="/about/who-we-serve/#other-fis">How we help FIs</a></div>
+      <div class="sp-intro"><h3>Serve more people with lean teams.</h3><p>Financial institutions beyond banks and NBFCs that serve their members and communities with lean teams.</p><a class="link" href="/about/who-we-serve/#other-fis">How we help FIs</a></div>
       <div class="sp-col"><h4>The challenge</h4><ul><li>High volumes of small-ticket loans</li><li>KYC and reporting outgrowing headcount</li><li>Limited in-house IT capacity</li></ul></div>
       <div class="sp-col"><h4>What changes</h4><ul><li>Digital lending from field to recovery</li><li>MIS and regulatory reports on demand</li><li>One view of the whole institution</li></ul></div>
     </div>
@@ -222,7 +230,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- READINESS CHECK -->
-<section aria-labelledby="ready-title">
+<section class="ready" aria-labelledby="ready-title">
   <div class="wrap ready-grid">
     <div>
       <p class="kicker">Two-minute check</p>
@@ -265,7 +273,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- WHY -->
-<section aria-labelledby="why-title">
+<section class="why" aria-labelledby="why-title">
   <div class="wrap">
     <p class="kicker">Why SOMAYAJI FinTECH</p>
     <h2 class="h2" id="why-title">Built by domain experts. Engineered for scale.</h2>
@@ -335,7 +343,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 </section>
 
 <!-- FAQ -->
-<section aria-labelledby="faq-title">
+<section class="faq" aria-labelledby="faq-title">
   <div class="wrap faq-grid">
     <div><p class="kicker">Questions</p><h2 class="h2" id="faq-title">What people ask us first.</h2></div>
     <div>
@@ -343,7 +351,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
       <details><summary>What is OrangeSUITE?<span class="pm" aria-hidden="true">+</span></summary><p>Three solutions on one secure foundation: OrangeONE runs the institution, OrangeCREDOS powers lending end to end, and OrangeFINNEX connects the credit marketplace.</p></details>
       <details><summary>Does it work with our existing core banking system?<span class="pm" aria-hidden="true">+</span></summary><p>Yes. OrangeSUITE is API-first and connects to core banking, payment systems and more than 100 APIs, so you keep the systems you rely on.</p></details>
       <details><summary>What is the difference between an LOS and an LMS?<span class="pm" aria-hidden="true">+</span></summary><p>A loan origination system (LOS) takes a loan from application to disbursement. A loan management system (LMS) manages it from disbursement to closure. OrangeCREDOS gives you both on one platform.</p></details>
-      <details><summary>Which institutions use OrangeSUITE?<span class="pm" aria-hidden="true">+</span></summary><p>Banks, co-operative banks, NBFCs and other regulated financial institutions.</p></details>
+      <details><summary>Which institutions use OrangeSUITE?<span class="pm" aria-hidden="true">+</span></summary><p>Banks of every size, NBFCs and other regulated financial institutions.</p></details>
       <details><summary>How long does implementation take?<span class="pm" aria-hidden="true">+</span></summary><p>Requirements are signed off in days, and go-live follows a structured roll-out measured in months, not years.</p></details>
     </div>
   </div>
@@ -362,6 +370,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
     </div>
   </div></div></div>
 </section>
+</div>
 <script is:inline src="/js/home.js" defer></script>
 <script is:inline src="/js/globe.js" defer></script>
 </Base>
