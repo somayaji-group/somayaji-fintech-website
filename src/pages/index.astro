@@ -9,11 +9,14 @@ const h = site.home;
 const companies = site.groupCompanies.filter((g) => g.url !== site.parent.url);
 const org = {
   '@context': 'https://schema.org', '@type': 'Organization',
-  name: site.legalName, url: 'https://www.somayaji-fintech.com/',
+  name: site.legalName, alternateName: site.name, url: 'https://www.somayaji-fintech.com/',
+  logo: 'https://www.somayaji-fintech.com/favicon-192.png',
+  description: site.description,
   parentOrganization: { '@type': 'Organization', name: site.parent.name },
   address: { '@type': 'PostalAddress', streetAddress: site.contact.addressLines[0], addressLocality: 'Bengaluru', postalCode: '560001', addressCountry: 'IN' },
   email: site.contact.email,
 };
+const website = { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: 'https://www.somayaji-fintech.com/' };
 const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"What does SOMAYAJI FinTECH do?","acceptedAnswer":{"@type":"Answer","text":"SOMAYAJI FinTECH builds OrangeSUITE, an AI-enabled enterprise platform that runs the operations of banks and financial institutions, digitises lending from first enquiry to final recovery, and connects institutions to the wider credit market."}},
 {"@type":"Question","name":"What is OrangeSUITE?","acceptedAnswer":{"@type":"Answer","text":"OrangeSUITE is three solutions on one secure foundation: OrangeONE runs the institution, OrangeCREDOS powers lending end to end, and OrangeFINNEX connects the credit marketplace."}},
@@ -25,6 +28,7 @@ const faq = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 ---
 <Base>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(org)}></script>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(website)}></script>
 <script type="application/ld+json" is:inline set:html={JSON.stringify(faq)}></script>
 <link rel="stylesheet" href={`/home.css?v=${v}`} />
 <div class="hopt hopt3 hopt5 hopt6">
