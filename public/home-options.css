@@ -496,16 +496,6 @@ body:has(.hopt4) .foot{background:radial-gradient(50% 80% at 100% 0%,rgba(253,13
    - loan journey and Group sections: black with soft orange light
      flowing slowly around (no red tones)
    ===================================================================== */
-/* Footer: brand grey gradient with black text */
-body:has(.hopt5) .foot{position:relative;background:linear-gradient(135deg,#d2d2d2 0%,#a6a6a6 60%,#8e8e8e 100%);
-  --white:#000;--black:#fff;--grey:#1f1f1f;--line:rgba(0,0,0,.16);--line-strong:rgba(0,0,0,.3);color:#000}
-body:has(.hopt5) .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#fd871b,rgba(253,135,27,.15),#fd871b);background-size:200% 100%}
-body:has(.hopt5) .foot h4{color:#000;display:flex;align-items:center;gap:8px}
-body:has(.hopt5) .foot h4::before{content:"";width:7px;height:7px;border-radius:50%;background:#fd871b}
-body:has(.hopt5) .foot a{color:rgba(0,0,0,.82)}
-body:has(.hopt5) .foot a:hover{color:#000}
-body:has(.hopt5) :is(.foot-brief,.foot-mid p){color:rgba(0,0,0,.78)}
-body:has(.hopt5) .foot-certs span{background:rgba(255,255,255,.35);border-color:rgba(0,0,0,.12);color:#000}
 
 /* Three solutions. One foundation. (from option 4) */
 .hopt5 #platform{background:#fff}
@@ -547,6 +537,65 @@ body:has(.hopt5) .foot-certs span{background:rgba(255,255,255,.35);border-color:
   .hopt5 :is(.journey,.group)::before{animation:hoFlowA 22s ease-in-out infinite}
   .hopt5 :is(.journey,.group)::after{animation:hoFlowB 27s ease-in-out infinite}
   .hopt5 .group::before{animation-direction:reverse}
-  body:has(.hopt5) .foot::before{animation:hoShine 6s linear infinite}
 }
-body:has(.hopt5) .foot-logo{display:inline-flex;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+
+/* ---------- Option 5 footer: new layout, brand grey ----------
+   Row 1: logo, short description and certifications side by side.
+   Row 2: four link columns. Row 3: three information cards.
+   Row 4: copyright and legal links. A large faint "SOMAYAJI" sits behind. */
+body:has(.hopt5) .foot{position:relative;overflow:hidden;isolation:isolate;padding:88px 0 40px;
+  background:linear-gradient(180deg,#dedede 0%,#bdbdbd 55%,#a6a6a6 100%);
+  --white:#000;--black:#fff;--grey:#333;--line:rgba(0,0,0,.14);--line-strong:rgba(0,0,0,.28);color:#000}
+body:has(.hopt5) .foot::after{content:"SOMAYAJI";position:absolute;left:50%;bottom:-0.18em;transform:translateX(-50%);z-index:-1;pointer-events:none;
+  font-family:var(--display);font-weight:700;font-size:clamp(90px,19vw,330px);line-height:1;letter-spacing:-.03em;white-space:nowrap;color:rgba(255,255,255,.28)}
+body:has(.hopt5) .foot-top{grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+body:has(.hopt5) .foot-top>div:first-child{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:48px;padding-bottom:44px;margin-bottom:44px;border-bottom:1px solid rgba(0,0,0,.14)}
+body:has(.hopt5) .foot-logo img{height:46px}
+body:has(.hopt5) .foot-brief{margin:0;max-width:52ch;font-size:16px;color:rgba(0,0,0,.75)}
+body:has(.hopt5) .foot-certs{margin:0;justify-content:flex-end}
+body:has(.hopt5) .foot-certs span{border:1px solid rgba(0,0,0,.22);background:transparent;color:#000;font-weight:700}
+body:has(.hopt5) .foot-top>div:not(:first-child){padding:0 32px;border-left:1px solid rgba(0,0,0,.14)}
+body:has(.hopt5) .foot-top>div:nth-child(2){padding-left:0;border-left:0}
+body:has(.hopt5) .foot h4{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:rgba(0,0,0,.55);margin-bottom:20px}
+body:has(.hopt5) .foot ul{gap:13px}
+body:has(.hopt5) .foot a,body:has(.hopt5) .foot .muted{color:#000;font-size:16px;font-weight:500}
+body:has(.hopt5) .foot .muted{color:rgba(0,0,0,.55)}
+body:has(.hopt5) .foot a{background:linear-gradient(#fd871b,#fd871b) left bottom/0 2px no-repeat;padding-bottom:2px;transition:background-size .3s,color .2s}
+body:has(.hopt5) .foot a:hover{color:#000;text-decoration:none;background-size:100% 2px}
+body:has(.hopt5) .foot-mid{margin-top:56px;padding-top:0;border-top:0;gap:14px}
+body:has(.hopt5) .foot-mid>div{background:rgba(255,255,255,.32);border:1px solid rgba(255,255,255,.45);border-radius:20px;padding:24px 26px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+body:has(.hopt5) .foot-mid h4{margin-bottom:10px}
+body:has(.hopt5) .foot-mid p{color:#000;font-size:15.5px}
+body:has(.hopt5) .foot-bottom{margin-top:44px;padding-top:24px;border-top:1px solid rgba(0,0,0,.16);color:rgba(0,0,0,.7);align-items:center}
+body:has(.hopt5) .foot-legal a{font-size:14px;font-weight:600}
+@media (max-width:1080px){
+  body:has(.hopt5) .foot-top{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+  body:has(.hopt5) .foot-top>div:first-child{grid-template-columns:1fr;gap:20px;text-align:left}
+  body:has(.hopt5) .foot-certs{justify-content:flex-start}
+  body:has(.hopt5) .foot-top>div:not(:first-child){padding:0 20px 0 0;border-left:0}
+}
+@media (max-width:720px){
+  body:has(.hopt5) .foot{padding:64px 0 32px}
+  body:has(.hopt5) .foot-mid{grid-template-columns:1fr}
+}
+
+/* ---------- Option 6: option 5 with a graphite footer and flowing orange light ---------- */
+body:has(.hopt6) .foot{background:#0a0a0a;--white:#fff;--black:#000;--grey:#c4c4c4;--line:rgba(255,255,255,.14);color:#fff}
+body:has(.hopt6) .foot::before{content:"";position:absolute;z-index:-2;width:70%;height:120%;left:-10%;top:-30%;border-radius:50%;filter:blur(70px);pointer-events:none;
+  background:radial-gradient(closest-side,rgba(253,135,27,.42),rgba(253,135,27,.12) 55%,transparent)}
+body:has(.hopt6) .foot::after{color:rgba(255,255,255,.05)}
+body:has(.hopt6) .foot-top>div:first-child,body:has(.hopt6) .foot-bottom{border-color:rgba(255,255,255,.14)}
+body:has(.hopt6) .foot-top>div:not(:first-child){border-left-color:rgba(255,255,255,.12)}
+body:has(.hopt6) .foot-brief{color:rgba(255,255,255,.75)}
+body:has(.hopt6) .foot-certs span{border-color:rgba(255,255,255,.25);color:#fff}
+body:has(.hopt6) .foot h4{color:#fd871b}
+body:has(.hopt6) .foot a,body:has(.hopt6) .foot a:hover,body:has(.hopt6) .foot-mid p{color:#fff}
+body:has(.hopt6) .foot .muted{color:rgba(255,255,255,.5)}
+body:has(.hopt6) .foot-mid>div{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
+body:has(.hopt6) .foot-bottom{color:rgba(255,255,255,.65)}
+@media (prefers-reduced-motion:no-preference){body:has(.hopt6) .foot::before{animation:hoFlowA 24s ease-in-out infinite}}
+body:has(.hopt5) .foot a[href^="tel:"]{white-space:nowrap}
+@media (max-width:720px){
+  body:has(.hopt5) .foot{padding-bottom:96px}
+  body:has(.hopt5) .foot-top>div:last-child{grid-column:1/-1}
+}
