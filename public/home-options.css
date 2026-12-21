@@ -194,3 +194,296 @@ body:has(.hopt2) .foot{margin:var(--tg);border-radius:32px;background:#000}
 }
 @media (max-width:720px){.hopt2 .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}.hopt2 .trust li,.hopt2 .trust li+li{padding:22px 18px;min-width:0}}
 @media (max-width:400px){.hopt2 .trust strong{font-size:32px}.hopt2 .steps{grid-template-columns:repeat(4,minmax(0,1fr))}.hopt2 .step .name{font-size:19px}}
+
+/* =====================================================================
+   ALL OPTIONS: header "Request a demo" button, white bold text
+   ===================================================================== */
+body:has(.hopt) .head-cta{color:#fff;font-weight:800;letter-spacing:.01em;background:linear-gradient(120deg,#fd871b 0%,#e8690c 100%);border:0}
+body:has(.hopt) .head-cta:hover{background:#000;color:#fff}
+body:has(.hopt4) .head-cta:hover{background:#fff;color:#000}
+
+/* =====================================================================
+   OPTIONS 3 AND 4: colour moods
+   L = light (black text), D = dark (white text), E = orange-to-black gradient (white text, white accents)
+   ===================================================================== */
+.hopt3 .hero,.hopt3 #platform,.hopt3 .serve,.hopt3 .integrate,.hopt3 .why,.hopt3 .insights,.hopt3 .faq,.hopt3 .cta,
+body:has(.hopt3) .site-head,
+.hopt4 .belief,.hopt4 #platform,.hopt4 .serve,.hopt4 .integrate,.hopt4 .group,.hopt4 .insights,.hopt4 .faq,.hopt4 .ready{
+  --white:#000;--black:#fff;--grey:#4d4d4d;--line:rgba(0,0,0,.1);--line-strong:rgba(0,0,0,.22);--surface:rgba(0,0,0,.04);color:#000}
+.hopt4 .ready{--grey:#1f1f1f;--line:rgba(0,0,0,.16)}
+.hopt3 .belief,.hopt3 .ready,.hopt3 .cta-panel,
+.hopt4 .hero,.hopt4 .why,.hopt4 .journey,.hopt4 .cta,.hopt4 .answer{
+  --white:#fff;--black:#000;--grey:#b8b8b8;--line:rgba(255,255,255,.13);--line-strong:rgba(255,255,255,.26);--surface:rgba(255,255,255,.06);color:#fff}
+.hopt3 .journey,.hopt3 .group{
+  --white:#fff;--black:#000;--orange:#fff;--grey:rgba(255,255,255,.85);--line:rgba(255,255,255,.22);--line-strong:rgba(255,255,255,.45);--surface:rgba(0,0,0,.18);color:#fff}
+/* White cards keep their own colours */
+.hopt3 .window,.hopt3 .quiz,.hopt3 .int:not(.big),.hopt4 .window,.hopt4 .quiz,.hopt4 .int:not(.big){
+  --white:#fff;--black:#000;--grey:#6b6b6b;--line:rgba(0,0,0,.1);--orange:#fd871b;color:#000}
+.hopt3 .int.big,.hopt4 .int.big,.hopt3 .ins.brochure,.hopt4 .ins.brochure{--white:#fff;--black:#000;--grey:rgba(255,255,255,.85);--orange:#fd871b;color:#fff}
+.hopt3 .why .cert path[fill="#fff"],.hopt4 .group .cert path[fill="#fff"]{fill:#000}
+.hopt3 .why .cert path[stroke="#000"]{stroke:#fff}
+.hopt4 .belief svg [stroke="#fff"]{stroke:#000}
+.hopt3 section,.hopt4 section{border-top:0}
+
+/* Shared gradient buttons and moving gradients */
+.hopt3 .btn-orange,.hopt4 .btn-orange{color:#fff;background:linear-gradient(110deg,#fd871b 0%,#e5650b 45%,#fd871b 100%);background-size:220% 100%;background-position:0 0;transition:background-position .6s,box-shadow .3s,translate .3s}
+.hopt3 .btn-orange:hover,.hopt4 .btn-orange:hover{color:#fff;background:linear-gradient(110deg,#fd871b 0%,#e5650b 45%,#fd871b 100%);background-size:220% 100%;background-position:100% 0;box-shadow:0 14px 34px rgba(253,135,27,.45);translate:0 -2px}
+.hopt3 .btn-ghost-light,.hopt4 .btn-ghost-light,.hopt3 .btn-white,.hopt4 .btn-white{transition:background .25s,color .25s,border-color .25s,translate .3s}
+.hopt3 .btn-ghost-light:hover,.hopt4 .btn-ghost-light:hover{translate:0 -2px}
+
+/* =====================================================================
+   OPTION 3: same design, colours reshuffled (different from option 1).
+   Silver-white opening, a graphite belief section, orange-to-black
+   gradient bands, light silver reading sections.
+   ===================================================================== */
+html:has(.hopt3),body:has(.hopt3){background:#fff}
+body:has(.hopt3) .site-head{background:rgba(255,255,255,.9);border-bottom-color:rgba(0,0,0,.07)}
+body:has(.hopt3) .mega{background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+body:has(.hopt3) .mega-links a:hover{background:#f2f2f2;color:#000}
+@media (min-width:1081px){
+  body:has(.hopt3) .nav{align-items:center}
+  body:has(.hopt3) .nav>ul{height:auto;background:#f0f0f0;border-radius:999px;padding:5px}
+  body:has(.hopt3) .nav-btn{border-radius:999px;padding:10px 18px}
+  body:has(.hopt3) .nav li:hover>.nav-btn,body:has(.hopt3) .nav li.open>.nav-btn{background:#fff;color:#000;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+}
+body:has(.hopt3) .foot{background:linear-gradient(180deg,#141414,#000)}
+
+.hopt3 .hero{background:radial-gradient(55% 75% at 82% 38%,rgba(253,135,27,.30),transparent 70%),linear-gradient(165deg,#ffffff 0%,#f1f1f1 50%,#d9d9d9 100%)}
+.hopt3 .hero::before{background:radial-gradient(closest-side,rgba(253,135,27,.22),transparent 70%)}
+.hopt3 .hero h1 .line2{background:linear-gradient(100deg,#fd871b 0%,#e0620a 45%,#000 120%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hopt3 .o-ticks line{stroke:rgba(0,0,0,.28)}
+.hopt3 .orbit svg>circle[stroke]{stroke:rgba(0,0,0,.12)}
+.hopt3 .o-arc{stroke:rgba(0,0,0,.14)}
+.hopt3 .node{background:#fff;color:#000;border-color:rgba(0,0,0,.12);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.hopt3 .node[aria-pressed="true"]{background:#000;color:#fff;border-color:#000}
+.hopt3 .sol{background:rgba(255,255,255,.6)}
+.hopt3 .sol[aria-pressed="true"]{background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.hopt3 .trust{border-top-color:rgba(0,0,0,.12)}
+.hopt3 .trust strong{background:linear-gradient(120deg,#000 0%,#000 45%,#fd871b 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.hopt3 .belief{background:radial-gradient(60% 70% at 0% 100%,rgba(253,135,27,.28),transparent 65%),linear-gradient(160deg,#262626 0%,#0b0b0b 70%)}
+
+.hopt3 #platform{background:radial-gradient(50% 60% at 100% 0%,rgba(253,135,27,.16),transparent 70%),#fff}
+.hopt3 .window{box-shadow:0 40px 80px rgba(0,0,0,.12)}
+
+.hopt3 .journey{background:linear-gradient(125deg,#fd871b 0%,#d85c09 30%,#5a2604 70%,#0d0d0d 100%);background-size:180% 180%}
+.hopt3 .step-detail{background:rgba(0,0,0,.28);border-color:rgba(255,255,255,.18)}
+.hopt3 .step-detail .mod b{color:#fd871b}
+.hopt3 .journey .prod{border-top-color:rgba(255,255,255,.6)}
+
+.hopt3 .serve{background:linear-gradient(180deg,#f5f5f5 0%,#e3e3e3 100%)}
+.hopt3 .sp-intro{background:linear-gradient(150deg,#2a2a2a 0%,#000 80%);color:#fff}
+.hopt3 .sp-intro p{color:#c4c4c4}
+.hopt3 .sp-intro .link{color:#fff}
+.hopt3 .sp-col{background:#fff;border-color:transparent}
+
+.hopt3 .ready{background:radial-gradient(60% 80% at 0% 0%,rgba(253,135,27,.32),transparent 60%),radial-gradient(50% 60% at 100% 100%,rgba(253,135,27,.18),transparent 60%),#111}
+.hopt3 .integrate{background:#fff}
+.hopt3 .int:not(.big){background:#f2f2f2}
+.hopt3 .why{background:linear-gradient(180deg,#ececec 0%,#f8f8f8 100%)}
+.hopt3 .why-item strong{background:linear-gradient(120deg,#000 30%,#fd871b 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hopt3 .cert-band{background:radial-gradient(80% 140% at 50% 100%,rgba(253,135,27,.2),transparent 70%),#fff;border-color:transparent}
+
+.hopt3 .group{background:linear-gradient(225deg,#fd871b 0%,#c45208 30%,#3d1a03 65%,#0b0b0b 100%);background-size:180% 180%}
+.hopt3 .co{border-color:rgba(255,255,255,.25);background:rgba(0,0,0,.16)}
+.hopt3 .co.here{background:#fff;color:#000;border-color:#fff}
+.hopt3 .co.here p{color:#444}
+.hopt3 .co.here .co-tag{background:#fd871b;color:#fff}
+.hopt3 .co.here:hover{background:#fff;color:#000}
+.hopt3 .co.here:hover p{color:#444}
+.hopt3 .co:hover .co-link{color:#fd871b}
+.hopt3 .group-home span{border-bottom-color:#fd871b}
+
+.hopt3 .insights{background:#fff}
+.hopt3 .ins:not(.brochure){background:#f4f4f4;border-color:transparent}
+.hopt3 .faq{background:linear-gradient(180deg,#f2f2f2,#fff)}
+.hopt3 .cta{background:linear-gradient(180deg,#fff 0%,#e6e6e6 100%)}
+.hopt3 .cta-panel{border:0;background:radial-gradient(70% 120% at 100% 0%,rgba(253,135,27,.45),transparent 60%),radial-gradient(50% 80% at 0% 100%,rgba(253,135,27,.2),transparent 60%),linear-gradient(150deg,#222,#000);background-size:160% 160%;box-shadow:0 40px 90px rgba(0,0,0,.25)}
+.hopt3 .cta h2 em{background:linear-gradient(100deg,#fd871b,#ffd0a3 120%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* =====================================================================
+   OPTION 4: new layout, new colours.
+   Silver page, a centred "keynote" layout, one big graphite hero box with
+   moving orange light, a moving ribbon, graphite and orange-to-black bands,
+   a grey readiness band and gradient numbers.
+   ===================================================================== */
+html:has(.hopt4),body:has(.hopt4){background:#ececec}
+body:has(.hopt4){--g4:clamp(8px,1.2vw,18px)}
+body:has(.hopt4) .site-head{background:linear-gradient(180deg,rgba(20,20,20,.94),rgba(10,10,10,.9));border-bottom:0}
+body:has(.hopt4) .site-head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,transparent,#fd871b 30%,#fff 50%,#fd871b 70%,transparent);background-size:200% 100%}
+body:has(.hopt4) .nav-btn{position:relative}
+@media (min-width:1081px){
+  body:has(.hopt4) .nav-btn::after{content:"";position:absolute;left:16px;right:16px;bottom:2px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fd871b,#fff);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+  body:has(.hopt4) .nav li:hover>.nav-btn::after,body:has(.hopt4) .nav li.open>.nav-btn::after,body:has(.hopt4) .nav-btn[aria-current="page"]::after{transform:scaleX(1)}
+}
+body:has(.hopt4) .foot{background:radial-gradient(50% 80% at 100% 0%,rgba(253,135,27,.18),transparent 60%),#111}
+
+/* Centred section openings */
+.hopt4 section>.wrap>:is(.kicker,.h2,.lede),.hopt4 .explore-head>div>:is(.kicker,.h2){text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.hopt4 section>.wrap>.h2,.hopt4 .explore-head .h2{max-width:22ch}
+.hopt4 section>.wrap>.lede{max-width:60ch}
+.hopt4 .explore-head{flex-direction:column;align-items:center;text-align:center}
+.hopt4 .serve .tabs{display:flex;width:fit-content;max-width:100%;margin:40px auto 36px}
+.hopt4 .kicker{display:flex;width:fit-content;border-radius:999px;padding:7px 16px 7px 12px;background:rgba(253,135,27,.12);color:var(--white);font-size:14px}
+.hopt4 section{padding:clamp(64px,8vw,120px) 0}
+
+/* Hero: one big graphite box with moving orange light, centred text */
+.hopt4 .hero{margin:var(--g4);border-radius:36px;padding:clamp(56px,7vw,110px) 0 0;background:linear-gradient(160deg,#2b2b2b 0%,#141414 45%,#050505 100%);isolation:isolate}
+.hopt4 .hero::before{display:none}
+.hopt4 .aurora{position:absolute;inset:0;overflow:hidden;border-radius:inherit;z-index:-1;pointer-events:none}
+.hopt4 .aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.75}
+.hopt4 .aurora i:nth-child(1){width:46%;aspect-ratio:1;left:-8%;top:-18%;background:radial-gradient(circle,#fd871b,transparent 68%)}
+.hopt4 .aurora i:nth-child(2){width:38%;aspect-ratio:1;right:-6%;top:22%;background:radial-gradient(circle,#e5650b,transparent 68%);opacity:.6}
+.hopt4 .aurora i:nth-child(3){width:30%;aspect-ratio:1;left:35%;bottom:-20%;background:radial-gradient(circle,#ffffff,transparent 70%);opacity:.12}
+.hopt4 .hero-grid{grid-template-columns:1fr;gap:clamp(32px,4vw,56px);justify-items:center;text-align:center}
+.hopt4 .hero-grid>div:first-child{display:flex;flex-direction:column;align-items:center;max-width:980px}
+.hopt4 .hero-eyebrow{justify-content:center;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 18px 8px 14px;background:rgba(255,255,255,.05)}
+.hopt4 .hero h1{font-size:clamp(46px,7vw,112px)}
+.hopt4 .hero h1 .line2{background:linear-gradient(100deg,#fd871b 0%,#ffc999 50%,#fd871b 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.hopt4 .hero .sub{margin-left:auto;margin-right:auto;max-width:46ch}
+.hopt4 .hero-ctas{justify-content:center}
+.hopt4 .orbit{width:min(500px,100%)}
+.hopt4 .sol-tiles{width:min(760px,100%)}
+.hopt4 .sol{background:rgba(255,255,255,.05);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);text-align:left}
+.hopt4 .sol[aria-pressed="true"]{background:linear-gradient(150deg,rgba(253,135,27,.35),rgba(253,135,27,.06))}
+.hopt4 .trust{border:0;margin-top:clamp(40px,5vw,72px);padding:0 0 var(--gutter)}
+.hopt4 .trust ul{gap:12px}
+.hopt4 .trust li,.hopt4 .trust li+li{border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:26px;background:rgba(255,255,255,.05);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:left;min-width:0}
+.hopt4 .trust strong,.hopt4 .why-item strong{background:linear-gradient(110deg,#fff 0%,#fff 35%,#fd871b 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* Moving ribbon */
+.hopt4 .ticker{margin:0 var(--g4);border-radius:999px;overflow:hidden;background:linear-gradient(90deg,#fd871b 0%,#e0620a 50%,#fd871b 100%);color:#fff;padding:16px 0;white-space:nowrap}
+.hopt4 .ticker-track{display:inline-flex;gap:0}
+.hopt4 .ticker span{font-weight:800;font-size:16px;letter-spacing:.02em;padding:0 26px;display:inline-flex;align-items:center;gap:26px}
+.hopt4 .ticker span::after{content:"";width:7px;height:7px;border-radius:50%;background:#000;opacity:.55}
+
+/* Belief: centred, problems as three cards, belief in a graphite card with a gradient edge */
+.hopt4 .belief{background:transparent}
+.hopt4 .belief-grid{grid-template-columns:1fr;gap:48px;text-align:center;align-items:start}
+.hopt4 .belief-grid>div{max-width:900px;margin:0 auto}
+.hopt4 .belief-grid .kicker{margin-left:auto;margin-right:auto}
+.hopt4 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:left}
+.hopt4 .pains li,.hopt4 .pains li:last-child{grid-template-columns:1fr;background:#fff;border:0;border-radius:24px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.hopt4 .answer{border:2px solid transparent;background:linear-gradient(150deg,#262626,#060606) padding-box,linear-gradient(120deg,#fd871b,rgba(255,255,255,.4),#fd871b) border-box;background-size:auto,200% 200%}
+.hopt4 .answer b{color:#fd871b}
+
+/* Platform: white band, centred tabs */
+.hopt4 #platform{background:#fff}
+.hopt4 #platform .tabs{background:#f2f2f2;border-color:transparent}
+.hopt4 .window{box-shadow:0 40px 80px rgba(0,0,0,.12);border:1px solid #eee}
+
+/* Journey: graphite to orange */
+.hopt4 .journey{background:linear-gradient(115deg,#0b0b0b 0%,#1e1e1e 40%,#8f3d07 80%,#fd871b 115%);background-size:180% 180%}
+.hopt4 .steps{border-top-color:rgba(255,255,255,.22)}
+.hopt4 .step-detail{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+
+/* Who we serve */
+.hopt4 .serve{background:transparent}
+.hopt4 .sp-intro{background:linear-gradient(150deg,#fd871b 0%,#c94f07 70%,#5a2604 120%);color:#fff}
+.hopt4 .sp-intro p{color:rgba(255,255,255,.92)}
+.hopt4 .sp-intro .link{color:#fff;border-color:#fff}
+.hopt4 .sp-col{background:#fff;border-color:transparent}
+
+/* Readiness check: brand grey band */
+.hopt4 .ready{background:linear-gradient(135deg,#d2d2d2 0%,#a6a6a6 60%,#8e8e8e 100%)}
+.hopt4 .quiz{box-shadow:0 30px 60px rgba(0,0,0,.18)}
+
+/* Integrations */
+.hopt4 .integrate{background:#fff}
+.hopt4 .int-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hopt4 .int:not(.big){background:#f4f4f4}
+
+/* Why us: graphite with gradient numbers, centred */
+.hopt4 .why{background:radial-gradient(50% 70% at 50% 0%,rgba(253,135,27,.22),transparent 65%),linear-gradient(180deg,#1c1c1c,#080808)}
+.hopt4 .why-grid{border:0;gap:16px}
+.hopt4 .why-item,.hopt4 .why-item+.why-item{border:1px solid rgba(255,255,255,.1);border-radius:26px;padding:40px;text-align:center;background:rgba(255,255,255,.03)}
+.hopt4 .cert-band{border-color:rgba(255,255,255,.1);background:radial-gradient(80% 140% at 50% 100%,rgba(253,135,27,.25),transparent 70%)}
+.hopt4 .cert{background:#111}
+
+/* Group: silver with white cards; the "you are here" card in orange gradient */
+.hopt4 .group{background:transparent}
+.hopt4 .co{background:#fff;border-color:transparent;box-shadow:0 10px 30px rgba(0,0,0,.05)}
+.hopt4 .co.here{background:linear-gradient(150deg,#fd871b 0%,#d4580a 80%);color:#fff;--grey:rgba(255,255,255,.9)}
+.hopt4 .co.here:hover{background:linear-gradient(150deg,#fd871b 0%,#d4580a 80%);color:#fff}
+.hopt4 .co.here:hover p{color:rgba(255,255,255,.9)}
+.hopt4 .co.here .co-tag{background:#000;color:#fff}
+
+/* Insights and questions */
+.hopt4 .insights{background:#fff}
+.hopt4 .ins:not(.brochure){background:#f4f4f4;border-color:transparent}
+.hopt4 .faq{background:transparent}
+.hopt4 .faq-grid{grid-template-columns:1fr;gap:40px;max-width:900px;margin:0 auto}
+.hopt4 .faq-grid>div:first-child{text-align:center}
+.hopt4 .faq-grid .kicker{margin-left:auto;margin-right:auto}
+.hopt4 details,.hopt4 details:last-child{border:0;background:#fff;border-radius:20px;padding:0 26px;margin-bottom:10px}
+
+/* Closing: orange-to-black band with a glass panel */
+.hopt4 .cta{margin:var(--g4);border-radius:36px;background:linear-gradient(100deg,#fd871b 0%,#c35208 35%,#2a1203 70%,#0a0a0a 100%);background-size:160% 160%}
+.hopt4 .cta-panel{border:1px solid rgba(255,255,255,.18);background:rgba(0,0,0,.22);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.hopt4 .cta h2 em{color:#fff;text-decoration:underline;text-decoration-color:#fd871b;text-decoration-thickness:4px;text-underline-offset:10px}
+.hopt4 .cta .btn-orange{background:#fff;color:#000}
+.hopt4 .cta .btn-orange:hover{background:#000;color:#fff}
+
+@media (max-width:1080px){
+  .hopt4 .pains{grid-template-columns:1fr}
+  .hopt4 .int-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  .hopt4 .hero,.hopt4 .cta{border-radius:26px}
+  .hopt4 .int-grid{grid-template-columns:1fr}
+  .hopt4 .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hopt4 .trust li,.hopt4 .trust li+li{padding:20px 16px}
+  .hopt4 .why-item,.hopt4 .why-item+.why-item{padding:30px 24px}
+  .hopt4 .ticker span{font-size:14px;padding:0 18px;gap:18px}
+  .hopt4 .hero-eyebrow{font-size:13px}
+}
+@media (max-width:400px){.hopt4 .trust strong{font-size:32px}.hopt4 .steps,.hopt3 .steps{grid-template-columns:repeat(4,minmax(0,1fr))}.hopt4 .step .name,.hopt3 .step .name{font-size:19px}}
+
+/* =====================================================================
+   OPTIONS 3 AND 4: more motion (turned off for people who ask their
+   device for reduced motion)
+   ===================================================================== */
+@keyframes hoIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes hoRise{from{opacity:0;transform:translateY(56px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes hoDrift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+@keyframes hoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes hoBlobA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(18%,12%) scale(1.15)}}
+@keyframes hoBlobB{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-20%,-10%) scale(.9)}}
+@keyframes hoMarquee{to{transform:translateX(-50%)}}
+@keyframes hoPulse{0%{box-shadow:0 0 0 0 rgba(253,135,27,.55)}80%,100%{box-shadow:0 0 0 9px rgba(253,135,27,0)}}
+@keyframes hoShine{0%{background-position:0% 0}100%{background-position:200% 0}}
+
+.hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.sp-intro,.trust li,.cert,.sol),
+.hopt4 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.sp-intro,.trust li,.cert,.sol,details){transition:translate .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,background .3s,border-color .3s,color .3s}
+.hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.cert):hover,
+.hopt4 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.trust li,.cert):hover{translate:0 -6px;box-shadow:0 24px 50px rgba(0,0,0,.14)}
+
+@media (prefers-reduced-motion:no-preference){
+  .hopt3 :is(.hero-eyebrow,.hero h1,.hero .sub,.hero-ctas,.orbit-wrap,.trust),
+  .hopt4 :is(.hero-eyebrow,.hero h1,.hero .sub,.hero-ctas,.orbit-wrap,.trust){animation:hoIn 1s cubic-bezier(.2,.7,.2,1) both}
+  .hopt3 .hero h1,.hopt4 .hero h1{animation-delay:.12s}
+  .hopt3 .hero .sub,.hopt4 .hero .sub{animation-delay:.24s}
+  .hopt3 .hero-ctas,.hopt4 .hero-ctas{animation-delay:.36s}
+  .hopt3 .orbit-wrap,.hopt4 .orbit-wrap{animation-delay:.3s}
+  .hopt3 .trust,.hopt4 .trust{animation-delay:.5s}
+  .hopt3 .orbit,.hopt4 .orbit{animation:hoFloat 8s ease-in-out infinite}
+  .hopt3 .kicker::before,.hopt3 .hero-eyebrow::before,.hopt4 .kicker::before,.hopt4 .hero-eyebrow::before{animation:hoPulse 2.4s ease-out infinite}
+  .hopt3 :is(.journey,.group,.cta-panel),.hopt4 :is(.journey,.cta,.answer){animation:hoDrift 16s ease-in-out infinite alternate}
+  .hopt3 .hero h1 .line2{background-size:200% 100%;animation:hoShine 8s linear infinite}
+  .hopt4 .hero h1 .line2{animation:hoShine 6s linear infinite}
+  body:has(.hopt4) .site-head::after{animation:hoShine 6s linear infinite}
+  .hopt4 .aurora i:nth-child(1){animation:hoBlobA 14s ease-in-out infinite}
+  .hopt4 .aurora i:nth-child(2){animation:hoBlobB 17s ease-in-out infinite}
+  .hopt4 .aurora i:nth-child(3){animation:hoBlobA 20s ease-in-out infinite reverse}
+  .hopt4 .ticker-track{animation:hoMarquee 40s linear infinite}
+  .hopt4 .ticker:hover .ticker-track{animation-play-state:paused}
+  .hopt3 .hero::before{animation:hoBlobB 16s ease-in-out infinite}
+  /* Sections and cards rise into place as you scroll (browsers that support it) */
+  @supports (animation-timeline:view()){
+    .hopt3 section:not(.hero)>.wrap>*,.hopt4 section:not(.hero)>.wrap>*,
+    .hopt3 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.prod,.cert),
+    .hopt4 :is(.pains li,.int,.ins,.why-item,.co,.sp-col,.prod,.cert,details){animation:hoRise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  }
+}
+.hopt4 .co.here h3,.hopt4 .co.here p{color:#fff}
+.hopt4 .cta p{color:rgba(255,255,255,.92)}
