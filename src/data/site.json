@@ -91,7 +91,7 @@
         },
         {
           "label": "Who we serve",
-          "desc": "Banks, co-operative banks, NBFCs and FIs",
+          "desc": "Banks, NBFCs and other FIs",
           "href": "/about/who-we-serve/"
         },
         {
@@ -223,7 +223,7 @@
   "about": {
     "intro": "[PLACEHOLDER] Somayaji Fintech, part of Somayaji Group, was founded to give Indian banks secure, practical and affordable technology. Replace this paragraph with the company's real story.",
     "mission": "[PLACEHOLDER] To help every bank in India, large or small, run secure and compliant digital operations.",
-    "vision": "[PLACEHOLDER] To be the most trusted technology partner for India's regional, cooperative and mid-sized banks.",
+    "vision": "[PLACEHOLDER] To be the most trusted technology partner for banks, NBFCs and financial institutions of every size.",
     "milestones": [
       {
         "year": "20XX",

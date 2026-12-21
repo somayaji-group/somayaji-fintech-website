@@ -487,3 +487,66 @@ body:has(.hopt4) .foot{background:radial-gradient(50% 80% at 100% 0%,rgba(253,13
 }
 .hopt4 .co.here h3,.hopt4 .co.here p{color:#fff}
 .hopt4 .cta p{color:rgba(255,255,255,.92)}
+
+/* =====================================================================
+   OPTION 5: option 3, with these changes:
+   - footer in brand grey
+   - "Three solutions" and "How connected" blocks taken from option 4
+   - "Who we serve" cards in option 4 colours
+   - loan journey and Group sections: black with soft orange light
+     flowing slowly around (no red tones)
+   ===================================================================== */
+/* Footer: brand grey gradient with black text */
+body:has(.hopt5) .foot{position:relative;background:linear-gradient(135deg,#d2d2d2 0%,#a6a6a6 60%,#8e8e8e 100%);
+  --white:#000;--black:#fff;--grey:#1f1f1f;--line:rgba(0,0,0,.16);--line-strong:rgba(0,0,0,.3);color:#000}
+body:has(.hopt5) .foot::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#fd871b,rgba(253,135,27,.15),#fd871b);background-size:200% 100%}
+body:has(.hopt5) .foot h4{color:#000;display:flex;align-items:center;gap:8px}
+body:has(.hopt5) .foot h4::before{content:"";width:7px;height:7px;border-radius:50%;background:#fd871b}
+body:has(.hopt5) .foot a{color:rgba(0,0,0,.82)}
+body:has(.hopt5) .foot a:hover{color:#000}
+body:has(.hopt5) :is(.foot-brief,.foot-mid p){color:rgba(0,0,0,.78)}
+body:has(.hopt5) .foot-certs span{background:rgba(255,255,255,.35);border-color:rgba(0,0,0,.12);color:#000}
+
+/* Three solutions. One foundation. (from option 4) */
+.hopt5 #platform{background:#fff}
+.hopt5 #platform .explore-head{flex-direction:column;align-items:center;text-align:center}
+.hopt5 #platform .explore-head>div>:is(.kicker,.h2){text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.hopt5 #platform .explore-head .h2{max-width:22ch}
+.hopt5 #platform .tabs{background:#f2f2f2;border-color:transparent}
+.hopt5 #platform .window{box-shadow:0 40px 80px rgba(0,0,0,.12);border:1px solid #eee}
+.hopt5 :is(#platform,.ready) .kicker{display:flex;width:fit-content;border-radius:999px;padding:7px 16px 7px 12px;background:rgba(253,135,27,.12);color:#000;font-size:14px}
+
+/* Who we serve: option 3 heading, option 4 card colours */
+.hopt5 .sp-intro{background:linear-gradient(150deg,#fd871b 0%,#f27b15 45%,#000 175%);color:#fff}
+.hopt5 .sp-intro p{color:rgba(255,255,255,.94)}
+.hopt5 .sp-intro .link{color:#fff;border-color:#fff}
+.hopt5 .sp-col{background:#fff;border-color:transparent}
+
+/* How connected is your institution today? (from option 4) */
+.hopt5 .ready{background:linear-gradient(135deg,#d2d2d2 0%,#a6a6a6 60%,#8e8e8e 100%);
+  --white:#000;--black:#fff;--grey:#1f1f1f;--line:rgba(0,0,0,.16);--line-strong:rgba(0,0,0,.3);--surface:rgba(0,0,0,.04);color:#000}
+.hopt5 .quiz{box-shadow:0 30px 60px rgba(0,0,0,.18)}
+
+/* Loan journey and Group: black with soft orange light flowing like water */
+.hopt5 :is(.journey,.group){position:relative;overflow:hidden;isolation:isolate;background:#050505;
+  --orange:#fd871b;--grey:#c4c4c4;--line:rgba(255,255,255,.14);--line-strong:rgba(255,255,255,.3);--surface:rgba(255,255,255,.05)}
+.hopt5 :is(.journey,.group)::before,.hopt5 :is(.journey,.group)::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:75%;height:110%;border-radius:50%;filter:blur(60px)}
+.hopt5 :is(.journey,.group)::before{left:-15%;top:-25%;background:radial-gradient(closest-side,rgba(253,135,27,.55),rgba(253,135,27,.18) 55%,transparent)}
+.hopt5 :is(.journey,.group)::after{right:-20%;bottom:-35%;background:radial-gradient(closest-side,rgba(253,135,27,.42),rgba(253,135,27,.12) 55%,transparent)}
+.hopt5 .group::before{left:auto;right:-10%;top:-30%}
+.hopt5 .group::after{right:auto;left:-20%;bottom:-40%}
+.hopt5 .step-detail{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hopt5 .journey .prod{border-top-color:#fd871b}
+.hopt5 .co{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.14)}
+.hopt5 .co:hover{background:#f2f2f2;color:#000;border-color:#f2f2f2}
+.hopt5 .co:hover p{color:#444}
+
+@keyframes hoFlowA{0%{transform:translate(0,0) scale(1) rotate(0)}25%{transform:translate(35%,15%) scale(1.15) rotate(25deg)}50%{transform:translate(55%,-10%) scale(.9) rotate(60deg)}75%{transform:translate(15%,25%) scale(1.1) rotate(30deg)}100%{transform:translate(0,0) scale(1) rotate(0)}}
+@keyframes hoFlowB{0%{transform:translate(0,0) scale(1)}25%{transform:translate(-30%,-20%) scale(1.2)}50%{transform:translate(-55%,5%) scale(.95)}75%{transform:translate(-20%,-30%) scale(1.1)}100%{transform:translate(0,0) scale(1)}}
+@media (prefers-reduced-motion:no-preference){
+  .hopt5 :is(.journey,.group)::before{animation:hoFlowA 22s ease-in-out infinite}
+  .hopt5 :is(.journey,.group)::after{animation:hoFlowB 27s ease-in-out infinite}
+  .hopt5 .group::before{animation-direction:reverse}
+  body:has(.hopt5) .foot::before{animation:hoShine 6s linear infinite}
+}
+body:has(.hopt5) .foot-logo{display:inline-flex;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
