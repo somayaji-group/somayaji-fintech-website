@@ -28,6 +28,11 @@ company staff, usually **not developers**. They write requests in plain English
    `https://beta.somayaji-fintech.com/preview/pr-12/about/` for the About page). Put this link, pointing at the page that
    changed, at the top of the pull request description under "Preview", and give it to the person. If they
    want more changes, update the SAME pull request; the preview refreshes by itself within about a minute.
+   - **You cannot open the beta site or the preview links yourself.** They are open only to visitors in India, and
+     you work from outside India, so you will always get "403 Forbidden". Do not try to open them, and do not ask
+     for a new environment or for network access. Give the preview link to the person and let them check it in
+     their own browser. If they say the preview shows "page not found", ask them to wait 2 minutes and refresh
+     (Ctrl+F5): a new preview takes about 1 to 2 minutes to build.
    - If the preview says "could not be built", run `npm run build`, fix the errors, and push again.
    - If the preview says "not available ... technical files", tell the person there is no automatic preview for
      this change and suggest they ask Naveen to check it before publishing. Only files in `src/` and `public/`
