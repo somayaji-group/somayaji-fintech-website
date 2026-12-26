@@ -919,3 +919,30 @@ a.card{text-decoration:none}a.card:hover{background:#f2f2f2;color:#000;border-co
 .foot-top>div:last-child{grid-column:1/-1}
 }
 @keyframes hoFlowA{0%{transform:translate(0,0) scale(1) rotate(0)}25%{transform:translate(35%,15%) scale(1.15) rotate(25deg)}50%{transform:translate(55%,-10%) scale(.9) rotate(60deg)}75%{transform:translate(15%,25%) scale(1.1) rotate(30deg)}100%{transform:translate(0,0) scale(1) rotate(0)}}
+/* ===== Light menu bar and light top banners on every page (the home page already had them) ===== */
+.site-head{--white:#000;--black:#fff;--grey:#4d4d4d;--line:rgba(0,0,0,.1);--line-strong:rgba(0,0,0,.22);--surface:rgba(0,0,0,.04);color:#000;background:rgba(255,255,255,.9);border-bottom-color:rgba(0,0,0,.07)}
+.site-head .mega{background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.12)}
+.site-head .mega-links a:hover{background:#f2f2f2;color:#000}
+.head-cta{color:#fff;font-weight:800;background:linear-gradient(120deg,#fd871b 0%,#e8690c 100%);border:0}
+.head-cta:hover{background:#000;color:#fff}
+@media (min-width:1081px){
+.site-head .nav{align-items:center}
+.site-head .nav>ul{height:auto;background:#f0f0f0;border-radius:999px;padding:5px}
+.site-head .nav-btn{border-radius:999px;padding:10px 18px}
+.site-head .nav li:hover>.nav-btn,.site-head .nav li.open>.nav-btn{background:#fff;color:#000;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+}
+.lhero,.phero{--white:#000;--black:#fff;--grey:#4d4d4d;--line:rgba(0,0,0,.1);--line-strong:rgba(0,0,0,.22);--surface:rgba(0,0,0,.04);color:#000;background:radial-gradient(60% 90% at 92% 0%,rgba(253,135,27,.2),transparent 65%),linear-gradient(180deg,#fff 0%,#fbf8f3 100%)}
+.lhero h1{color:#000}
+.lhero .sub,.phero .sub{color:#4d4d4d}
+.lhero .crumbs,.phero .crumbs{color:#6b6b6b}
+.lhero .hero-eyebrow,.phero .hero-eyebrow,.lhero .x-b7ebac{color:#4d4d4d!important}
+.phero .side p,.phero .side li{color:#3d3d3d}
+.phero .side .bigline a{color:#000}
+/* the contact form keeps its white card on the light banner */
+.phero .fc{--white:#fff;--black:#000;--grey:#6b6b6b;--line:rgba(0,0,0,.1);--line-strong:rgba(0,0,0,.22);background:#fff;color:#000;border:1px solid #ececec;box-shadow:0 24px 60px rgba(0,0,0,.08)}
+.lhero .draftbar{background:#fff7ee;color:#000}
+/* Footer: logo, description and certifications on a light band */
+.foot .foot-top>div:first-child{background:#fbf8f3;border:0;border-radius:24px;padding:28px 36px;margin-bottom:48px}
+.foot .foot-top>div:first-child .foot-brief{color:#3d362f}
+.foot .foot-top>div:first-child .foot-certs span{border-color:rgba(0,0,0,.2);color:#141210;background:#fff}
+@media (max-width:900px){.foot .foot-top>div:first-child{padding:24px}}
