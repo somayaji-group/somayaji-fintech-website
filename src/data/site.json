@@ -56,8 +56,8 @@
     },
     {
       "name": "SOMAYAJI RegTECH",
-      "url": "",
-      "description": "Regulatory, strategic and digital transformation consulting for banking and financial services."
+      "url": "https://somayaji-group.com/services/regtech/",
+      "description": "Regulatory and legal technology for banks, NBFCs and financial institutions. With OrangeLEGAL, every case, contract, policy, approval and compliance obligation is managed on one secure, auditable platform."
     },
     {
       "name": "SOMAYAJI TechSERV",
@@ -216,7 +216,7 @@
     "group": {
       "kicker": "Part of the SOMAYAJI Group",
       "title": "One group. Four specialist companies.",
-      "text": "SOMAYAJI FinTECH is backed by a banking and financial services group that brings technology, consulting, branding and services together for financial institutions.",
+      "text": "SOMAYAJI FinTECH is backed by a banking and financial services group that brings technology, services, regulatory and legal technology, and branding together for financial institutions.",
       "thisCompany": "The technology innovation arm of the group, building OrangeSUITE for banks and financial institutions."
     }
   },
