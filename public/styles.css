@@ -946,3 +946,7 @@ a.card{text-decoration:none}a.card:hover{background:#f2f2f2;color:#000;border-co
 .foot .foot-top>div:first-child .foot-brief{color:#3d362f}
 .foot .foot-top>div:first-child .foot-certs span{border-color:rgba(0,0,0,.2);color:#141210;background:#fff}
 @media (max-width:900px){.foot .foot-top>div:first-child{padding:24px}}
+/* Step tiles: the small time labels ("Weeks", "Months, not years") sit on one line at the bottom of every tile */
+.seq>li{display:flex;flex-direction:column}
+.seq .when{margin-top:auto;align-self:flex-start}
+.seq>li>ul{margin-bottom:16px}
